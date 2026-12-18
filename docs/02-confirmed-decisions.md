@@ -1,0 +1,29 @@
+# 02: Confirmed Owner Decisions
+
+These are the owner's decisions after reviewing the original analysis. They **override** the analysis wherever the two differ. Each decision points to the doc that specifies it in detail.
+
+| ID | Decision | Detail |
+|---|---|---|
+| D-01 | **Currency display:** a currency switcher in the header, and every price also shows the equivalent in a second currency in smaller text under the main price (owner asked for the best option; this is the recommended combination). The default currency is set by the admin. | [05](05-currency-and-pricing.md) |
+| D-02 | **Multiple currencies are managed in the admin.** Each product can have an explicit price per currency; when it does not, the price is converted from the base price at the admin-set exchange rate. | [05](05-currency-and-pricing.md) |
+| D-03 | **360° product view from day one**, plus an automatic way for the admin panel to build the 360° view from uploaded images. | [04](04-product-page-and-media.md#4-360-view-and-the-360-studio) |
+| D-04 | **AI follow-up of leads:** after a configurable delay, Infy sends a suitable personalized message to a potential customer (for example, the product they wanted is available, or its price). | [10](10-whatsapp-integration.md#6-lead-follow-up-by-infy) |
+| D-05 | **Map pin at checkout:** the customer can set the delivery location on a map. | [06](06-checkout-payment-shipping.md) |
+| D-06 | **Payment methods at launch:** cash on delivery, and **Sham Cash (شام كاش)** by showing a QR code, after which the customer uploads the transfer receipt. The receipt goes to the sales manager's WhatsApp and to the admin panel. **Payment is confirmed by the sales manager (WhatsApp) or by the admin panel.** | [06](06-checkout-payment-shipping.md), [10](10-whatsapp-integration.md) |
+| D-07 | **Installments are included from the start.** | [06](06-checkout-payment-shipping.md#6-installments) |
+| D-08 | **Careers page: yes.** | [03](03-storefront-pages.md#11-careers-page) |
+| D-09 | **Languages:** Arabic as the primary language and English from the start, with the ability to add more languages later. | [14](14-i18n-and-theming.md) |
+| D-10 | **Notifications:** in-site notifications plus complete, professional push notifications that arrive **even when the site is closed**, including for the installed PWA. | [13](13-notifications-and-pwa.md) |
+| D-11 | **"Notify me when available"** button for products that are unavailable or coming soon. | [04](04-product-page-and-media.md), [13](13-notifications-and-pwa.md) |
+| D-12 | **Dark mode now**, done professionally. | [14](14-i18n-and-theming.md) |
+| D-13 | **The site's colors must stay as designed whatever the phone's dark mode does.** Some mobile browsers recolor sites when the phone is in dark mode; that must not change our colors. (The concern is the colors, not having a dark mode.) | [14](14-i18n-and-theming.md#3-protect-brand-colors-from-browser-forced-dark-mode) |
+| D-14 | **Very professional, complete SEO and GEO** (generative engine optimization). | [15](15-seo-and-geo.md) |
+| D-15 | **The sales manager acts on orders with a WhatsApp Poll** (confirm, reject or contact the customer). | [10](10-whatsapp-integration.md) |
+| D-16 | **Shipping covers all governorates** through a shipping company (or companies), not in-house couriers. | [06](06-checkout-payment-shipping.md#7-shipping) |
+| D-17 | **One sales manager today, but build for many staff across many governorates**, very professionally. | [10](10-whatsapp-integration.md#4-staff-routing-escalation-and-multi-governorate), [12](12-admin-panel.md) |
+| D-18 | **Serial numbers exist** for the devices and are the base of the warranty system. | [09](09-warranty-and-maintenance.md) |
+| D-19 | **The B2B dealer and agent portal is a priority** (moved into P1). | [16](16-b2b-dealer-portal.md) |
+| D-20 | **Product data source:** `data/source-products/` (JSON, Excel, images, videos). | [18](18-product-data-import.md) |
+| D-21 | Infy starts **on the website only**; WhatsApp comes later. | [11](11-infy-ai-assistant.md) |
+| D-22 | Customer accounts: created at order time, Google sign-in, order tracking, cart and the rest. | [07](07-customer-account-and-tracking.md) |
+| D-23 | **Technology is not chosen yet.** This phase covers features and interfaces only. WhatsApp library selection happens in the technology phase, and the anti-ban rules apply to whichever library is chosen. | — |

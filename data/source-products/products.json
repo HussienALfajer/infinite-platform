@@ -1,0 +1,3466 @@
+[
+  {
+    "id": "inverter-2500",
+    "type": "available",
+    "category": {
+      "id": "solar",
+      "name": "طاقة شمسية",
+      "image": "https://infinite-sy.com/imgs/categories/battery.jpg"
+    },
+    "code": "X5",
+    "name": "انفرتر 2500kw",
+    "description": "كرت الشمسي 2500kw, فلاتر خارجية, شاشة ثابتة, وايفاي, مخرج واحد, يدعم بطاريات ليثيوم (BMS)",
+    "originalPrice": 185,
+    "price": 185,
+    "rating": 0,
+    "ratingCount": 0,
+    "images": [
+      "https://infinite-sy.com/imgs/products/inverter-2500/0.jpg",
+      "https://infinite-sy.com/imgs/products/inverter-2500/0.png",
+      "https://infinite-sy.com/imgs/products/inverter-2500/1.jpg"
+    ],
+    "video": "https://infinite-sy.com/imgs/products/inverter-2500/video.mp4",
+    "specifications": [
+      {
+        "key": "اللون",
+        "value": "أبيض"
+      }
+    ],
+    "delivery": {
+      "aleppo": "1 يوم",
+      "other": "3 أيام"
+    },
+    "guarantee": "سنتان",
+    "cancellationPolicy": "يمكن إلغاء الطلب قبل الشحن مجاناً.",
+    "stores": [
+      {
+        "id": "aleppo",
+        "name": "العزيزية",
+        "city": "حلب",
+        "address": "شارع سينما أوغاريت, مقابل مدرسة المحبة"
+      },
+      {
+        "id": "damascus",
+        "name": "القصور",
+        "city": "دمشق",
+        "address": "القصور, شارع الكندي"
+      }
+    ],
+    "comments": [],
+    "faq": [
+      {
+        "question": "هل توفر إنفنيت أنظمة طاقة شمسية متكاملة؟",
+        "answer": "نعم، نوفر حلولاً وأنظمة طاقة شمسية يتم اختيار مكوناتها وفق احتياجات العميل وطبيعة الأحمال."
+      },
+      {
+        "question": "كيف أعرف حجم منظومة الطاقة الشمسية التي أحتاجها؟",
+        "answer": "يتم تحديد حجم المنظومة بناءً على الأحمال، معدل الاستهلاك، ساعات التشغيل، الطاقة المطلوبة، والمساحة المتاحة للألواح."
+      },
+      {
+        "question": "هل توفرون معاينة ودراسة للموقع؟",
+        "answer": "نعم، تتوفر المعاينة والدراسة الفنية للمشاريع والأنظمة التي تحتاج إلى تقييم ميداني."
+      },
+      {
+        "question": "هل يمكن توسعة المنظومة الشمسية مستقبلاً؟",
+        "answer": "يمكن ذلك في بعض الأنظمة، ويعتمد على تصميم المنظومة وقدرة الإنفرتر والبطاريات والمساحة المتاحة."
+      },
+      {
+        "question": "هل توفرون تركيب وصيانة أنظمة الطاقة الشمسية؟",
+        "answer": "تتوفر خدمات التركيب والدعم والصيانة بحسب نوع المشروع والمنظومة والخدمات المتفق عليها."
+      }
+    ],
+    "mainSpecs": [
+      {
+        "title": "تحكم ذكي",
+        "desc": "عبر التطبيق"
+      },
+      {
+        "title": "فلاتر خارجية",
+        "desc": "حماية إضافية"
+      },
+      {
+        "title": "يدعم بطاريات ليثيوم",
+        "desc": "توافق مع BMS"
+      }
+    ],
+    "url": "https://infinite-sy.com/products/inverter-2500",
+    "local_images": [
+      "images/inverter-2500/01.jpg",
+      "images/inverter-2500/02.png",
+      "images/inverter-2500/03.jpg"
+    ],
+    "local_video": "videos/inverters.mp4",
+    "status_ar": "متوفر",
+    "currency": "USD"
+  },
+  {
+    "id": "inverter-4000",
+    "type": "available",
+    "category": {
+      "id": "solar",
+      "name": "طاقة شمسية",
+      "image": "https://infinite-sy.com/imgs/categories/battery.jpg"
+    },
+    "code": "X6",
+    "name": "انفرتر 4000kw",
+    "description": "كرت الشمسي 5000kw, فلاتر خارجية, شاشة متحركة, وايفاي, مخرجين, يدعم بطاريات ليثيوم (BMS)",
+    "originalPrice": 240,
+    "price": 235,
+    "rating": 0,
+    "ratingCount": 0,
+    "images": [
+      "https://infinite-sy.com/imgs/products/inverter-4000/0.jpg",
+      "https://infinite-sy.com/imgs/products/inverter-4000/0.png",
+      "https://infinite-sy.com/imgs/products/inverter-4000/1.jpg"
+    ],
+    "video": "https://infinite-sy.com/imgs/products/inverter-4000/video.mp4",
+    "specifications": [
+      {
+        "key": "اللون",
+        "value": "أبيض"
+      }
+    ],
+    "delivery": {
+      "aleppo": "1 يوم",
+      "other": "3 أيام"
+    },
+    "guarantee": "سنتان",
+    "cancellationPolicy": "يمكن إلغاء الطلب قبل الشحن مجاناً.",
+    "stores": [
+      {
+        "id": "aleppo",
+        "name": "العزيزية",
+        "city": "حلب",
+        "address": "شارع سينما أوغاريت, مقابل مدرسة المحبة"
+      },
+      {
+        "id": "damascus",
+        "name": "القصور",
+        "city": "دمشق",
+        "address": "القصور, شارع الكندي"
+      }
+    ],
+    "comments": [],
+    "faq": [
+      {
+        "question": "هل توفر إنفنيت أنظمة طاقة شمسية متكاملة؟",
+        "answer": "نعم، نوفر حلولاً وأنظمة طاقة شمسية يتم اختيار مكوناتها وفق احتياجات العميل وطبيعة الأحمال."
+      },
+      {
+        "question": "كيف أعرف حجم منظومة الطاقة الشمسية التي أحتاجها؟",
+        "answer": "يتم تحديد حجم المنظومة بناءً على الأحمال، معدل الاستهلاك، ساعات التشغيل، الطاقة المطلوبة، والمساحة المتاحة للألواح."
+      },
+      {
+        "question": "هل توفرون معاينة ودراسة للموقع؟",
+        "answer": "نعم، تتوفر المعاينة والدراسة الفنية للمشاريع والأنظمة التي تحتاج إلى تقييم ميداني."
+      },
+      {
+        "question": "هل يمكن توسعة المنظومة الشمسية مستقبلاً؟",
+        "answer": "يمكن ذلك في بعض الأنظمة، ويعتمد على تصميم المنظومة وقدرة الإنفرتر والبطاريات والمساحة المتاحة."
+      },
+      {
+        "question": "هل توفرون تركيب وصيانة أنظمة الطاقة الشمسية؟",
+        "answer": "تتوفر خدمات التركيب والدعم والصيانة بحسب نوع المشروع والمنظومة والخدمات المتفق عليها."
+      }
+    ],
+    "mainSpecs": [
+      {
+        "title": "تحكم ذكي",
+        "desc": "عبر التطبيق"
+      },
+      {
+        "title": "فلاتر خارجية",
+        "desc": "حماية إضافية"
+      },
+      {
+        "title": "يدعم بطاريات ليثيوم",
+        "desc": "توافق مع BMS"
+      }
+    ],
+    "url": "https://infinite-sy.com/products/inverter-4000",
+    "local_images": [
+      "images/inverter-4000/01.jpg",
+      "images/inverter-4000/02.png",
+      "images/inverter-4000/03.jpg"
+    ],
+    "local_video": "videos/inverters.mp4",
+    "status_ar": "متوفر",
+    "currency": "USD"
+  },
+  {
+    "id": "inverter-6000",
+    "type": "ask-us",
+    "category": {
+      "id": "solar",
+      "name": "طاقة شمسية",
+      "image": "https://infinite-sy.com/imgs/categories/battery.jpg"
+    },
+    "code": "X7",
+    "name": "انفرتر 6000kw",
+    "description": "كرت الشمسي 6000kw, فلاتر خارجية, شاشة متحركة, وايفاي, مخرجين, يدعم بطاريات ليثيوم (BMS)",
+    "originalPrice": 325,
+    "price": 315,
+    "rating": 0,
+    "ratingCount": 0,
+    "images": [
+      "https://infinite-sy.com/imgs/products/inverter-6000/0.jpg",
+      "https://infinite-sy.com/imgs/products/inverter-6000/0.png",
+      "https://infinite-sy.com/imgs/products/inverter-6000/1.jpg"
+    ],
+    "video": "https://infinite-sy.com/imgs/products/inverter-6000/video.mp4",
+    "specifications": [
+      {
+        "key": "اللون",
+        "value": "أبيض"
+      }
+    ],
+    "delivery": {
+      "aleppo": "1 يوم",
+      "other": "3 أيام"
+    },
+    "guarantee": "سنتان",
+    "cancellationPolicy": "يمكن إلغاء الطلب قبل الشحن مجاناً.",
+    "stores": [
+      {
+        "id": "aleppo",
+        "name": "العزيزية",
+        "city": "حلب",
+        "address": "شارع سينما أوغاريت, مقابل مدرسة المحبة"
+      },
+      {
+        "id": "damascus",
+        "name": "القصور",
+        "city": "دمشق",
+        "address": "القصور, شارع الكندي"
+      }
+    ],
+    "comments": [],
+    "faq": [
+      {
+        "question": "هل توفر إنفنيت أنظمة طاقة شمسية متكاملة؟",
+        "answer": "نعم، نوفر حلولاً وأنظمة طاقة شمسية يتم اختيار مكوناتها وفق احتياجات العميل وطبيعة الأحمال."
+      },
+      {
+        "question": "كيف أعرف حجم منظومة الطاقة الشمسية التي أحتاجها؟",
+        "answer": "يتم تحديد حجم المنظومة بناءً على الأحمال، معدل الاستهلاك، ساعات التشغيل، الطاقة المطلوبة، والمساحة المتاحة للألواح."
+      },
+      {
+        "question": "هل توفرون معاينة ودراسة للموقع؟",
+        "answer": "نعم، تتوفر المعاينة والدراسة الفنية للمشاريع والأنظمة التي تحتاج إلى تقييم ميداني."
+      },
+      {
+        "question": "هل يمكن توسعة المنظومة الشمسية مستقبلاً؟",
+        "answer": "يمكن ذلك في بعض الأنظمة، ويعتمد على تصميم المنظومة وقدرة الإنفرتر والبطاريات والمساحة المتاحة."
+      },
+      {
+        "question": "هل توفرون تركيب وصيانة أنظمة الطاقة الشمسية؟",
+        "answer": "تتوفر خدمات التركيب والدعم والصيانة بحسب نوع المشروع والمنظومة والخدمات المتفق عليها."
+      }
+    ],
+    "mainSpecs": [
+      {
+        "title": "تحكم ذكي",
+        "desc": "عبر التطبيق"
+      },
+      {
+        "title": "فلاتر خارجية",
+        "desc": "حماية إضافية"
+      },
+      {
+        "title": "يدعم بطاريات ليثيوم",
+        "desc": "توافق مع BMS"
+      }
+    ],
+    "url": "https://infinite-sy.com/products/inverter-6000",
+    "local_images": [
+      "images/inverter-6000/01.jpg",
+      "images/inverter-6000/02.png",
+      "images/inverter-6000/03.jpg"
+    ],
+    "local_video": "videos/inverters.mp4",
+    "status_ar": "اسألنا عن السعر",
+    "currency": "USD"
+  },
+  {
+    "id": "inverter-6200",
+    "type": "available",
+    "category": {
+      "id": "solar",
+      "name": "طاقة شمسية",
+      "image": "https://infinite-sy.com/imgs/categories/battery.jpg"
+    },
+    "code": "X8",
+    "name": "انفرتر 6200kw",
+    "description": "كرت الشمسي 6200kw, مع منظّم, رافع خافض جهد, فلاتر خارجية, شاشة متحركة, وايفاي, مخرجين, يدعم بطاريات ليثيوم (BMS)",
+    "originalPrice": 430,
+    "price": 410,
+    "rating": 0,
+    "ratingCount": 0,
+    "images": [
+      "https://infinite-sy.com/imgs/products/inverter-6200/0.jpg",
+      "https://infinite-sy.com/imgs/products/inverter-6200/0.png",
+      "https://infinite-sy.com/imgs/products/inverter-6200/1.jpg"
+    ],
+    "video": "https://infinite-sy.com/imgs/products/inverter-6200/video.mp4",
+    "specifications": [
+      {
+        "key": "اللون",
+        "value": "أبيض"
+      }
+    ],
+    "delivery": {
+      "aleppo": "1 يوم",
+      "other": "3 أيام"
+    },
+    "guarantee": "سنتان",
+    "cancellationPolicy": "يمكن إلغاء الطلب قبل الشحن مجاناً.",
+    "stores": [
+      {
+        "id": "aleppo",
+        "name": "العزيزية",
+        "city": "حلب",
+        "address": "شارع سينما أوغاريت, مقابل مدرسة المحبة"
+      },
+      {
+        "id": "damascus",
+        "name": "القصور",
+        "city": "دمشق",
+        "address": "القصور, شارع الكندي"
+      }
+    ],
+    "comments": [],
+    "faq": [
+      {
+        "question": "هل توفر إنفنيت أنظمة طاقة شمسية متكاملة؟",
+        "answer": "نعم، نوفر حلولاً وأنظمة طاقة شمسية يتم اختيار مكوناتها وفق احتياجات العميل وطبيعة الأحمال."
+      },
+      {
+        "question": "كيف أعرف حجم منظومة الطاقة الشمسية التي أحتاجها؟",
+        "answer": "يتم تحديد حجم المنظومة بناءً على الأحمال، معدل الاستهلاك، ساعات التشغيل، الطاقة المطلوبة، والمساحة المتاحة للألواح."
+      },
+      {
+        "question": "هل توفرون معاينة ودراسة للموقع؟",
+        "answer": "نعم، تتوفر المعاينة والدراسة الفنية للمشاريع والأنظمة التي تحتاج إلى تقييم ميداني."
+      },
+      {
+        "question": "هل يمكن توسعة المنظومة الشمسية مستقبلاً؟",
+        "answer": "يمكن ذلك في بعض الأنظمة، ويعتمد على تصميم المنظومة وقدرة الإنفرتر والبطاريات والمساحة المتاحة."
+      },
+      {
+        "question": "هل توفرون تركيب وصيانة أنظمة الطاقة الشمسية؟",
+        "answer": "تتوفر خدمات التركيب والدعم والصيانة بحسب نوع المشروع والمنظومة والخدمات المتفق عليها."
+      }
+    ],
+    "mainSpecs": [
+      {
+        "title": "تحكم ذكي",
+        "desc": "عبر التطبيق"
+      },
+      {
+        "title": "منظّم",
+        "desc": "استقرار الجهد"
+      },
+      {
+        "title": "رافع خافض جهد",
+        "desc": "حماية الأجهزة"
+      }
+    ],
+    "url": "https://infinite-sy.com/products/inverter-6200",
+    "local_images": [
+      "images/inverter-6200/01.jpg",
+      "images/inverter-6200/02.png",
+      "images/inverter-6200/03.jpg"
+    ],
+    "local_video": "videos/inverters.mp4",
+    "status_ar": "متوفر",
+    "currency": "USD"
+  },
+  {
+    "id": "inverter-11000-max",
+    "type": "soon",
+    "category": {
+      "id": "solar",
+      "name": "طاقة شمسية",
+      "image": "https://infinite-sy.com/imgs/categories/battery.jpg"
+    },
+    "code": "X9",
+    "name": "انفرتر 11000 kw MAX",
+    "description": "كرت الشمسي 11000kw, مع منظّم, رافع خافض جهد, فلاتر خارجية,مدخلين شمسيات, شاشة متحركة, وايفاي, مخرجين, يدعم بطاريات ليثيوم (BMS)",
+    "originalPrice": 600,
+    "price": 600,
+    "rating": 0,
+    "ratingCount": 0,
+    "images": [
+      "https://infinite-sy.com/imgs/products/inverter-11000-max/0.jpg",
+      "https://infinite-sy.com/imgs/products/inverter-11000-max/0.png",
+      "https://infinite-sy.com/imgs/products/inverter-11000-max/1.jpg"
+    ],
+    "video": "https://infinite-sy.com/imgs/products/inverter-11000-max/video.mp4",
+    "specifications": [
+      {
+        "key": "اللون",
+        "value": "أبيض"
+      }
+    ],
+    "delivery": {
+      "aleppo": "1 يوم",
+      "other": "3 أيام"
+    },
+    "guarantee": "سنتان",
+    "cancellationPolicy": "يمكن إلغاء الطلب قبل الشحن مجاناً.",
+    "stores": [
+      {
+        "id": "aleppo",
+        "name": "العزيزية",
+        "city": "حلب",
+        "address": "شارع سينما أوغاريت, مقابل مدرسة المحبة"
+      },
+      {
+        "id": "damascus",
+        "name": "القصور",
+        "city": "دمشق",
+        "address": "القصور, شارع الكندي"
+      }
+    ],
+    "comments": [],
+    "faq": [
+      {
+        "question": "هل توفر إنفنيت أنظمة طاقة شمسية متكاملة؟",
+        "answer": "نعم، نوفر حلولاً وأنظمة طاقة شمسية يتم اختيار مكوناتها وفق احتياجات العميل وطبيعة الأحمال."
+      },
+      {
+        "question": "كيف أعرف حجم منظومة الطاقة الشمسية التي أحتاجها؟",
+        "answer": "يتم تحديد حجم المنظومة بناءً على الأحمال، معدل الاستهلاك، ساعات التشغيل، الطاقة المطلوبة، والمساحة المتاحة للألواح."
+      },
+      {
+        "question": "هل توفرون معاينة ودراسة للموقع؟",
+        "answer": "نعم، تتوفر المعاينة والدراسة الفنية للمشاريع والأنظمة التي تحتاج إلى تقييم ميداني."
+      },
+      {
+        "question": "هل يمكن توسعة المنظومة الشمسية مستقبلاً؟",
+        "answer": "يمكن ذلك في بعض الأنظمة، ويعتمد على تصميم المنظومة وقدرة الإنفرتر والبطاريات والمساحة المتاحة."
+      },
+      {
+        "question": "هل توفرون تركيب وصيانة أنظمة الطاقة الشمسية؟",
+        "answer": "تتوفر خدمات التركيب والدعم والصيانة بحسب نوع المشروع والمنظومة والخدمات المتفق عليها."
+      }
+    ],
+    "mainSpecs": [
+      {
+        "title": "تحكم ذكي",
+        "desc": "عبر التطبيق"
+      },
+      {
+        "title": "منظّم",
+        "desc": "استقرار الجهد"
+      },
+      {
+        "title": "رافع خافض جهد",
+        "desc": "حماية الأجهزة"
+      }
+    ],
+    "url": "https://infinite-sy.com/products/inverter-11000-max",
+    "local_images": [
+      "images/inverter-11000-max/01.jpg",
+      "images/inverter-11000-max/02.png",
+      "images/inverter-11000-max/03.jpg"
+    ],
+    "local_video": "videos/inverters.mp4",
+    "status_ar": "قريباً",
+    "currency": "USD"
+  },
+  {
+    "id": "inverter-11000-ultra",
+    "type": "available",
+    "category": {
+      "id": "solar",
+      "name": "طاقة شمسية",
+      "image": "https://infinite-sy.com/imgs/categories/battery.jpg"
+    },
+    "code": "X10",
+    "name": "انفرتر 11000 kw ULTRA",
+    "description": "كرت الشمسي 11000kw, مع منظّم, رافع خافض جهد, فلاتر خارجية,مدخلين شمسيات, شاشة ثابتة, وايفاي, مخرجين, يدعم بطاريات ليثيوم (BMS)",
+    "originalPrice": 700,
+    "price": 700,
+    "rating": 0,
+    "ratingCount": 0,
+    "images": [
+      "https://infinite-sy.com/imgs/products/inverter-11000-ultra/0.jpg",
+      "https://infinite-sy.com/imgs/products/inverter-11000-ultra/0.png",
+      "https://infinite-sy.com/imgs/products/inverter-11000-ultra/1.jpg"
+    ],
+    "video": "https://infinite-sy.com/imgs/products/inverter-11000-ultra/video.mp4",
+    "specifications": [
+      {
+        "key": "اللون",
+        "value": "أبيض"
+      }
+    ],
+    "delivery": {
+      "aleppo": "1 يوم",
+      "other": "3 أيام"
+    },
+    "guarantee": "سنتان",
+    "cancellationPolicy": "يمكن إلغاء الطلب قبل الشحن مجاناً.",
+    "stores": [
+      {
+        "id": "aleppo",
+        "name": "العزيزية",
+        "city": "حلب",
+        "address": "شارع سينما أوغاريت, مقابل مدرسة المحبة"
+      },
+      {
+        "id": "damascus",
+        "name": "القصور",
+        "city": "دمشق",
+        "address": "القصور, شارع الكندي"
+      }
+    ],
+    "comments": [],
+    "faq": [
+      {
+        "question": "هل توفر إنفنيت أنظمة طاقة شمسية متكاملة؟",
+        "answer": "نعم، نوفر حلولاً وأنظمة طاقة شمسية يتم اختيار مكوناتها وفق احتياجات العميل وطبيعة الأحمال."
+      },
+      {
+        "question": "كيف أعرف حجم منظومة الطاقة الشمسية التي أحتاجها؟",
+        "answer": "يتم تحديد حجم المنظومة بناءً على الأحمال، معدل الاستهلاك، ساعات التشغيل، الطاقة المطلوبة، والمساحة المتاحة للألواح."
+      },
+      {
+        "question": "هل توفرون معاينة ودراسة للموقع؟",
+        "answer": "نعم، تتوفر المعاينة والدراسة الفنية للمشاريع والأنظمة التي تحتاج إلى تقييم ميداني."
+      },
+      {
+        "question": "هل يمكن توسعة المنظومة الشمسية مستقبلاً؟",
+        "answer": "يمكن ذلك في بعض الأنظمة، ويعتمد على تصميم المنظومة وقدرة الإنفرتر والبطاريات والمساحة المتاحة."
+      },
+      {
+        "question": "هل توفرون تركيب وصيانة أنظمة الطاقة الشمسية؟",
+        "answer": "تتوفر خدمات التركيب والدعم والصيانة بحسب نوع المشروع والمنظومة والخدمات المتفق عليها."
+      }
+    ],
+    "mainSpecs": [
+      {
+        "title": "تحكم ذكي",
+        "desc": "عبر التطبيق"
+      },
+      {
+        "title": "منظّم",
+        "desc": "استقرار الجهد"
+      },
+      {
+        "title": "رافع خافض جهد",
+        "desc": "حماية الأجهزة"
+      }
+    ],
+    "url": "https://infinite-sy.com/products/inverter-11000-ultra",
+    "local_images": [
+      "images/inverter-11000-ultra/01.jpg",
+      "images/inverter-11000-ultra/02.png",
+      "images/inverter-11000-ultra/03.jpg"
+    ],
+    "local_video": "videos/inverters.mp4",
+    "status_ar": "متوفر",
+    "currency": "USD"
+  },
+  {
+    "id": "felicity-fla-24100",
+    "type": "ask-us",
+    "category": {
+      "id": "solar",
+      "name": "طاقة شمسية",
+      "image": "https://infinite-sy.com/imgs/categories/battery.jpg"
+    },
+    "code": "X16",
+    "name": "Felicity FLA 100A 24V بطارية",
+    "description": "توسع قابل للزيادة حتى 15 وحدة متصلة على التوازي.\n\nواي فاي مدمج للمراقبة عن بُعد لبيانات حزمة البطارية.\n\nتركيب مرن: إما مثبت على الحائط أو على الأرض.\n\nتقنية LiFePO4 (فوسفات الحديد الليثيوم): أداء أمان أعلى وعمر دورة أطول.\n\nحماية متعددة مع نظام إدارة بطارية (BMS) ذكي مدمج، وقاطع دارة (بريكر)، ومصهر (فيوز).\n\nتوافق مع العلامات التجارية الرائدة للعاكسات (الإنفرترات).\n\nضمان طويل يصل إلى 7 سنوات.\n\nشهادة FLA24100: UN38.3 (خاصة بنقل البطاريات بأمان).",
+    "originalPrice": 0,
+    "price": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "images": [
+      "https://infinite-sy.com/imgs/products/felicity-fla-24100/1.png",
+      "https://infinite-sy.com/imgs/products/felicity-fla-24100/2.png",
+      "https://infinite-sy.com/imgs/products/felicity-fla-24100/3.png",
+      "https://infinite-sy.com/imgs/products/felicity-fla-24100/4.png",
+      "https://infinite-sy.com/imgs/products/felicity-fla-24100/5.png",
+      "https://infinite-sy.com/imgs/products/felicity-fla-24100/6.png"
+    ],
+    "video": "https://www.youtube.com/watch?v=Xi4tNUTzYkA",
+    "specifications": [
+      {
+        "key": "الموديل",
+        "value": "FLA24100"
+      },
+      {
+        "key": "جهد التشغيل",
+        "value": "22.4 - 28.8 فولت"
+      },
+      {
+        "key": "الطاقة (السعة)",
+        "value": "2.56 كيلوواط/ساعة"
+      },
+      {
+        "key": "قابلية التوسع",
+        "value": "حتى 15 وحدة على التوازي (38.4 كيلوواط/ساعة)"
+      },
+      {
+        "key": "عمق التفريغ (DOD)",
+        "value": "≥ 95%"
+      },
+      {
+        "key": "عمر الدورة",
+        "value": "≥ 6,000 دورة"
+      },
+      {
+        "key": "بروتوكول الاتصال",
+        "value": "RS485 / CAN"
+      },
+      {
+        "key": "مستوى الحماية",
+        "value": "IP21"
+      }
+    ],
+    "delivery": {
+      "aleppo": "1 يوم",
+      "other": "3 أيام"
+    },
+    "guarantee": "7 سنوات2",
+    "cancellationPolicy": "يمكن إلغاء الطلب قبل الشحن مجاناً.",
+    "stores": [
+      {
+        "id": "aleppo",
+        "name": "العزيزية",
+        "city": "حلب",
+        "address": "شارع سينما أوغاريت, مقابل مدرسة المحبة"
+      },
+      {
+        "id": "damascus",
+        "name": "القصور",
+        "city": "دمشق",
+        "address": "القصور, شارع الكندي"
+      }
+    ],
+    "comments": [],
+    "faq": [
+      {
+        "question": "هل توفر إنفنيت أنظمة طاقة شمسية متكاملة؟",
+        "answer": "نعم، نوفر حلولاً وأنظمة طاقة شمسية يتم اختيار مكوناتها وفق احتياجات العميل وطبيعة الأحمال."
+      },
+      {
+        "question": "كيف أعرف حجم منظومة الطاقة الشمسية التي أحتاجها؟",
+        "answer": "يتم تحديد حجم المنظومة بناءً على الأحمال، معدل الاستهلاك، ساعات التشغيل، الطاقة المطلوبة، والمساحة المتاحة للألواح."
+      },
+      {
+        "question": "هل توفرون معاينة ودراسة للموقع؟",
+        "answer": "نعم، تتوفر المعاينة والدراسة الفنية للمشاريع والأنظمة التي تحتاج إلى تقييم ميداني."
+      },
+      {
+        "question": "هل يمكن توسعة المنظومة الشمسية مستقبلاً؟",
+        "answer": "يمكن ذلك في بعض الأنظمة، ويعتمد على تصميم المنظومة وقدرة الإنفرتر والبطاريات والمساحة المتاحة."
+      },
+      {
+        "question": "هل توفرون تركيب وصيانة أنظمة الطاقة الشمسية؟",
+        "answer": "تتوفر خدمات التركيب والدعم والصيانة بحسب نوع المشروع والمنظومة والخدمات المتفق عليها."
+      }
+    ],
+    "mainSpecs": [
+      {
+        "title": "بطارية LiFePO4",
+        "desc": "أمان عالي وعمر طويل"
+      },
+      {
+        "title": "BMS ذكي",
+        "desc": "حماية متعددة"
+      },
+      {
+        "title": "واي فاي مدمج",
+        "desc": "مراقبة عن بُعد"
+      }
+    ],
+    "url": "https://infinite-sy.com/products/felicity-fla-24100",
+    "local_images": [
+      "images/felicity-fla-24100/01.png",
+      "images/felicity-fla-24100/02.png",
+      "images/felicity-fla-24100/03.png",
+      "images/felicity-fla-24100/04.png",
+      "images/felicity-fla-24100/05.png",
+      "images/felicity-fla-24100/06.png"
+    ],
+    "local_video": "videos/felicity-batteries.mp4",
+    "status_ar": "اسألنا عن السعر",
+    "currency": "USD"
+  },
+  {
+    "id": "felicity-fla-24200",
+    "type": "ask-us",
+    "category": {
+      "id": "solar",
+      "name": "طاقة شمسية",
+      "image": "https://infinite-sy.com/imgs/categories/battery.jpg"
+    },
+    "code": "X17",
+    "name": "Felicity FLA 200A 24V بطارية",
+    "description": "توسع قابل للزيادة حتى 15 وحدة متصلة على التوازي.\n\nواي فاي مدمج للمراقبة عن بُعد لبيانات حزمة البطارية.\n\nتركيب مرن: إما مثبت على الحائط أو على الأرض.\n\nتقنية LiFePO4 (فوسفات الحديد الليثيوم): أداء أمان أعلى وعمر دورة أطول.\n\nحماية متعددة مع نظام إدارة بطارية (BMS) ذكي مدمج، وقاطع دارة (بريكر)، ومصهر (فيوز).\n\nتوافق مع العلامات التجارية الرائدة للعاكسات (الإنفرترات).\n\nضمان طويل يصل إلى 10 سنوات.\n\nشهادة FLA24200: UN38.3 (خاصة بنقل البطاريات بأمان).",
+    "originalPrice": 0,
+    "price": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "images": [
+      "https://infinite-sy.com/imgs/products/felicity-fla-24200/1.png",
+      "https://infinite-sy.com/imgs/products/felicity-fla-24200/2.png",
+      "https://infinite-sy.com/imgs/products/felicity-fla-24200/3.png",
+      "https://infinite-sy.com/imgs/products/felicity-fla-24200/4.png",
+      "https://infinite-sy.com/imgs/products/felicity-fla-24200/5.png",
+      "https://infinite-sy.com/imgs/products/felicity-fla-24200/6.png"
+    ],
+    "video": "",
+    "specifications": [
+      {
+        "key": "الموديل",
+        "value": "FLA24200"
+      },
+      {
+        "key": "جهد التشغيل",
+        "value": "22.4 - 28.8 فولت"
+      },
+      {
+        "key": "الطاقة (السعة)",
+        "value": "5 كيلوواط/ساعة"
+      },
+      {
+        "key": "قابلية التوسع",
+        "value": "حتى 15 وحدة على التوازي (75 كيلوواط/ساعة)"
+      },
+      {
+        "key": "عمق التفريغ (DOD)",
+        "value": "≥ 95%"
+      },
+      {
+        "key": "عمر الدورة",
+        "value": "≥ 6,000 دورة"
+      },
+      {
+        "key": "بروتوكول الاتصال",
+        "value": "RS485 / CAN"
+      },
+      {
+        "key": "مستوى الحماية",
+        "value": "IP21"
+      }
+    ],
+    "delivery": {
+      "aleppo": "1 يوم",
+      "other": "3 أيام"
+    },
+    "guarantee": "10 سنوات",
+    "cancellationPolicy": "يمكن إلغاء الطلب قبل الشحن مجاناً.",
+    "stores": [
+      {
+        "id": "aleppo",
+        "name": "العزيزية",
+        "city": "حلب",
+        "address": "شارع سينما أوغاريت, مقابل مدرسة المحبة"
+      },
+      {
+        "id": "damascus",
+        "name": "القصور",
+        "city": "دمشق",
+        "address": "القصور, شارع الكندي"
+      }
+    ],
+    "comments": [],
+    "faq": [
+      {
+        "question": "هل توفر إنفنيت أنظمة طاقة شمسية متكاملة؟",
+        "answer": "نعم، نوفر حلولاً وأنظمة طاقة شمسية يتم اختيار مكوناتها وفق احتياجات العميل وطبيعة الأحمال."
+      },
+      {
+        "question": "كيف أعرف حجم منظومة الطاقة الشمسية التي أحتاجها؟",
+        "answer": "يتم تحديد حجم المنظومة بناءً على الأحمال، معدل الاستهلاك، ساعات التشغيل، الطاقة المطلوبة، والمساحة المتاحة للألواح."
+      },
+      {
+        "question": "هل توفرون معاينة ودراسة للموقع؟",
+        "answer": "نعم، تتوفر المعاينة والدراسة الفنية للمشاريع والأنظمة التي تحتاج إلى تقييم ميداني."
+      },
+      {
+        "question": "هل يمكن توسعة المنظومة الشمسية مستقبلاً؟",
+        "answer": "يمكن ذلك في بعض الأنظمة، ويعتمد على تصميم المنظومة وقدرة الإنفرتر والبطاريات والمساحة المتاحة."
+      },
+      {
+        "question": "هل توفرون تركيب وصيانة أنظمة الطاقة الشمسية؟",
+        "answer": "تتوفر خدمات التركيب والدعم والصيانة بحسب نوع المشروع والمنظومة والخدمات المتفق عليها."
+      }
+    ],
+    "mainSpecs": [
+      {
+        "title": "بطارية LiFePO4",
+        "desc": "أمان عالي وعمر طويل"
+      },
+      {
+        "title": "BMS ذكي",
+        "desc": "حماية متعددة"
+      },
+      {
+        "title": "واي فاي مدمج",
+        "desc": "مراقبة عن بُعد"
+      }
+    ],
+    "url": "https://infinite-sy.com/products/felicity-fla-24200",
+    "local_images": [
+      "images/felicity-fla-24200/01.png",
+      "images/felicity-fla-24200/02.png",
+      "images/felicity-fla-24200/03.png",
+      "images/felicity-fla-24200/04.png",
+      "images/felicity-fla-24200/05.png",
+      "images/felicity-fla-24200/06.png"
+    ],
+    "local_video": null,
+    "status_ar": "اسألنا عن السعر",
+    "currency": "USD"
+  },
+  {
+    "id": "felicity-fla-48100",
+    "type": "ask-us",
+    "category": {
+      "id": "solar",
+      "name": "طاقة شمسية",
+      "image": "https://infinite-sy.com/imgs/categories/battery.jpg"
+    },
+    "code": "X18",
+    "name": "Felicity FLA 100A 48V بطارية",
+    "description": "نظام إطفاء حريق مدمج.\n\nتوسع قابل للزيادة حتى 15 وحدة متصلة على التوازي.\n\nواي فاي مدمج للمراقبة عن بُعد لبيانات حزمة البطارية.\n\nتقنية LiFePO4 (فوسفات الحديد الليثيوم): أداء أمان أعلى وعمر دورة أطول.\n\nحماية متعددة مع نظام إدارة بطارية (BMS) ذكي مدمج، وقاطع دارة (بريكر)، ومصهر (فيوز).\n\nتوافق مع العلامات التجارية الرائدة للعاكسات (الإنفرترات).\n\nضمان طويل يصل إلى 7 سنوات.\n\nشهادات FLA48100: UN38.3، CE-EMC، IEC 62619.",
+    "originalPrice": 0,
+    "price": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "images": [
+      "https://infinite-sy.com/imgs/products/felicity-fla-48100/1.png",
+      "https://infinite-sy.com/imgs/products/felicity-fla-48100/2.png",
+      "https://infinite-sy.com/imgs/products/felicity-fla-48100/3.png",
+      "https://infinite-sy.com/imgs/products/felicity-fla-48100/4.png",
+      "https://infinite-sy.com/imgs/products/felicity-fla-48100/5.png",
+      "https://infinite-sy.com/imgs/products/felicity-fla-48100/6.png"
+    ],
+    "video": "https://www.youtube.com/watch?v=Xi4tNUTzYkA",
+    "specifications": [
+      {
+        "key": "الموديل",
+        "value": "FLA48100"
+      },
+      {
+        "key": "جهد التشغيل",
+        "value": "44.8 - 57.6 فولت"
+      },
+      {
+        "key": "الطاقة (السعة)",
+        "value": "5.12 كيلوواط/ساعة"
+      },
+      {
+        "key": "قابلية التوسع",
+        "value": "حتى 15 وحدة على التوازي (76.8 كيلوواط/ساعة)"
+      },
+      {
+        "key": "عمق التفريغ (DOD)",
+        "value": "≥ 95%"
+      },
+      {
+        "key": "عمر الدورة",
+        "value": "≥ 6,000 دورة"
+      },
+      {
+        "key": "بروتوكول الاتصال",
+        "value": "RS485 / CAN"
+      },
+      {
+        "key": "مستوى الحماية",
+        "value": "IP21"
+      }
+    ],
+    "delivery": {
+      "aleppo": "1 يوم",
+      "other": "3 أيام"
+    },
+    "guarantee": "7 سنوات",
+    "cancellationPolicy": "يمكن إلغاء الطلب قبل الشحن مجاناً.",
+    "stores": [
+      {
+        "id": "aleppo",
+        "name": "العزيزية",
+        "city": "حلب",
+        "address": "شارع سينما أوغاريت, مقابل مدرسة المحبة"
+      },
+      {
+        "id": "damascus",
+        "name": "القصور",
+        "city": "دمشق",
+        "address": "القصور, شارع الكندي"
+      }
+    ],
+    "comments": [],
+    "faq": [
+      {
+        "question": "هل توفر إنفنيت أنظمة طاقة شمسية متكاملة؟",
+        "answer": "نعم، نوفر حلولاً وأنظمة طاقة شمسية يتم اختيار مكوناتها وفق احتياجات العميل وطبيعة الأحمال."
+      },
+      {
+        "question": "كيف أعرف حجم منظومة الطاقة الشمسية التي أحتاجها؟",
+        "answer": "يتم تحديد حجم المنظومة بناءً على الأحمال، معدل الاستهلاك، ساعات التشغيل، الطاقة المطلوبة، والمساحة المتاحة للألواح."
+      },
+      {
+        "question": "هل توفرون معاينة ودراسة للموقع؟",
+        "answer": "نعم، تتوفر المعاينة والدراسة الفنية للمشاريع والأنظمة التي تحتاج إلى تقييم ميداني."
+      },
+      {
+        "question": "هل يمكن توسعة المنظومة الشمسية مستقبلاً؟",
+        "answer": "يمكن ذلك في بعض الأنظمة، ويعتمد على تصميم المنظومة وقدرة الإنفرتر والبطاريات والمساحة المتاحة."
+      },
+      {
+        "question": "هل توفرون تركيب وصيانة أنظمة الطاقة الشمسية؟",
+        "answer": "تتوفر خدمات التركيب والدعم والصيانة بحسب نوع المشروع والمنظومة والخدمات المتفق عليها."
+      }
+    ],
+    "mainSpecs": [
+      {
+        "title": "بطارية LiFePO4",
+        "desc": "أمان عالي وعمر طويل"
+      },
+      {
+        "title": "إطفاء حريق مدمج",
+        "desc": "حماية إضافية"
+      },
+      {
+        "title": "واي فاي مدمج",
+        "desc": "مراقبة عن بُعد"
+      }
+    ],
+    "url": "https://infinite-sy.com/products/felicity-fla-48100",
+    "local_images": [
+      "images/felicity-fla-48100/01.png",
+      "images/felicity-fla-48100/02.png",
+      "images/felicity-fla-48100/03.png",
+      "images/felicity-fla-48100/04.png",
+      "images/felicity-fla-48100/05.png",
+      "images/felicity-fla-48100/06.png"
+    ],
+    "local_video": "videos/felicity-batteries.mp4",
+    "status_ar": "اسألنا عن السعر",
+    "currency": "USD"
+  },
+  {
+    "id": "felicity-fla-48200",
+    "type": "ask-us",
+    "category": {
+      "id": "solar",
+      "name": "طاقة شمسية",
+      "image": "https://infinite-sy.com/imgs/categories/battery.jpg"
+    },
+    "code": "X19",
+    "name": "Felicity FLA 200A 48V بطارية",
+    "description": "نظام إطفاء حريق مدمج.\n\nتوسع قابل للزيادة حتى 15 وحدة متصلة على التوازي.\n\nواي فاي مدمج للمراقبة عن بُعد لبيانات حزمة البطارية.\n\nتقنية LiFePO4 (فوسفات الحديد الليثيوم): أداء أمان أعلى وعمر دورة أطول.\n\nحماية متعددة مع نظام إدارة بطارية (BMS) ذكي مدمج، وقاطع دارة (بريكر)، ومصهر (فيوز).\n\nتوافق مع العلامات التجارية الرائدة للعاكسات (الإنفرترات).\n\nضمان طويل يصل إلى 7 سنوات.\n\nشهادات FLA48200: UN38.3، CE-EMC، IEC 62619، CB.",
+    "originalPrice": 0,
+    "price": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "images": [
+      "https://infinite-sy.com/imgs/products/felicity-fla-48200/1.png",
+      "https://infinite-sy.com/imgs/products/felicity-fla-48200/2.png",
+      "https://infinite-sy.com/imgs/products/felicity-fla-48200/3.png",
+      "https://infinite-sy.com/imgs/products/felicity-fla-48200/4.png",
+      "https://infinite-sy.com/imgs/products/felicity-fla-48200/5.png",
+      "https://infinite-sy.com/imgs/products/felicity-fla-48200/6.png"
+    ],
+    "video": "",
+    "specifications": [
+      {
+        "key": "الموديل",
+        "value": "FLA48200"
+      },
+      {
+        "key": "جهد التشغيل",
+        "value": "44.8 - 57.6 فولت"
+      },
+      {
+        "key": "الطاقة (السعة)",
+        "value": "10 كيلوواط/ساعة"
+      },
+      {
+        "key": "قابلية التوسع",
+        "value": "حتى 15 وحدة على التوازي (150 كيلوواط/ساعة)"
+      },
+      {
+        "key": "عمق التفريغ (DOD)",
+        "value": "≥ 95%"
+      },
+      {
+        "key": "عمر الدورة",
+        "value": "≥ 6,000 دورة"
+      },
+      {
+        "key": "بروتوكول الاتصال",
+        "value": "RS485 / CAN"
+      },
+      {
+        "key": "مستوى الحماية",
+        "value": "IP21"
+      }
+    ],
+    "delivery": {
+      "aleppo": "1 يوم",
+      "other": "3 أيام"
+    },
+    "guarantee": "7 سنوات",
+    "cancellationPolicy": "يمكن إلغاء الطلب قبل الشحن مجاناً.",
+    "stores": [
+      {
+        "id": "aleppo",
+        "name": "العزيزية",
+        "city": "حلب",
+        "address": "شارع سينما أوغاريت, مقابل مدرسة المحبة"
+      },
+      {
+        "id": "damascus",
+        "name": "القصور",
+        "city": "دمشق",
+        "address": "القصور, شارع الكندي"
+      }
+    ],
+    "comments": [],
+    "faq": [
+      {
+        "question": "هل توفر إنفنيت أنظمة طاقة شمسية متكاملة؟",
+        "answer": "نعم، نوفر حلولاً وأنظمة طاقة شمسية يتم اختيار مكوناتها وفق احتياجات العميل وطبيعة الأحمال."
+      },
+      {
+        "question": "كيف أعرف حجم منظومة الطاقة الشمسية التي أحتاجها؟",
+        "answer": "يتم تحديد حجم المنظومة بناءً على الأحمال، معدل الاستهلاك، ساعات التشغيل، الطاقة المطلوبة، والمساحة المتاحة للألواح."
+      },
+      {
+        "question": "هل توفرون معاينة ودراسة للموقع؟",
+        "answer": "نعم، تتوفر المعاينة والدراسة الفنية للمشاريع والأنظمة التي تحتاج إلى تقييم ميداني."
+      },
+      {
+        "question": "هل يمكن توسعة المنظومة الشمسية مستقبلاً؟",
+        "answer": "يمكن ذلك في بعض الأنظمة، ويعتمد على تصميم المنظومة وقدرة الإنفرتر والبطاريات والمساحة المتاحة."
+      },
+      {
+        "question": "هل توفرون تركيب وصيانة أنظمة الطاقة الشمسية؟",
+        "answer": "تتوفر خدمات التركيب والدعم والصيانة بحسب نوع المشروع والمنظومة والخدمات المتفق عليها."
+      }
+    ],
+    "mainSpecs": [
+      {
+        "title": "بطارية LiFePO4",
+        "desc": "أمان عالي وعمر طويل"
+      },
+      {
+        "title": "إطفاء حريق مدمج",
+        "desc": "حماية إضافية"
+      },
+      {
+        "title": "واي فاي مدمج",
+        "desc": "مراقبة عن بُعد"
+      }
+    ],
+    "url": "https://infinite-sy.com/products/felicity-fla-48200",
+    "local_images": [
+      "images/felicity-fla-48200/01.png",
+      "images/felicity-fla-48200/02.png",
+      "images/felicity-fla-48200/03.png",
+      "images/felicity-fla-48200/04.png",
+      "images/felicity-fla-48200/05.png",
+      "images/felicity-fla-48200/06.png"
+    ],
+    "local_video": null,
+    "status_ar": "اسألنا عن السعر",
+    "currency": "USD"
+  },
+  {
+    "id": "felicity-fla-48300",
+    "type": "ask-us",
+    "category": {
+      "id": "solar",
+      "name": "طاقة شمسية",
+      "image": "https://infinite-sy.com/imgs/categories/battery.jpg"
+    },
+    "code": "X20",
+    "name": "Felicity FLA 300A 48V بطارية",
+    "description": "تقنية LiFePO4 (فوسفات الحديد الليثيوم): أداء أمان أعلى وعمر دورة أطول.\n\nحماية متعددة مع نظام إدارة بطارية (BMS) ذكي مدمج، وقاطع دارة (بريكر)، ومصهر (فيوز).\n\nتركيب مرن: إما مثبت على الحائط أو على الأرض.\n\nتوافق مع العلامات التجارية الرائدة للعاكسات (الإنفرترات).\n\nتوسع قابل للزيادة حتى 15 وحدة متصلة على التوازي.\n\nواي فاي مدمج للمراقبة عن بُعد لبيانات حزمة البطارية.\n\nمزودة بنظام إطفاء حريق بالهباء الجوي (Aerosol).\n\nإمكانية استبدال مصهر البطارية بسهولة عند انقطاعه.\n\nشهادات FLA48300: UN38.3، CE-EMC، IEC 62619.",
+    "originalPrice": 0,
+    "price": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "images": [
+      "https://infinite-sy.com/imgs/products/felicity-fla-48300/1.png",
+      "https://infinite-sy.com/imgs/products/felicity-fla-48300/2.png",
+      "https://infinite-sy.com/imgs/products/felicity-fla-48300/3.png",
+      "https://infinite-sy.com/imgs/products/felicity-fla-48300/4.png",
+      "https://infinite-sy.com/imgs/products/felicity-fla-48300/5.png",
+      "https://infinite-sy.com/imgs/products/felicity-fla-48300/6.png"
+    ],
+    "video": "",
+    "specifications": [
+      {
+        "key": "الموديل",
+        "value": "FLA48300"
+      },
+      {
+        "key": "جهد التشغيل",
+        "value": "44.8 - 57.6 فولت"
+      },
+      {
+        "key": "الطاقة (السعة)",
+        "value": "15 كيلوواط/ساعة"
+      },
+      {
+        "key": "قابلية التوسع",
+        "value": "حتى 15 وحدة على التوازي (225 كيلوواط/ساعة)"
+      },
+      {
+        "key": "عمق التفريغ (DOD)",
+        "value": "≥ 95%"
+      },
+      {
+        "key": "عمر الدورة",
+        "value": "≥ 6,000 دورة"
+      },
+      {
+        "key": "بروتوكول الاتصال",
+        "value": "RS485 / CAN"
+      },
+      {
+        "key": "مستوى الحماية",
+        "value": "IP21"
+      }
+    ],
+    "delivery": {
+      "aleppo": "1 يوم",
+      "other": "3 أيام"
+    },
+    "guarantee": "7 سنوات",
+    "cancellationPolicy": "يمكن إلغاء الطلب قبل الشحن مجاناً.",
+    "stores": [
+      {
+        "id": "aleppo",
+        "name": "العزيزية",
+        "city": "حلب",
+        "address": "شارع سينما أوغاريت, مقابل مدرسة المحبة"
+      },
+      {
+        "id": "damascus",
+        "name": "القصور",
+        "city": "دمشق",
+        "address": "القصور, شارع الكندي"
+      }
+    ],
+    "comments": [],
+    "faq": [
+      {
+        "question": "هل توفر إنفنيت أنظمة طاقة شمسية متكاملة؟",
+        "answer": "نعم، نوفر حلولاً وأنظمة طاقة شمسية يتم اختيار مكوناتها وفق احتياجات العميل وطبيعة الأحمال."
+      },
+      {
+        "question": "كيف أعرف حجم منظومة الطاقة الشمسية التي أحتاجها؟",
+        "answer": "يتم تحديد حجم المنظومة بناءً على الأحمال، معدل الاستهلاك، ساعات التشغيل، الطاقة المطلوبة، والمساحة المتاحة للألواح."
+      },
+      {
+        "question": "هل توفرون معاينة ودراسة للموقع؟",
+        "answer": "نعم، تتوفر المعاينة والدراسة الفنية للمشاريع والأنظمة التي تحتاج إلى تقييم ميداني."
+      },
+      {
+        "question": "هل يمكن توسعة المنظومة الشمسية مستقبلاً؟",
+        "answer": "يمكن ذلك في بعض الأنظمة، ويعتمد على تصميم المنظومة وقدرة الإنفرتر والبطاريات والمساحة المتاحة."
+      },
+      {
+        "question": "هل توفرون تركيب وصيانة أنظمة الطاقة الشمسية؟",
+        "answer": "تتوفر خدمات التركيب والدعم والصيانة بحسب نوع المشروع والمنظومة والخدمات المتفق عليها."
+      }
+    ],
+    "mainSpecs": [
+      {
+        "title": "بطارية LiFePO4",
+        "desc": "أمان عالي وعمر طويل"
+      },
+      {
+        "title": "إطفاء حريق بالهباء",
+        "desc": "حماية إضافية"
+      },
+      {
+        "title": "واي فاي مدمج",
+        "desc": "مراقبة عن بُعد"
+      }
+    ],
+    "url": "https://infinite-sy.com/products/felicity-fla-48300",
+    "local_images": [
+      "images/felicity-fla-48300/01.png",
+      "images/felicity-fla-48300/02.png",
+      "images/felicity-fla-48300/03.png",
+      "images/felicity-fla-48300/04.png",
+      "images/felicity-fla-48300/05.png",
+      "images/felicity-fla-48300/06.png"
+    ],
+    "local_video": null,
+    "status_ar": "اسألنا عن السعر",
+    "currency": "USD"
+  },
+  {
+    "id": "felicity-fla-48300tg",
+    "type": "ask-us",
+    "category": {
+      "id": "solar",
+      "name": "طاقة شمسية",
+      "image": "https://infinite-sy.com/imgs/categories/battery.jpg"
+    },
+    "code": "X21",
+    "name": "Felicity FLA TG2 300A 48V بطارية",
+    "description": "LiFePO4 + 6,000 دورة + 160 أمبير\nكيمياء فوسفات الحديد الليثيوم مع عمر دورة يصل إلى ≥6,000 دورة وتيار مستمر للشحن/التفريغ يصل إلى 160 أمبير.\n\n160 أمبير\nأقصى تيار مستمر للشحن والتفريغ.\n\n15 كيلوواط/ساعة\nالسعة الاسمية للطاقة.\n\nتركيب على الحائط أو الأرض\nتركيب مرن يناسب أي مساحة.\n\nتوافق واسع مع العاكسات\nيعمل مع العلامات التجارية الرائدة للإنفرترات.\n\nنظام BMS ذكي + مراقبة عن بُعد\nواي فاي وبلوتوث مدمجان لعرض بيانات البطارية في الوقت الفعلي عبر تطبيق Fsolar Smart Cloud.\n\nإطفاء حريق بالهباء الجوي (Aerosol)\nنظام إطفاء حريق مدمج يعمل بالهباء الجوي.\n\n≥95% DOD (عمق التفريغ)\nسعة قابلة للاستخدام بعمق تفريغ رائد في الصناعة.\n\nحماية متعددة الطبقات\nBMS · قاطع دارة (بريكر) · مصهر (فيوز).",
+    "originalPrice": 0,
+    "price": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "images": [
+      "https://infinite-sy.com/imgs/products/felicity-fla-48300tg/1.png",
+      "https://infinite-sy.com/imgs/products/felicity-fla-48300tg/2.png",
+      "https://infinite-sy.com/imgs/products/felicity-fla-48300tg/3.png",
+      "https://infinite-sy.com/imgs/products/felicity-fla-48300tg/4.png",
+      "https://infinite-sy.com/imgs/products/felicity-fla-48300tg/5.png",
+      "https://infinite-sy.com/imgs/products/felicity-fla-48300tg/6.png"
+    ],
+    "video": "",
+    "specifications": [
+      {
+        "key": "الموديل",
+        "value": "FLA48300TG2"
+      },
+      {
+        "key": "الطاقة الاسمية (السعة)",
+        "value": "15 كيلوواط/ساعة"
+      },
+      {
+        "key": "الجهد الاسمي",
+        "value": "51.2 فولت"
+      },
+      {
+        "key": "أقصى تيار مستمر للشحن / التفريغ",
+        "value": "160 أمبير"
+      },
+      {
+        "key": "أقصى تيار ذروة (لمدة 15 ثانية)",
+        "value": "230 أمبير"
+      },
+      {
+        "key": "أقصى قدرة للشحن / التفريغ",
+        "value": "8,000 واط"
+      },
+      {
+        "key": "عمق التفريغ (DOD)",
+        "value": "≥ 95%"
+      },
+      {
+        "key": "عمر الدورة",
+        "value": "≥ 6,000 دورة (عند 0.5C، 25°C، 90% DOD، نهاية العمر عند 70% من السعة)"
+      },
+      {
+        "key": "بروتوكولات الاتصال",
+        "value": "RS485 · CAN · WiFi · Bluetooth"
+      }
+    ],
+    "delivery": {
+      "aleppo": "1 يوم",
+      "other": "3 أيام"
+    },
+    "guarantee": "7 سنوات",
+    "cancellationPolicy": "يمكن إلغاء الطلب قبل الشحن مجاناً.",
+    "stores": [
+      {
+        "id": "aleppo",
+        "name": "العزيزية",
+        "city": "حلب",
+        "address": "شارع سينما أوغاريت, مقابل مدرسة المحبة"
+      },
+      {
+        "id": "damascus",
+        "name": "القصور",
+        "city": "دمشق",
+        "address": "القصور, شارع الكندي"
+      }
+    ],
+    "comments": [],
+    "faq": [
+      {
+        "question": "هل توفر إنفنيت أنظمة طاقة شمسية متكاملة؟",
+        "answer": "نعم، نوفر حلولاً وأنظمة طاقة شمسية يتم اختيار مكوناتها وفق احتياجات العميل وطبيعة الأحمال."
+      },
+      {
+        "question": "كيف أعرف حجم منظومة الطاقة الشمسية التي أحتاجها؟",
+        "answer": "يتم تحديد حجم المنظومة بناءً على الأحمال، معدل الاستهلاك، ساعات التشغيل، الطاقة المطلوبة، والمساحة المتاحة للألواح."
+      },
+      {
+        "question": "هل توفرون معاينة ودراسة للموقع؟",
+        "answer": "نعم، تتوفر المعاينة والدراسة الفنية للمشاريع والأنظمة التي تحتاج إلى تقييم ميداني."
+      },
+      {
+        "question": "هل يمكن توسعة المنظومة الشمسية مستقبلاً؟",
+        "answer": "يمكن ذلك في بعض الأنظمة، ويعتمد على تصميم المنظومة وقدرة الإنفرتر والبطاريات والمساحة المتاحة."
+      },
+      {
+        "question": "هل توفرون تركيب وصيانة أنظمة الطاقة الشمسية؟",
+        "answer": "تتوفر خدمات التركيب والدعم والصيانة بحسب نوع المشروع والمنظومة والخدمات المتفق عليها."
+      }
+    ],
+    "mainSpecs": [
+      {
+        "title": "بطارية LiFePO4",
+        "desc": "أمان عالي وعمر طويل"
+      },
+      {
+        "title": "BMS ذكي",
+        "desc": "مراقبة عبر WiFi/Bluetooth"
+      },
+      {
+        "title": "إطفاء حريق مدمج",
+        "desc": "نظام Aerosol"
+      }
+    ],
+    "url": "https://infinite-sy.com/products/felicity-fla-48300tg",
+    "local_images": [
+      "images/felicity-fla-48300tg/01.png",
+      "images/felicity-fla-48300tg/02.png",
+      "images/felicity-fla-48300tg/03.png",
+      "images/felicity-fla-48300tg/04.png",
+      "images/felicity-fla-48300tg/05.png",
+      "images/felicity-fla-48300tg/06.png"
+    ],
+    "local_video": null,
+    "status_ar": "اسألنا عن السعر",
+    "currency": "USD"
+  },
+  {
+    "id": "felicity-fla-48500",
+    "type": "ask-us",
+    "category": {
+      "id": "solar",
+      "name": "طاقة شمسية",
+      "image": "https://infinite-sy.com/imgs/categories/battery.jpg"
+    },
+    "code": "X22",
+    "name": "Felicity FLA 500A 48V بطارية",
+    "description": "توسع قابل للزيادة حتى 375 كيلوواط/ساعة عند التوصيل على التوازي.\n\nتركيب مرن: إما مثبت على الحائط أو على الأرض.\n\nتقنية LiFePO4 (فوسفات الحديد الليثيوم): أداء أمان أعلى وعمر دورة أطول.\n\nحماية متعددة مع نظام إدارة بطارية (BMS) ذكي مدمج، وقاطع دارة (بريكر)، ومصهر (فيوز).\n\nتوافق مع العلامات التجارية الرائدة للعاكسات (الإنفرترات).\n\nضمان طويل يصل إلى 7 سنوات.\n\nالشهادات: UN38.3، CE-EMC، IEC 62619.",
+    "originalPrice": 0,
+    "price": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "images": [
+      "https://infinite-sy.com/imgs/products/felicity-fla-48500/1.png",
+      "https://infinite-sy.com/imgs/products/felicity-fla-48500/2.png",
+      "https://infinite-sy.com/imgs/products/felicity-fla-48500/3.png",
+      "https://infinite-sy.com/imgs/products/felicity-fla-48500/4.png",
+      "https://infinite-sy.com/imgs/products/felicity-fla-48500/5.png",
+      "https://infinite-sy.com/imgs/products/felicity-fla-48500/6.png"
+    ],
+    "video": "",
+    "specifications": [
+      {
+        "key": "الموديل",
+        "value": "FLA48500"
+      },
+      {
+        "key": "جهد التشغيل",
+        "value": "44.8 - 57.6 فولت"
+      },
+      {
+        "key": "الطاقة (السعة)",
+        "value": "25 كيلوواط/ساعة"
+      },
+      {
+        "key": "قابلية التوسع",
+        "value": "حتى 15 وحدة على التوازي (375 كيلوواط/ساعة)"
+      },
+      {
+        "key": "عمق التفريغ (DOD)",
+        "value": "≥ 95%"
+      },
+      {
+        "key": "عمر الدورة",
+        "value": "≥ 6,000 دورة"
+      },
+      {
+        "key": "بروتوكول الاتصال",
+        "value": "RS485 / CAN"
+      },
+      {
+        "key": "مستوى الحماية",
+        "value": "IP21"
+      }
+    ],
+    "delivery": {
+      "aleppo": "1 يوم",
+      "other": "3 أيام"
+    },
+    "guarantee": "7 سنوات",
+    "cancellationPolicy": "يمكن إلغاء الطلب قبل الشحن مجاناً.",
+    "stores": [
+      {
+        "id": "aleppo",
+        "name": "العزيزية",
+        "city": "حلب",
+        "address": "شارع سينما أوغاريت, مقابل مدرسة المحبة"
+      },
+      {
+        "id": "damascus",
+        "name": "القصور",
+        "city": "دمشق",
+        "address": "القصور, شارع الكندي"
+      }
+    ],
+    "comments": [],
+    "faq": [
+      {
+        "question": "هل توفر إنفنيت أنظمة طاقة شمسية متكاملة؟",
+        "answer": "نعم، نوفر حلولاً وأنظمة طاقة شمسية يتم اختيار مكوناتها وفق احتياجات العميل وطبيعة الأحمال."
+      },
+      {
+        "question": "كيف أعرف حجم منظومة الطاقة الشمسية التي أحتاجها؟",
+        "answer": "يتم تحديد حجم المنظومة بناءً على الأحمال، معدل الاستهلاك، ساعات التشغيل، الطاقة المطلوبة، والمساحة المتاحة للألواح."
+      },
+      {
+        "question": "هل توفرون معاينة ودراسة للموقع؟",
+        "answer": "نعم، تتوفر المعاينة والدراسة الفنية للمشاريع والأنظمة التي تحتاج إلى تقييم ميداني."
+      },
+      {
+        "question": "هل يمكن توسعة المنظومة الشمسية مستقبلاً؟",
+        "answer": "يمكن ذلك في بعض الأنظمة، ويعتمد على تصميم المنظومة وقدرة الإنفرتر والبطاريات والمساحة المتاحة."
+      },
+      {
+        "question": "هل توفرون تركيب وصيانة أنظمة الطاقة الشمسية؟",
+        "answer": "تتوفر خدمات التركيب والدعم والصيانة بحسب نوع المشروع والمنظومة والخدمات المتفق عليها."
+      }
+    ],
+    "mainSpecs": [
+      {
+        "title": "بطارية LiFePO4",
+        "desc": "أمان عالي وعمر طويل"
+      },
+      {
+        "title": "سعة كبيرة",
+        "desc": "25 كيلوواط/ساعة"
+      },
+      {
+        "title": "قابلية توسع",
+        "desc": "حتى 375 كيلوواط/ساعة"
+      }
+    ],
+    "url": "https://infinite-sy.com/products/felicity-fla-48500",
+    "local_images": [
+      "images/felicity-fla-48500/01.png",
+      "images/felicity-fla-48500/02.png",
+      "images/felicity-fla-48500/03.png",
+      "images/felicity-fla-48500/04.png",
+      "images/felicity-fla-48500/05.png",
+      "images/felicity-fla-48500/06.png"
+    ],
+    "local_video": null,
+    "status_ar": "اسألنا عن السعر",
+    "currency": "USD"
+  },
+  {
+    "id": "must-200-24",
+    "type": "ask-us",
+    "category": {
+      "id": "solar",
+      "name": "طاقة شمسية",
+      "image": "https://infinite-sy.com/imgs/categories/battery.jpg"
+    },
+    "code": "X23",
+    "name": "Must 200A 24V بطارية",
+    "description": "مرن، مدمج، وسهل التركيب — صُمم هذا الإصدار LP1600 بثلاثة خيارات تركيب قابلة للتكيف: تثبيت على الحائط، أو تكديس (حتى 5 وحدات)، أو تركيب على رف (Rack). مثالي للمنازل، تجهيزات الاتصالات، وتخزين الطاقة التجاري الخفيف، مما يتيح للمستخدمين تحسين المساحة دون التأثير على الأداء.\n\nتصميم شامل 3 في 1: تركيب على الحائط، أو تكديس، أو على رف.\n\nنمطي (Modular): حتى 40 وحدة على التوازي.\n\nأقصى قدرة خرج: من 2.5 كيلوواط إلى 5 كيلوواط.\n\nنظام BMS ذكي مع WiFi وشاشة LCD مدمجة.\n\nعمر طويل: أكثر من 6000 دورة عند 80% عمق تفريغ (DOD)، ودرجة حرارة 25°C.\n\nتوافق في الاتصال: CAN و RS485.\n\nهيكل أنيق ومتين يناسب أنظمة الطاقة الحديثة.\n\nمثالي لأنظمة الطاقة الشمسية السكنية، المحطات المتنقلة، واحتياجات الطاقة الاحتياطية.\n\nالاستخدامات المثالية:\n\nأنظمة تخزين الطاقة الشمسية السكنية (ESS).\n\nأنظمة الاحتياطي التجارية.\n\nمحطات طاقة خارج الشبكة (Off-grid).\n\nأنظمة الرفوف النمطية وإعدادات العاكسات الهجينة.",
+    "originalPrice": 0,
+    "price": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "images": [
+      "https://infinite-sy.com/imgs/products/must/must.jpg"
+    ],
+    "video": "",
+    "specifications": [
+      {
+        "key": "التصميم",
+        "value": "3 في 1: تركيب على الحائط، تكديس، رف"
+      },
+      {
+        "key": "النمطية",
+        "value": "حتى 40 وحدة على التوازي"
+      },
+      {
+        "key": "قدرة الخرج",
+        "value": "من 2.5 كيلوواط إلى 5 كيلوواط"
+      },
+      {
+        "key": "نظام BMS",
+        "value": "ذكي مع WiFi وشاشة LCD"
+      },
+      {
+        "key": "العمر الافتراضي",
+        "value": "أكثر من 6000 دورة (80% DOD)"
+      },
+      {
+        "key": "توافق الاتصال",
+        "value": "CAN و RS485"
+      }
+    ],
+    "delivery": {
+      "aleppo": "1 يوم",
+      "other": "3 أيام"
+    },
+    "guarantee": "5 سنوات",
+    "cancellationPolicy": "يمكن إلغاء الطلب قبل الشحن مجاناً.",
+    "stores": [
+      {
+        "id": "aleppo",
+        "name": "العزيزية",
+        "city": "حلب",
+        "address": "شارع سينما أوغاريت, مقابل مدرسة المحبة"
+      },
+      {
+        "id": "damascus",
+        "name": "القصور",
+        "city": "دمشق",
+        "address": "القصور, شارع الكندي"
+      }
+    ],
+    "comments": [],
+    "faq": [
+      {
+        "question": "هل توفر إنفنيت أنظمة طاقة شمسية متكاملة؟",
+        "answer": "نعم، نوفر حلولاً وأنظمة طاقة شمسية يتم اختيار مكوناتها وفق احتياجات العميل وطبيعة الأحمال."
+      },
+      {
+        "question": "كيف أعرف حجم منظومة الطاقة الشمسية التي أحتاجها؟",
+        "answer": "يتم تحديد حجم المنظومة بناءً على الأحمال، معدل الاستهلاك، ساعات التشغيل، الطاقة المطلوبة، والمساحة المتاحة للألواح."
+      },
+      {
+        "question": "هل توفرون معاينة ودراسة للموقع؟",
+        "answer": "نعم، تتوفر المعاينة والدراسة الفنية للمشاريع والأنظمة التي تحتاج إلى تقييم ميداني."
+      },
+      {
+        "question": "هل يمكن توسعة المنظومة الشمسية مستقبلاً؟",
+        "answer": "يمكن ذلك في بعض الأنظمة، ويعتمد على تصميم المنظومة وقدرة الإنفرتر والبطاريات والمساحة المتاحة."
+      },
+      {
+        "question": "هل توفرون تركيب وصيانة أنظمة الطاقة الشمسية؟",
+        "answer": "تتوفر خدمات التركيب والدعم والصيانة بحسب نوع المشروع والمنظومة والخدمات المتفق عليها."
+      }
+    ],
+    "mainSpecs": [
+      {
+        "title": "بطارية ليثيوم",
+        "desc": "كفاءة عالية"
+      },
+      {
+        "title": "BMS ذكي",
+        "desc": "مراقبة عبر WiFi"
+      },
+      {
+        "title": "عمر طويل",
+        "desc": "6000 دورة"
+      }
+    ],
+    "url": "https://infinite-sy.com/products/must-200-24",
+    "local_images": [
+      "images/must-200-24/01.jpg"
+    ],
+    "local_video": null,
+    "status_ar": "اسألنا عن السعر",
+    "currency": "USD"
+  },
+  {
+    "id": "must-300-24",
+    "type": "ask-us",
+    "category": {
+      "id": "solar",
+      "name": "طاقة شمسية",
+      "image": "https://infinite-sy.com/imgs/categories/battery.jpg"
+    },
+    "code": "X24",
+    "name": "Must 300A 24V بطارية",
+    "description": "مرن، مدمج، وسهل التركيب — صُمم هذا الإصدار LP1600 بثلاثة خيارات تركيب قابلة للتكيف: تثبيت على الحائط، أو تكديس (حتى 5 وحدات)، أو تركيب على رف (Rack). مثالي للمنازل، تجهيزات الاتصالات، وتخزين الطاقة التجاري الخفيف، مما يتيح للمستخدمين تحسين المساحة دون التأثير على الأداء.\n\nتصميم شامل 3 في 1: تركيب على الحائط، أو تكديس، أو على رف.\n\nنمطي (Modular): حتى 40 وحدة على التوازي.\n\nأقصى قدرة خرج: من 2.5 كيلوواط إلى 5 كيلوواط.\n\nنظام BMS ذكي مع WiFi وشاشة LCD مدمجة.\n\nعمر طويل: أكثر من 6000 دورة عند 80% عمق تفريغ (DOD)، ودرجة حرارة 25°C.\n\nتوافق في الاتصال: CAN و RS485.\n\nهيكل أنيق ومتين يناسب أنظمة الطاقة الحديثة.\n\nمثالي لأنظمة الطاقة الشمسية السكنية، المحطات المتنقلة، واحتياجات الطاقة الاحتياطية.\n\nالاستخدامات المثالية:\n\nأنظمة تخزين الطاقة الشمسية السكنية (ESS).\n\nأنظمة الاحتياطي التجارية.\n\nمحطات طاقة خارج الشبكة (Off-grid).\n\nأنظمة الرفوف النمطية وإعدادات العاكسات الهجينة.",
+    "originalPrice": 0,
+    "price": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "images": [
+      "https://infinite-sy.com/imgs/products/must/must.jpg"
+    ],
+    "video": "",
+    "specifications": [
+      {
+        "key": "التصميم",
+        "value": "3 في 1: تركيب على الحائط، تكديس، رف"
+      },
+      {
+        "key": "النمطية",
+        "value": "حتى 40 وحدة على التوازي"
+      },
+      {
+        "key": "قدرة الخرج",
+        "value": "من 2.5 كيلوواط إلى 5 كيلوواط"
+      },
+      {
+        "key": "نظام BMS",
+        "value": "ذكي مع WiFi وشاشة LCD"
+      },
+      {
+        "key": "العمر الافتراضي",
+        "value": "أكثر من 6000 دورة (80% DOD)"
+      },
+      {
+        "key": "توافق الاتصال",
+        "value": "CAN و RS485"
+      }
+    ],
+    "delivery": {
+      "aleppo": "1 يوم",
+      "other": "3 أيام"
+    },
+    "guarantee": "5 سنوات",
+    "cancellationPolicy": "يمكن إلغاء الطلب قبل الشحن مجاناً.",
+    "stores": [
+      {
+        "id": "aleppo",
+        "name": "العزيزية",
+        "city": "حلب",
+        "address": "شارع سينما أوغاريت, مقابل مدرسة المحبة"
+      },
+      {
+        "id": "damascus",
+        "name": "القصور",
+        "city": "دمشق",
+        "address": "القصور, شارع الكندي"
+      }
+    ],
+    "comments": [],
+    "faq": [
+      {
+        "question": "هل توفر إنفنيت أنظمة طاقة شمسية متكاملة؟",
+        "answer": "نعم، نوفر حلولاً وأنظمة طاقة شمسية يتم اختيار مكوناتها وفق احتياجات العميل وطبيعة الأحمال."
+      },
+      {
+        "question": "كيف أعرف حجم منظومة الطاقة الشمسية التي أحتاجها؟",
+        "answer": "يتم تحديد حجم المنظومة بناءً على الأحمال، معدل الاستهلاك، ساعات التشغيل، الطاقة المطلوبة، والمساحة المتاحة للألواح."
+      },
+      {
+        "question": "هل توفرون معاينة ودراسة للموقع؟",
+        "answer": "نعم، تتوفر المعاينة والدراسة الفنية للمشاريع والأنظمة التي تحتاج إلى تقييم ميداني."
+      },
+      {
+        "question": "هل يمكن توسعة المنظومة الشمسية مستقبلاً؟",
+        "answer": "يمكن ذلك في بعض الأنظمة، ويعتمد على تصميم المنظومة وقدرة الإنفرتر والبطاريات والمساحة المتاحة."
+      },
+      {
+        "question": "هل توفرون تركيب وصيانة أنظمة الطاقة الشمسية؟",
+        "answer": "تتوفر خدمات التركيب والدعم والصيانة بحسب نوع المشروع والمنظومة والخدمات المتفق عليها."
+      }
+    ],
+    "mainSpecs": [
+      {
+        "title": "بطارية ليثيوم",
+        "desc": "كفاءة عالية"
+      },
+      {
+        "title": "BMS ذكي",
+        "desc": "مراقبة عبر WiFi"
+      },
+      {
+        "title": "عمر طويل",
+        "desc": "6000 دورة"
+      }
+    ],
+    "url": "https://infinite-sy.com/products/must-300-24",
+    "local_images": [
+      "images/must-300-24/01.jpg"
+    ],
+    "local_video": null,
+    "status_ar": "اسألنا عن السعر",
+    "currency": "USD"
+  },
+  {
+    "id": "must-300-48",
+    "type": "ask-us",
+    "category": {
+      "id": "solar",
+      "name": "طاقة شمسية",
+      "image": "https://infinite-sy.com/imgs/categories/battery.jpg"
+    },
+    "code": "X25",
+    "name": "Must 300A 48V بطارية",
+    "description": "مرن، مدمج، وسهل التركيب — صُمم هذا الإصدار LP1600 بثلاثة خيارات تركيب قابلة للتكيف: تثبيت على الحائط، أو تكديس (حتى 5 وحدات)، أو تركيب على رف (Rack). مثالي للمنازل، تجهيزات الاتصالات، وتخزين الطاقة التجاري الخفيف، مما يتيح للمستخدمين تحسين المساحة دون التأثير على الأداء.\n\nتصميم شامل 3 في 1: تركيب على الحائط، أو تكديس، أو على رف.\n\nنمطي (Modular): حتى 40 وحدة على التوازي.\n\nأقصى قدرة خرج: من 2.5 كيلوواط إلى 5 كيلوواط.\n\nنظام BMS ذكي مع WiFi وشاشة LCD مدمجة.\n\nعمر طويل: أكثر من 6000 دورة عند 80% عمق تفريغ (DOD)، ودرجة حرارة 25°C.\n\nتوافق في الاتصال: CAN و RS485.\n\nهيكل أنيق ومتين يناسب أنظمة الطاقة الحديثة.\n\nمثالي لأنظمة الطاقة الشمسية السكنية، المحطات المتنقلة، واحتياجات الطاقة الاحتياطية.\n\nالاستخدامات المثالية:\n\nأنظمة تخزين الطاقة الشمسية السكنية (ESS).\n\nأنظمة الاحتياطي التجارية.\n\nمحطات طاقة خارج الشبكة (Off-grid).\n\nأنظمة الرفوف النمطية وإعدادات العاكسات الهجينة.",
+    "originalPrice": 0,
+    "price": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "images": [
+      "https://infinite-sy.com/imgs/products/must/must.jpg"
+    ],
+    "video": "",
+    "specifications": [
+      {
+        "key": "التصميم",
+        "value": "3 في 1: تركيب على الحائط، تكديس، رف"
+      },
+      {
+        "key": "النمطية",
+        "value": "حتى 40 وحدة على التوازي"
+      },
+      {
+        "key": "قدرة الخرج",
+        "value": "من 2.5 كيلوواط إلى 5 كيلوواط"
+      },
+      {
+        "key": "نظام BMS",
+        "value": "ذكي مع WiFi وشاشة LCD"
+      },
+      {
+        "key": "العمر الافتراضي",
+        "value": "أكثر من 6000 دورة (80% DOD)"
+      },
+      {
+        "key": "توافق الاتصال",
+        "value": "CAN و RS485"
+      }
+    ],
+    "delivery": {
+      "aleppo": "1 يوم",
+      "other": "3 أيام"
+    },
+    "guarantee": "5 سنوات",
+    "cancellationPolicy": "يمكن إلغاء الطلب قبل الشحن مجاناً.",
+    "stores": [
+      {
+        "id": "aleppo",
+        "name": "العزيزية",
+        "city": "حلب",
+        "address": "شارع سينما أوغاريت, مقابل مدرسة المحبة"
+      },
+      {
+        "id": "damascus",
+        "name": "القصور",
+        "city": "دمشق",
+        "address": "القصور, شارع الكندي"
+      }
+    ],
+    "comments": [],
+    "faq": [
+      {
+        "question": "هل توفر إنفنيت أنظمة طاقة شمسية متكاملة؟",
+        "answer": "نعم، نوفر حلولاً وأنظمة طاقة شمسية يتم اختيار مكوناتها وفق احتياجات العميل وطبيعة الأحمال."
+      },
+      {
+        "question": "كيف أعرف حجم منظومة الطاقة الشمسية التي أحتاجها؟",
+        "answer": "يتم تحديد حجم المنظومة بناءً على الأحمال، معدل الاستهلاك، ساعات التشغيل، الطاقة المطلوبة، والمساحة المتاحة للألواح."
+      },
+      {
+        "question": "هل توفرون معاينة ودراسة للموقع؟",
+        "answer": "نعم، تتوفر المعاينة والدراسة الفنية للمشاريع والأنظمة التي تحتاج إلى تقييم ميداني."
+      },
+      {
+        "question": "هل يمكن توسعة المنظومة الشمسية مستقبلاً؟",
+        "answer": "يمكن ذلك في بعض الأنظمة، ويعتمد على تصميم المنظومة وقدرة الإنفرتر والبطاريات والمساحة المتاحة."
+      },
+      {
+        "question": "هل توفرون تركيب وصيانة أنظمة الطاقة الشمسية؟",
+        "answer": "تتوفر خدمات التركيب والدعم والصيانة بحسب نوع المشروع والمنظومة والخدمات المتفق عليها."
+      }
+    ],
+    "mainSpecs": [
+      {
+        "title": "بطارية ليثيوم",
+        "desc": "كفاءة عالية"
+      },
+      {
+        "title": "BMS ذكي",
+        "desc": "مراقبة عبر WiFi"
+      },
+      {
+        "title": "عمر طويل",
+        "desc": "6000 دورة"
+      }
+    ],
+    "url": "https://infinite-sy.com/products/must-300-48",
+    "local_images": [
+      "images/must-300-48/01.jpg"
+    ],
+    "local_video": null,
+    "status_ar": "اسألنا عن السعر",
+    "currency": "USD"
+  },
+  {
+    "id": "jinko-725",
+    "type": "ask-us",
+    "category": {
+      "id": "solar",
+      "name": "طاقة شمسية",
+      "image": "https://infinite-sy.com/imgs/categories/battery.jpg"
+    },
+    "code": "X26",
+    "name": "لوح طاقة شمسية Jinko 725W",
+    "description": "القدرة الاسمية: 725 واط\nنوع الخلية: TOPCon من النوع n\nعدد الخلايا: 132 خلية\nكفاءة الوحدة: عالية جداً (23.34%)\nتفاوت القدرة: من 0 إلى 3%\nمعامل درجة الحرارة: -0.29%/°C\nجهد النظام: 1500 فولت\nثنائي الوجه: نعم\nهيكل الوحدة: زجاج/زجاج\nحمولة الثلج: 5400 باسكال\nحمولة الرياح: 2400 باسكال",
+    "originalPrice": 0,
+    "price": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "images": [
+      "https://infinite-sy.com/imgs/products/solar-panel/1.webp",
+      "https://infinite-sy.com/imgs/products/solar-panel/2.webp"
+    ],
+    "video": "",
+    "specifications": [
+      {
+        "key": "القدرة الاسمية",
+        "value": "725 واط"
+      },
+      {
+        "key": "نوع الخلية",
+        "value": "TOPCon من النوع n"
+      },
+      {
+        "key": "عدد الخلايا",
+        "value": "132 خلية"
+      },
+      {
+        "key": "نسبة الكفاءة",
+        "value": "23.34%"
+      },
+      {
+        "key": "جهد النظام",
+        "value": "1500 فولت"
+      },
+      {
+        "key": "الطول",
+        "value": "2384 مم"
+      },
+      {
+        "key": "العرض",
+        "value": "1303 مم"
+      },
+      {
+        "key": "سماكة الإطار",
+        "value": "33 مم"
+      },
+      {
+        "key": "الوزن",
+        "value": "37.5 كجم"
+      },
+      {
+        "key": "ثنائي الوجه",
+        "value": "نعم"
+      }
+    ],
+    "delivery": {
+      "aleppo": "1 يوم",
+      "other": "3 أيام"
+    },
+    "guarantee": "غير محدد",
+    "cancellationPolicy": "يمكن إلغاء الطلب قبل الشحن مجاناً.",
+    "stores": [
+      {
+        "id": "aleppo",
+        "name": "العزيزية",
+        "city": "حلب",
+        "address": "شارع سينما أوغاريت, مقابل مدرسة المحبة"
+      },
+      {
+        "id": "damascus",
+        "name": "القصور",
+        "city": "دمشق",
+        "address": "القصور, شارع الكندي"
+      }
+    ],
+    "comments": [],
+    "faq": [
+      {
+        "question": "هل توفر إنفنيت أنظمة طاقة شمسية متكاملة؟",
+        "answer": "نعم، نوفر حلولاً وأنظمة طاقة شمسية يتم اختيار مكوناتها وفق احتياجات العميل وطبيعة الأحمال."
+      },
+      {
+        "question": "كيف أعرف حجم منظومة الطاقة الشمسية التي أحتاجها؟",
+        "answer": "يتم تحديد حجم المنظومة بناءً على الأحمال، معدل الاستهلاك، ساعات التشغيل، الطاقة المطلوبة، والمساحة المتاحة للألواح."
+      },
+      {
+        "question": "هل توفرون معاينة ودراسة للموقع؟",
+        "answer": "نعم، تتوفر المعاينة والدراسة الفنية للمشاريع والأنظمة التي تحتاج إلى تقييم ميداني."
+      },
+      {
+        "question": "هل يمكن توسعة المنظومة الشمسية مستقبلاً؟",
+        "answer": "يمكن ذلك في بعض الأنظمة، ويعتمد على تصميم المنظومة وقدرة الإنفرتر والبطاريات والمساحة المتاحة."
+      },
+      {
+        "question": "هل توفرون تركيب وصيانة أنظمة الطاقة الشمسية؟",
+        "answer": "تتوفر خدمات التركيب والدعم والصيانة بحسب نوع المشروع والمنظومة والخدمات المتفق عليها."
+      }
+    ],
+    "mainSpecs": [
+      {
+        "title": "قدرة عالية",
+        "desc": "725 واط"
+      },
+      {
+        "title": "كفاءة عالية",
+        "desc": "23.34%"
+      },
+      {
+        "title": "ثنائي الوجه",
+        "desc": "إنتاجية أكبر"
+      }
+    ],
+    "url": "https://infinite-sy.com/products/jinko-725",
+    "local_images": [
+      "images/jinko-725/01.webp",
+      "images/jinko-725/02.webp"
+    ],
+    "local_video": null,
+    "status_ar": "اسألنا عن السعر",
+    "currency": "USD"
+  },
+  {
+    "id": "longi-himo-x10-650",
+    "type": "ask-us",
+    "category": {
+      "id": "solar",
+      "name": "طاقة شمسية",
+      "image": "https://infinite-sy.com/imgs/categories/battery.jpg"
+    },
+    "code": "X27",
+    "name": "لوحة طاقة شمسية Longi Himo X10 650W",
+    "description": "تُعدّ وحدة LONGi Hi-MO X10 منتجاً راقياً يعتمد على تقنية الخلايا الثورية HPBC 2.0، وتتفوق في أداء توليد الطاقة، والموثوقية، والعوائد التي تعود على العميل.\n\nما هي تقنية HPBC 2.0؟\nHPBC 2.0 هي اختصار للجيل الثاني من تقنية خلايا Hybrid Passivation Back Contact، التي طورتها LONGi.\nتتميز بغياب الخطوط الشبكية على الوجه الأمامي للخلية، وتحسين شامل في الرقائق والطبقات العازلة وتقنيات التصنيع.\n\nالإنجازات التقنية:\n- كفاءة إنتاج ضخم تجاوزت 26.6%\n- رقائق سيليكون عالية الجودة (TaiRay)\n- تخميل هجين ثنائي القطب\n- هيكل 0BB (بدون مجاميع) يقلل مسافة نقل التيار ويرفع قدرة الوحدة",
+    "originalPrice": 0,
+    "price": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "images": [
+      "https://infinite-sy.com/imgs/products/solar-panel/1.webp",
+      "https://infinite-sy.com/imgs/products/solar-panel/2.webp"
+    ],
+    "video": "",
+    "specifications": [
+      {
+        "key": "التقنية",
+        "value": "HPBC 2.0"
+      },
+      {
+        "key": "نوع الخلية",
+        "value": "BC ثنائية الوجه"
+      },
+      {
+        "key": "كفاءة الخلية",
+        "value": "أعلى من 26.6%"
+      },
+      {
+        "key": "القدرة",
+        "value": "650 واط (تقديرية)"
+      },
+      {
+        "key": "الهيكل",
+        "value": "0BB"
+      }
+    ],
+    "delivery": {
+      "aleppo": "1 يوم",
+      "other": "3 أيام"
+    },
+    "guarantee": "غير محدد",
+    "cancellationPolicy": "يمكن إلغاء الطلب قبل الشحن مجاناً.",
+    "stores": [
+      {
+        "id": "aleppo",
+        "name": "العزيزية",
+        "city": "حلب",
+        "address": "شارع سينما أوغاريت, مقابل مدرسة المحبة"
+      },
+      {
+        "id": "damascus",
+        "name": "القصور",
+        "city": "دمشق",
+        "address": "القصور, شارع الكندي"
+      }
+    ],
+    "comments": [],
+    "faq": [
+      {
+        "question": "هل توفر إنفنيت أنظمة طاقة شمسية متكاملة؟",
+        "answer": "نعم، نوفر حلولاً وأنظمة طاقة شمسية يتم اختيار مكوناتها وفق احتياجات العميل وطبيعة الأحمال."
+      },
+      {
+        "question": "كيف أعرف حجم منظومة الطاقة الشمسية التي أحتاجها؟",
+        "answer": "يتم تحديد حجم المنظومة بناءً على الأحمال، معدل الاستهلاك، ساعات التشغيل، الطاقة المطلوبة، والمساحة المتاحة للألواح."
+      },
+      {
+        "question": "هل توفرون معاينة ودراسة للموقع؟",
+        "answer": "نعم، تتوفر المعاينة والدراسة الفنية للمشاريع والأنظمة التي تحتاج إلى تقييم ميداني."
+      },
+      {
+        "question": "هل يمكن توسعة المنظومة الشمسية مستقبلاً؟",
+        "answer": "يمكن ذلك في بعض الأنظمة، ويعتمد على تصميم المنظومة وقدرة الإنفرتر والبطاريات والمساحة المتاحة."
+      },
+      {
+        "question": "هل توفرون تركيب وصيانة أنظمة الطاقة الشمسية؟",
+        "answer": "تتوفر خدمات التركيب والدعم والصيانة بحسب نوع المشروع والمنظومة والخدمات المتفق عليها."
+      }
+    ],
+    "mainSpecs": [
+      {
+        "title": "تقنية HPBC 2.0",
+        "desc": "كفاءة فائقة"
+      },
+      {
+        "title": "بدون خطوط شبكية",
+        "desc": "امتصاص أفضل للضوء"
+      },
+      {
+        "title": "موثوقية عالية",
+        "desc": "عمر طويل"
+      }
+    ],
+    "url": "https://infinite-sy.com/products/longi-himo-x10-650",
+    "local_images": [
+      "images/longi-himo-x10-650/01.webp",
+      "images/longi-himo-x10-650/02.webp"
+    ],
+    "local_video": null,
+    "status_ar": "اسألنا عن السعر",
+    "currency": "USD"
+  },
+  {
+    "id": "trina-710",
+    "type": "ask-us",
+    "category": {
+      "id": "solar",
+      "name": "طاقة شمسية",
+      "image": "https://infinite-sy.com/imgs/categories/battery.jpg"
+    },
+    "code": "X28",
+    "name": "لوح طاقة شمسية Trina 710W",
+    "description": "القدرة الاسمية: 710 واط\nنوع الخلية: TOPCon من النوع n\nعدد الخلايا: 132 خلية\nنسبة الكفاءة: 22.86%\nتفاوت القدرة: 0 - 5 واط\nمعامل درجة الحرارة: -0.29%/°C\nجهد النظام: 1500 فولت\nثنائي الوجه: نعم\nهيكل الوحدة: زجاج/زجاج\nحمولة الثلج: 5400 باسكال\nحمولة الرياح: 2400 باسكال",
+    "originalPrice": 0,
+    "price": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "images": [
+      "https://infinite-sy.com/imgs/products/solar-panel/1.webp",
+      "https://infinite-sy.com/imgs/products/solar-panel/2.webp"
+    ],
+    "video": "",
+    "specifications": [
+      {
+        "key": "القدرة الاسمية",
+        "value": "710 واط"
+      },
+      {
+        "key": "نوع الخلية",
+        "value": "TOPCon من النوع n"
+      },
+      {
+        "key": "عدد الخلايا",
+        "value": "132 خلية"
+      },
+      {
+        "key": "نسبة الكفاءة",
+        "value": "22.86%"
+      },
+      {
+        "key": "جهد النظام",
+        "value": "1500 فولت"
+      },
+      {
+        "key": "الطول",
+        "value": "2384 مم"
+      },
+      {
+        "key": "العرض",
+        "value": "1303 مم"
+      },
+      {
+        "key": "سماكة الإطار",
+        "value": "33 مم"
+      },
+      {
+        "key": "الوزن",
+        "value": "38.3 كجم"
+      },
+      {
+        "key": "ثنائي الوجه",
+        "value": "نعم"
+      }
+    ],
+    "delivery": {
+      "aleppo": "1 يوم",
+      "other": "3 أيام"
+    },
+    "guarantee": "غير محدد",
+    "cancellationPolicy": "يمكن إلغاء الطلب قبل الشحن مجاناً.",
+    "stores": [
+      {
+        "id": "aleppo",
+        "name": "العزيزية",
+        "city": "حلب",
+        "address": "شارع سينما أوغاريت, مقابل مدرسة المحبة"
+      },
+      {
+        "id": "damascus",
+        "name": "القصور",
+        "city": "دمشق",
+        "address": "القصور, شارع الكندي"
+      }
+    ],
+    "comments": [],
+    "faq": [
+      {
+        "question": "هل توفر إنفنيت أنظمة طاقة شمسية متكاملة؟",
+        "answer": "نعم، نوفر حلولاً وأنظمة طاقة شمسية يتم اختيار مكوناتها وفق احتياجات العميل وطبيعة الأحمال."
+      },
+      {
+        "question": "كيف أعرف حجم منظومة الطاقة الشمسية التي أحتاجها؟",
+        "answer": "يتم تحديد حجم المنظومة بناءً على الأحمال، معدل الاستهلاك، ساعات التشغيل، الطاقة المطلوبة، والمساحة المتاحة للألواح."
+      },
+      {
+        "question": "هل توفرون معاينة ودراسة للموقع؟",
+        "answer": "نعم، تتوفر المعاينة والدراسة الفنية للمشاريع والأنظمة التي تحتاج إلى تقييم ميداني."
+      },
+      {
+        "question": "هل يمكن توسعة المنظومة الشمسية مستقبلاً؟",
+        "answer": "يمكن ذلك في بعض الأنظمة، ويعتمد على تصميم المنظومة وقدرة الإنفرتر والبطاريات والمساحة المتاحة."
+      },
+      {
+        "question": "هل توفرون تركيب وصيانة أنظمة الطاقة الشمسية؟",
+        "answer": "تتوفر خدمات التركيب والدعم والصيانة بحسب نوع المشروع والمنظومة والخدمات المتفق عليها."
+      }
+    ],
+    "mainSpecs": [
+      {
+        "title": "قدرة عالية",
+        "desc": "710 واط"
+      },
+      {
+        "title": "كفاءة عالية",
+        "desc": "22.86%"
+      },
+      {
+        "title": "ثنائي الوجه",
+        "desc": "إنتاجية أكبر"
+      }
+    ],
+    "url": "https://infinite-sy.com/products/trina-710",
+    "local_images": [
+      "images/trina-710/01.webp",
+      "images/trina-710/02.webp"
+    ],
+    "local_video": null,
+    "status_ar": "اسألنا عن السعر",
+    "currency": "USD"
+  },
+  {
+    "id": "risen-700",
+    "type": "ask-us",
+    "category": {
+      "id": "solar",
+      "name": "طاقة شمسية",
+      "image": "https://infinite-sy.com/imgs/categories/battery.jpg"
+    },
+    "code": "X29",
+    "name": "لوح طاقة شمسية Risen 700W",
+    "description": "تُعد شركة Risen Energy مورداً عالمياً رائداً في مجال توفير الوحدات الكهروضوئية عالية الجودة، وتتميز بتقنياتها المبتكرة وأدائها المتميز.\nتقدم وحدات متطورة من نوع مونو-PERC وخلايا ثنائية الوجه (Bifacial)، صُممت لتحقيق أعلى إنتاجية ممكنة في التطبيقات السكنية والتجارية والصناعية.\nتلتزم الشركة بعمليات إنتاج مستدامة وبحث مستمر، وتقدم تشكيلة واسعة من الوحدات المعترف بها عالمياً لأدائها العالي وفعاليتها من حيث التكلفة.",
+    "originalPrice": 0,
+    "price": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "images": [
+      "https://infinite-sy.com/imgs/products/solar-panel/1.webp",
+      "https://infinite-sy.com/imgs/products/solar-panel/2.webp"
+    ],
+    "video": "",
+    "specifications": [
+      {
+        "key": "النوع",
+        "value": "مونو-PERC ثنائي الوجه"
+      },
+      {
+        "key": "القدرة",
+        "value": "700 واط"
+      },
+      {
+        "key": "التطبيقات",
+        "value": "سكني، تجاري، صناعي"
+      }
+    ],
+    "delivery": {
+      "aleppo": "1 يوم",
+      "other": "3 أيام"
+    },
+    "guarantee": "غير محدد",
+    "cancellationPolicy": "يمكن إلغاء الطلب قبل الشحن مجاناً.",
+    "stores": [
+      {
+        "id": "aleppo",
+        "name": "العزيزية",
+        "city": "حلب",
+        "address": "شارع سينما أوغاريت, مقابل مدرسة المحبة"
+      },
+      {
+        "id": "damascus",
+        "name": "القصور",
+        "city": "دمشق",
+        "address": "القصور, شارع الكندي"
+      }
+    ],
+    "comments": [],
+    "faq": [
+      {
+        "question": "هل توفر إنفنيت أنظمة طاقة شمسية متكاملة؟",
+        "answer": "نعم، نوفر حلولاً وأنظمة طاقة شمسية يتم اختيار مكوناتها وفق احتياجات العميل وطبيعة الأحمال."
+      },
+      {
+        "question": "كيف أعرف حجم منظومة الطاقة الشمسية التي أحتاجها؟",
+        "answer": "يتم تحديد حجم المنظومة بناءً على الأحمال، معدل الاستهلاك، ساعات التشغيل، الطاقة المطلوبة، والمساحة المتاحة للألواح."
+      },
+      {
+        "question": "هل توفرون معاينة ودراسة للموقع؟",
+        "answer": "نعم، تتوفر المعاينة والدراسة الفنية للمشاريع والأنظمة التي تحتاج إلى تقييم ميداني."
+      },
+      {
+        "question": "هل يمكن توسعة المنظومة الشمسية مستقبلاً؟",
+        "answer": "يمكن ذلك في بعض الأنظمة، ويعتمد على تصميم المنظومة وقدرة الإنفرتر والبطاريات والمساحة المتاحة."
+      },
+      {
+        "question": "هل توفرون تركيب وصيانة أنظمة الطاقة الشمسية؟",
+        "answer": "تتوفر خدمات التركيب والدعم والصيانة بحسب نوع المشروع والمنظومة والخدمات المتفق عليها."
+      }
+    ],
+    "mainSpecs": [
+      {
+        "title": "جودة عالية",
+        "desc": "أداء متميز"
+      },
+      {
+        "title": "ثنائي الوجه",
+        "desc": "إنتاجية أكبر"
+      },
+      {
+        "title": "كفاءة عالية",
+        "desc": "فعالية من حيث التكلفة"
+      }
+    ],
+    "url": "https://infinite-sy.com/products/risen-700",
+    "local_images": [
+      "images/risen-700/01.webp",
+      "images/risen-700/02.webp"
+    ],
+    "local_video": null,
+    "status_ar": "اسألنا عن السعر",
+    "currency": "USD"
+  },
+  {
+    "id": "ac-2",
+    "type": "available",
+    "category": {
+      "id": "ac",
+      "name": "مكيفات",
+      "image": "https://infinite-sy.com/imgs/categories/ac.jpg"
+    },
+    "code": "X2",
+    "name": "مكيف طن ونصف",
+    "description": "18000 BTU, بواري نحاس, رادياتور نحاس, شاشة ديجيتال, تحكم وايفاي, 4 مراحل تحكم أمبير, توزيع هواء 360 درجة, ضاغط T1, غاز 410",
+    "originalPrice": 450,
+    "price": 450,
+    "rating": 0,
+    "ratingCount": 0,
+    "images": [
+      "https://infinite-sy.com/imgs/products/ac/0.jpg",
+      "https://infinite-sy.com/imgs/products/ac/0.png",
+      "https://infinite-sy.com/imgs/products/ac/3.jpg",
+      "https://infinite-sy.com/imgs/products/ac/1.jpg",
+      "https://infinite-sy.com/imgs/products/ac/2.jpg"
+    ],
+    "video": "https://infinite-sy.com/imgs/products/ac/video.mp4",
+    "specifications": [
+      {
+        "key": "اللون",
+        "value": "أبيض"
+      },
+      {
+        "key": "استهلاك الطاقة",
+        "value": "موفر للطاقة"
+      }
+    ],
+    "delivery": {
+      "aleppo": "1 يوم",
+      "other": "3 أيام"
+    },
+    "guarantee": "سنتان",
+    "cancellationPolicy": "يمكن إلغاء الطلب قبل الشحن مجاناً.",
+    "stores": [
+      {
+        "id": "aleppo",
+        "name": "العزيزية",
+        "city": "حلب",
+        "address": "شارع سينما أوغاريت, مقابل مدرسة المحبة"
+      },
+      {
+        "id": "damascus",
+        "name": "القصور",
+        "city": "دمشق",
+        "address": "القصور, شارع الكندي"
+      }
+    ],
+    "comments": [],
+    "faq": [
+      {
+        "question": "كيف أختار قدرة المكيف المناسبة لغرفتي؟",
+        "answer": "تعتمد القدرة المناسبة للمكيف بشكل أساسي على مساحة الغرفة وارتفاعها، مستوى العزل، مدى تعرضها لأشعة الشمس المباشرة، بالإضافة إلى عدد الأشخاص والأجهزة الموجودة فيها."
+      },
+      {
+        "question": "ما هو الفرق بين المكيف الذي يعمل بتقنية \"الانفرتر\" (Inverter) والمكيف التقليدي؟",
+        "answer": "المكيف التقليدي: يفصل ويعمل بشكل متكرر للوصول إلى درجة الحرارة المطلوبة، مما يستهلك طاقة أكبر ويسبب تفاوتاً في برودة الغرفة. مكيف الانفرتر: يتيح للكمبريسور ضبط سرعته باستمرار دون الحاجة للإيقاف التام، مما يؤدي إلى توفير استهلاك الكهرباء، تقليل الضجيج، والحفاظ على درجة حرارة ثابتة ومستقرة طوال الوقت."
+      },
+      {
+        "question": "كيف تعمل خاصية التحكم بالأمبير (التحكم بقدرة استهلاك الطاقة) في المكيف؟",
+        "answer": "تتيح لك هذه الميزة التحكم بقدرة استهلاك التيار الكهربائي (الأمبير) على أربع مراحل مختلفة، مما يمنحك مرونة عالية في إدارة استهلاك الطاقة وتقليل الأحمال الكهربائية بحسب حاجتك."
+      },
+      {
+        "question": "كيف أتأكد من كفاءة استهلاك الطاقة للمكيف قبل الشراء؟",
+        "answer": "يجب مراجعة بطاقة كفاءة الطاقة الملصقة على المكيف؛ فكلما زاد عدد النجوم أو اقترب التقييم من الفئات العليا (مثل الفئة A)، كان المكيف أكثر توفيراً للكهرباء وأقل تكلفة في الفواتير الشهرية."
+      },
+      {
+        "question": "ما هي تفاصيل الكفالة، وهل تتوفر قطع التبديل للمكيفات؟",
+        "answer": "يأتي المكيف مع كفالة شاملة وموثوقة تغطي القطع الرئيسية وعيوب التصنيع، مع توفر جميع قطع التبديل الأصلية وضمان خدمات الصيانة لضمان استمرارية عمل الجهاز بأعلى كفاءة."
+      }
+    ],
+    "mainSpecs": [
+      {
+        "title": "تحكم ذكي",
+        "desc": "عبر التطبيق"
+      },
+      {
+        "title": "تبريد سريع",
+        "desc": "توزيع مثالي للهواء"
+      },
+      {
+        "title": "تشغيل هادئ",
+        "desc": "راحة أكبر"
+      }
+    ],
+    "url": "https://infinite-sy.com/products/ac-2",
+    "local_images": [
+      "images/ac-2/01.jpg",
+      "images/ac-2/02.png",
+      "images/ac-2/03.jpg",
+      "images/ac-2/04.jpg",
+      "images/ac-2/05.jpg"
+    ],
+    "local_video": "videos/ac.mp4",
+    "status_ar": "متوفر",
+    "currency": "USD"
+  },
+  {
+    "id": "ac-1",
+    "type": "available",
+    "category": {
+      "id": "ac",
+      "name": "مكيفات",
+      "image": "https://infinite-sy.com/imgs/categories/ac.jpg"
+    },
+    "code": "X3",
+    "name": "مكيف طن",
+    "description": "12000 BTU, بواري نحاس, رادياتور نحاس, شاشة ديجيتال, تحكم وايفاي, 4 مراحل تحكم أمبير, توزيع هواء 360 درجة, ضاغط T1, غاز 410",
+    "originalPrice": 350,
+    "price": 350,
+    "rating": 0,
+    "ratingCount": 0,
+    "images": [
+      "https://infinite-sy.com/imgs/products/ac/0.jpg",
+      "https://infinite-sy.com/imgs/products/ac/0.png",
+      "https://infinite-sy.com/imgs/products/ac/1.jpg",
+      "https://infinite-sy.com/imgs/products/ac/2.jpg",
+      "https://infinite-sy.com/imgs/products/ac/3.jpg"
+    ],
+    "video": "https://infinite-sy.com/imgs/products/ac/video.mp4",
+    "specifications": [
+      {
+        "key": "اللون",
+        "value": "أبيض"
+      },
+      {
+        "key": "استهلاك الطاقة",
+        "value": "موفر للطاقة"
+      }
+    ],
+    "delivery": {
+      "aleppo": "1 يوم",
+      "other": "3 أيام"
+    },
+    "guarantee": "سنتان",
+    "cancellationPolicy": "يمكن إلغاء الطلب قبل الشحن مجاناً.",
+    "stores": [
+      {
+        "id": "aleppo",
+        "name": "العزيزية",
+        "city": "حلب",
+        "address": "شارع سينما أوغاريت, مقابل مدرسة المحبة"
+      },
+      {
+        "id": "damascus",
+        "name": "القصور",
+        "city": "دمشق",
+        "address": "القصور, شارع الكندي"
+      }
+    ],
+    "comments": [],
+    "faq": [
+      {
+        "question": "كيف أختار قدرة المكيف المناسبة لغرفتي؟",
+        "answer": "تعتمد القدرة المناسبة للمكيف بشكل أساسي على مساحة الغرفة وارتفاعها، مستوى العزل، مدى تعرضها لأشعة الشمس المباشرة، بالإضافة إلى عدد الأشخاص والأجهزة الموجودة فيها."
+      },
+      {
+        "question": "ما هو الفرق بين المكيف الذي يعمل بتقنية \"الانفرتر\" (Inverter) والمكيف التقليدي؟",
+        "answer": "المكيف التقليدي: يفصل ويعمل بشكل متكرر للوصول إلى درجة الحرارة المطلوبة، مما يستهلك طاقة أكبر ويسبب تفاوتاً في برودة الغرفة. مكيف الانفرتر: يتيح للكمبريسور ضبط سرعته باستمرار دون الحاجة للإيقاف التام، مما يؤدي إلى توفير استهلاك الكهرباء، تقليل الضجيج، والحفاظ على درجة حرارة ثابتة ومستقرة طوال الوقت."
+      },
+      {
+        "question": "كيف تعمل خاصية التحكم بالأمبير (التحكم بقدرة استهلاك الطاقة) في المكيف؟",
+        "answer": "تتيح لك هذه الميزة التحكم بقدرة استهلاك التيار الكهربائي (الأمبير) على أربع مراحل مختلفة، مما يمنحك مرونة عالية في إدارة استهلاك الطاقة وتقليل الأحمال الكهربائية بحسب حاجتك."
+      },
+      {
+        "question": "كيف أتأكد من كفاءة استهلاك الطاقة للمكيف قبل الشراء؟",
+        "answer": "يجب مراجعة بطاقة كفاءة الطاقة الملصقة على المكيف؛ فكلما زاد عدد النجوم أو اقترب التقييم من الفئات العليا (مثل الفئة A)، كان المكيف أكثر توفيراً للكهرباء وأقل تكلفة في الفواتير الشهرية."
+      },
+      {
+        "question": "ما هي تفاصيل الكفالة، وهل تتوفر قطع التبديل للمكيفات؟",
+        "answer": "يأتي المكيف مع كفالة شاملة وموثوقة تغطي القطع الرئيسية وعيوب التصنيع، مع توفر جميع قطع التبديل الأصلية وضمان خدمات الصيانة لضمان استمرارية عمل الجهاز بأعلى كفاءة."
+      }
+    ],
+    "mainSpecs": [
+      {
+        "title": "تحكم ذكي",
+        "desc": "عبر التطبيق"
+      },
+      {
+        "title": "تبريد سريع",
+        "desc": "توزيع مثالي للهواء"
+      },
+      {
+        "title": "تشغيل هادئ",
+        "desc": "راحة أكبر"
+      }
+    ],
+    "url": "https://infinite-sy.com/products/ac-1",
+    "local_images": [
+      "images/ac-1/01.jpg",
+      "images/ac-1/02.png",
+      "images/ac-1/03.jpg",
+      "images/ac-1/04.jpg",
+      "images/ac-1/05.jpg"
+    ],
+    "local_video": "videos/ac.mp4",
+    "status_ar": "متوفر",
+    "currency": "USD"
+  },
+  {
+    "id": "fridge",
+    "type": "available",
+    "category": {
+      "id": "kitchen",
+      "name": "أجهزة مطبخ",
+      "image": "https://infinite-sy.com/imgs/categories/fridge.jpg"
+    },
+    "code": "X1",
+    "name": "براد انفنيت",
+    "description": "براد 24 قدم, تبريد ثلاثي الأبعاد, توزيع هواء مثالي, مزود بشاشة لفصل البراد عن الفريزر, 4 مراحل, مرحلة تجميد, مرحلة تبريد, مرحلة العطلة الاسبوعية, مرحلة الذكي, رفوف زجاجية بالكامل, درج مخصص لفك التجميد, درج مخصص للخضروات للحفاظ عليها طازجة, محرك بغاز 600, يعمل على نصف أمبير, ضمان شامل لمدة 3 سنوات, القياسات: ارتفاع 180 سم, عرض 75 سم, عمق 70 سم",
+    "originalPrice": 600,
+    "price": 575,
+    "rating": 0,
+    "ratingCount": 0,
+    "images": [
+      "https://infinite-sy.com/imgs/products/fridge/0.png",
+      "https://infinite-sy.com/imgs/products/fridge/1.jpg",
+      "https://infinite-sy.com/imgs/products/fridge/4.jpg",
+      "https://infinite-sy.com/imgs/products/fridge/2.jpg",
+      "https://infinite-sy.com/imgs/products/fridge/0.jpg",
+      "https://infinite-sy.com/imgs/products/fridge/3.jpg"
+    ],
+    "video": "https://infinite-sy.com/imgs/products/fridge/video.mp4",
+    "specifications": [
+      {
+        "key": "الارتفاع",
+        "value": "180 سم"
+      },
+      {
+        "key": "العرض",
+        "value": "75 سم"
+      },
+      {
+        "key": "العمق",
+        "value": "70 سم"
+      },
+      {
+        "key": "السعة",
+        "value": "24 قدم"
+      },
+      {
+        "key": "اللون",
+        "value": "فضي"
+      },
+      {
+        "key": "استهلاك الطاقة",
+        "value": "A+++"
+      },
+      {
+        "key": "الضمان",
+        "value": "3 سنوات"
+      },
+      {
+        "key": "غاز محرك",
+        "value": "600"
+      },
+      {
+        "key": "الهيكل",
+        "value": "كرومي"
+      }
+    ],
+    "delivery": {
+      "aleppo": "1 يوم",
+      "other": "3 أيام"
+    },
+    "guarantee": "3 سنوات ضمان شامل",
+    "cancellationPolicy": "يمكن إلغاء الطلب قبل الشحن مجاناً.",
+    "stores": [
+      {
+        "id": "aleppo",
+        "name": "العزيزية",
+        "city": "حلب",
+        "address": "شارع سينما أوغاريت, مقابل مدرسة المحبة"
+      },
+      {
+        "id": "damascus",
+        "name": "القصور",
+        "city": "دمشق",
+        "address": "القصور, شارع الكندي"
+      }
+    ],
+    "comments": [],
+    "faq": [
+      {
+        "question": "ما هي السعة المناسبة للبراد؟",
+        "answer": "يعتمد اختيار السعة المناسبة بشكل أساسي على احتياجات العائلة، عدد أفرادها، وطبيعة تخزينهم للأطعمة والمشروبات."
+      },
+      {
+        "question": "ما الفرق بين التبريد العادي (الذي يكوّن ثلجاً) وتبريد الهواء (No Frost)؟",
+        "answer": "التبريد العادي: مشكلته الأساسية أنه يتسبب في تراكم الثلوج بشكل مستمر، مما يؤدي إلى تلف الأطعمة وعدم الحفاظ على الخضار طازجة لفترة طويلة. تبريد الهواء (No Frost): يمنع تراكم الثلج نهائياً، ويحافظ على الأطعمة والخضار طازجة وبحالة ممتازة دون عناء تراكم الثلوج وتنظيفها اليدوي."
+      },
+      {
+        "question": "ما أهمية تقنية \"الانفرتر\" (Inverter) في البرادات؟",
+        "answer": "تقنية الانفرتر تتيح للضاغط (الكمبريسور) العمل بسرعة متغيرة باستمرار بدلاً من التشغيل والإيقاف التام، مما يؤدي إلى توفير استهلاك الكهرباء، تقليل الضجيج، وإطالة عمر الجهاز من خلال الحفاظ على درجة حرارة مستقرة."
+      },
+      {
+        "question": "ما هو الفرق بين البراد العادي ونظام التبريد المزدوج (Dual Cooling)؟",
+        "answer": "نظام التبريد المزدوج يعتمد على مبردين منفصلين تماماً للثلاجة والفريزر، مما يمنع اختلاط الروائح بين الأطعمة ويحافظ على رطوبة الخضروات والفواكه لفترة أطول مقارنة بالنظام التقليدي."
+      },
+      {
+        "question": "كيف أتأكد من كفاءة استهلاك الطاقة للبراد قبل الشراء؟",
+        "answer": "يجب مراجعة بطاقة كفاءة الطاقة الملصقة على الجهاز؛ فكلما زاد عدد النجوم أو اقترب التقييم من حرف (A)، كان الجهاز أكثر توفيراً للطاقة وأقل تكلُّفَة على المدى الطويل."
+      },
+      {
+        "question": "ما هي تفاصيل الكفالة، وهل تتوفر قطع التبديل؟",
+        "answer": "يأتي البراد مع كفالة شاملة وموثوقة تغطي عيوب التصنيع، مع توفر جميع قطع التبديل الأصلية لضمان صيانة الجهاز واستمرارية عمله بكفاءة عالية على المدى الطويل."
+      }
+    ],
+    "mainSpecs": [
+      {
+        "title": "تصنيف الطاقة",
+        "desc": "A+++"
+      },
+      {
+        "title": "تبريد سريع",
+        "desc": "توزيع مثالي للهواء"
+      },
+      {
+        "title": "تشغيل هادئ",
+        "desc": "راحة أكبر"
+      }
+    ],
+    "url": "https://infinite-sy.com/products/fridge",
+    "local_images": [
+      "images/fridge/01.png",
+      "images/fridge/02.jpg",
+      "images/fridge/03.jpg",
+      "images/fridge/04.jpg",
+      "images/fridge/05.jpg",
+      "images/fridge/06.jpg"
+    ],
+    "local_video": "videos/fridge.mp4",
+    "status_ar": "متوفر",
+    "currency": "USD"
+  },
+  {
+    "id": "heater-2",
+    "type": "available",
+    "category": {
+      "id": "kitchen",
+      "name": "أجهزة مطبخ",
+      "image": "https://infinite-sy.com/imgs/categories/fridge.jpg"
+    },
+    "code": "X32",
+    "name": "ليزرية تحريضية 2",
+    "description": "اكتشف قمة تكنولوجيا الطهي مع السخانة التحريضية من إنفنت. صُممت هذه السخانة لتوفر لك مرونة لا مثيل لها في استهلاك الطاقة، حيث يمكن تعديل قدرتها من 220 واط (1 أمبير) وحتى 2200 واط (10 أمبير)، مما يمنحك تحكماً كاملاً في الفاتورة الكهربائية بما يتناسب مع احتياجاتك.\n\nتأتي السخانة مزودة بمجموعة شاملة من برامج الطهي الذكية (مثل الشوربة، البخار، غلي الماء، القلي وغيرها) لتلبي جميع وصفاتك اليومية بضغطة زر واحدة. يوفر لك التحكم الرقمي باللمس وشاشة العرض الواضحة تجربة استخدام سلسة، بينما تساعدك خاصية المؤقت الزمني على ضبط مدة الطهي بدقة. لمزيد من الأمان، تحتوي على زر خاص لمراقبة الجهد الكهربائي لضمان تشغيل مستقر وآمن دائماً، مع كفالة شاملة لدعم المنتج.",
+    "originalPrice": 25,
+    "price": 25,
+    "rating": 0,
+    "ratingCount": 0,
+    "images": [
+      "https://infinite-sy.com/imgs/products/heater-2/0.png"
+    ],
+    "video": "",
+    "specifications": [
+      {
+        "key": "اللون",
+        "value": "أسود"
+      }
+    ],
+    "delivery": {
+      "aleppo": "1 يوم",
+      "other": "3 أيام"
+    },
+    "guarantee": "كفالة شاملة",
+    "cancellationPolicy": "يمكن إلغاء الطلب قبل الشحن مجاناً.",
+    "stores": [
+      {
+        "id": "aleppo",
+        "name": "العزيزية",
+        "city": "حلب",
+        "address": "شارع سينما أوغاريت, مقابل مدرسة المحبة"
+      },
+      {
+        "id": "damascus",
+        "name": "القصور",
+        "city": "دمشق",
+        "address": "القصور, شارع الكندي"
+      }
+    ],
+    "comments": [],
+    "faq": [
+      {
+        "question": "ما هو نطاق عمل السخانة وقدرتها الكهربائية؟",
+        "answer": "تعمل السخانة بمرونة عالية تبدأ من 220 واط (أي ما يعادل 1 أمبير) وصولاً إلى 2200 واط (10 أمبير)، مما يتيح لك التحكم الكامل بمستوى استهلاك الطاقة والأمبير بحسب الحاجة."
+      },
+      {
+        "question": "ما هي البرامج والوظائف المتوفرة في السخانة التحريضية؟",
+        "answer": "تحتوي السخانة على مجموعة واسعة من وظائف الطهي الذكية والمتنوعة (مثل الشوربة، البخار، غلي الماء، التسخين الهادئ، القلي، والقدر الساخن) لتلبي كافة احتياجات الطبخ اليومية بكفاءة عالية."
+      },
+      {
+        "question": "كيف يتم التحكم في درجة الحرارة أو الطاقة؟",
+        "answer": "تضم السخانة شاشة رقمية واضحة مع أزرار تحكم باللمس (زيادة ونقصان - Up/Down) للتحكم السهل والدقيق بمستويات الطاقة والحرارة."
+      },
+      {
+        "question": "هل تحتوي السخانة على مؤقت زمني (Timer)؟",
+        "answer": "نعم، تتوفر خاصية المؤقت الزمني لضبط مدة الطهي المطلوبة بدقة وتجنب احتراق الطعام أو الإشراف المستمر."
+      },
+      {
+        "question": "هل توفر السخانة خاصية مراقبة الجهد الكهربائي؟",
+        "answer": "نعم، تحتوي على زر مخصص (Elec/Volt) لمراقبة وقراءة الفولتية والجهد الكهربائي لضمان التشغيل الآمن والمستقر."
+      },
+      {
+        "question": "هل تتوفر كفالة وقطع تبديل للسخانة التحريضية؟",
+        "answer": "نعم، تأتي السخانة مع كفالة شاملة تغطي عيوب التصنيع، مع توفر جميع قطع التبديل الأصلية وضمان خدمات الصيانة لراحة بالك."
+      }
+    ],
+    "mainSpecs": [
+      {
+        "title": "تحكم مرن بالطاقة",
+        "desc": "من 1 إلى 10 أمبير"
+      },
+      {
+        "title": "شاشة رقمية",
+        "desc": "تحكم باللمس"
+      },
+      {
+        "title": "مراقبة الجهد",
+        "desc": "حماية كهربائية"
+      }
+    ],
+    "url": "https://infinite-sy.com/products/heater-2",
+    "local_images": [
+      "images/heater-2/01.png"
+    ],
+    "local_video": null,
+    "status_ar": "متوفر",
+    "currency": "USD"
+  },
+  {
+    "id": "heater-all",
+    "type": "available",
+    "category": {
+      "id": "kitchen",
+      "name": "أجهزة مطبخ",
+      "image": "https://infinite-sy.com/imgs/categories/fridge.jpg"
+    },
+    "code": "X33",
+    "name": "ليزرية شاملة",
+    "description": "وداعاً لقيود أواني الطهي المخصصة! السخانة الشاملة من إنفنت تقبل جميع أنواع أواني الطهي مهما كانت خامتها، مما يجعلها الخيار الأمثل والأسهل لمطبخك. سواء كنت ترغب في القلي، الشواء، أو طهي الشوربة، فإن برامج الطهي الذكية المدمجة تضمن لك نتائج مثالية في كل مرة.\n\nتم تصميم السخانة مع شريط تحكم تفاعلي باللمس يتيح لك ضبط درجات الحرارة والطاقة بسلاسة ودقة متناهية. كما أن المقابض الجانبية المصنوعة من الستيل العازل للحرارة تجعل نقلها من مكان لآخر سهلاً وآمناً تماماً. مع خاصية المؤقت الزمني، يمكنك ضبط وقت الطهي والانشغال بأعمالك الأخرى بكل راحة. هذا بالإضافة إلى كفالة شاملة وضمان توفر خدمات الصيانة وقطع التبديل الأصلية.",
+    "originalPrice": 30,
+    "price": 30,
+    "rating": 0,
+    "ratingCount": 0,
+    "images": [
+      "https://infinite-sy.com/imgs/products/heater-all/0.png"
+    ],
+    "video": "",
+    "specifications": [
+      {
+        "key": "اللون",
+        "value": "أسود"
+      }
+    ],
+    "delivery": {
+      "aleppo": "1 يوم",
+      "other": "3 أيام"
+    },
+    "guarantee": "كفالة شاملة",
+    "cancellationPolicy": "يمكن إلغاء الطلب قبل الشحن مجاناً.",
+    "stores": [
+      {
+        "id": "aleppo",
+        "name": "العزيزية",
+        "city": "حلب",
+        "address": "شارع سينما أوغاريت, مقابل مدرسة المحبة"
+      },
+      {
+        "id": "damascus",
+        "name": "القصور",
+        "city": "دمشق",
+        "address": "القصور, شارع الكندي"
+      }
+    ],
+    "comments": [],
+    "faq": [
+      {
+        "question": "هل تقبل السخانة كافة أواني الطهي؟",
+        "answer": "نعم، تقبل كافة أواني الطهي بمختلف أنواعها وخاماتها دون الحاجة لنوعية أواني مخصصة."
+      },
+      {
+        "question": "ما هي أنواع الطهي والوظائف المتوفرة في السخانة الشاملة؟",
+        "answer": "تحتوي السخانة على برامج طهي ذكية ومتنوعة تشمل القلي (Fried)، الشواء (BBQ)، والشوربة (Soup)، لتلبي مختلف احتياجات الطبخ اليومية بكفاءة عالية."
+      },
+      {
+        "question": "كيف يتم التحكم في درجات الحرارة والطاقة؟",
+        "answer": "تضم السخانة شريط تحكم تفاعلي باللمس (+ و -) في الأسفل يتيح لك تعديل وزيادة أو خفض مستوى الطاقة والحرارة بسلاسة ودقة تامة بحسب رغبتك."
+      },
+      {
+        "question": "هل تحتوي السخانة على مقابض جانبية لتسهيل الحمل؟",
+        "answer": "نعم، تتوفر السخانة مزودة بـ مقابض جانبية ستانلس ستيل متينة وعازلة للحرارة لتسهيل حملها ونقلها بكل أمان وراحة من مكان لآخر."
+      },
+      {
+        "question": "هل تحتوي السخانة على مؤقت زمني (Timer)؟",
+        "answer": "نعم، تتوفر خاصية المؤقت الزمني لضبط مدة الطهي المطلوبة بدقة وتجنب الإشراف المستمر أو احتراق الطعام."
+      },
+      {
+        "question": "هل تتوفر كفالة وقطع تبديل للسخانة الشاملة؟",
+        "answer": "نعم، تأتي السخانة مع كفالة شاملة تغطي عيوب التصنيع، مع توفر جميع قطع التبديل الأصلية وضمان خدمات الصيانة لراحة بالك."
+      }
+    ],
+    "mainSpecs": [
+      {
+        "title": "تقبل جميع الأواني",
+        "desc": "مرونة كاملة"
+      },
+      {
+        "title": "شريط تحكم لمسي",
+        "desc": "دقة وسهولة"
+      },
+      {
+        "title": "مقابض عازلة للحرارة",
+        "desc": "أمان أثناء الحمل"
+      }
+    ],
+    "url": "https://infinite-sy.com/products/heater-all",
+    "local_images": [
+      "images/heater-all/01.png"
+    ],
+    "local_video": null,
+    "status_ar": "متوفر",
+    "currency": "USD"
+  },
+  {
+    "id": "water-heater",
+    "type": "available",
+    "category": {
+      "id": "heating",
+      "name": "أجهزة تدفئة",
+      "image": "https://infinite-sy.com/imgs/categories/heater.jpg"
+    },
+    "code": "X4",
+    "name": "سخان مياه غاز",
+    "description": "12 لتر, بواري نحاس, حساسين أمان, مانع اختناق, يعمل ع ضغط مياه 0",
+    "originalPrice": 100,
+    "price": 100,
+    "rating": 0,
+    "ratingCount": 0,
+    "images": [
+      "https://infinite-sy.com/imgs/products/water-heater/0.png",
+      "https://infinite-sy.com/imgs/products/water-heater/1.jpg",
+      "https://infinite-sy.com/imgs/products/water-heater/2.jpg"
+    ],
+    "video": "https://infinite-sy.com/imgs/products/water-heater/video.mp4",
+    "specifications": [
+      {
+        "key": "اللون",
+        "value": "أبيض"
+      }
+    ],
+    "delivery": {
+      "aleppo": "1 يوم",
+      "other": "3 أيام"
+    },
+    "guarantee": "سنة واحدة",
+    "cancellationPolicy": "يمكن إلغاء الطلب قبل الشحن مجاناً.",
+    "stores": [
+      {
+        "id": "aleppo",
+        "name": "العزيزية",
+        "city": "حلب",
+        "address": "شارع سينما أوغاريت, مقابل مدرسة المحبة"
+      },
+      {
+        "id": "damascus",
+        "name": "القصور",
+        "city": "دمشق",
+        "address": "القصور, شارع الكندي"
+      }
+    ],
+    "comments": [],
+    "faq": [
+      {
+        "question": "هل يحتوي السخان على خزان لتخزين المياه؟",
+        "answer": "لا، هذا السخان لا يخزن الماء نهائياً، فهو نظام تسخين ماء فوري يعمل على تسخين المياه تدفقياً وآنياً فور فتح الصنبور دون الحاجة لتخزينها."
+      },
+      {
+        "question": "ما هو معدل استهلاك السخان للغاز (جرة الغاز)؟",
+        "answer": "يُعتبر السخان موفراً للغاز، وتكفي جرة الغاز عادة لمدة تتراوح بين 15 إلى 20 يوماً بحسب معدل الاستخدام اليومي."
+      },
+      {
+        "question": "ما هي السعة المناسبة لسخان المياه الغاز؟",
+        "answer": "يأتي هذا السخان بسعة 12 لتر، وهي السعة المثالية والعملية لتلبية احتياجات الاستخدام اليومي المعتاد في المنازل وتوفير المياه الساخنة بكفاءة عالية."
+      },
+      {
+        "question": "كيف يتم التحكم في حرارة المياه وتشغيل السخان؟",
+        "answer": "يحتوي السخان على مفاتيح تحكم عملية ودقيقة تشمل صمام الغاز وصمام المياه للتحكم الكامل بدرجة الحرارة وقوة التدفق، بالإضافة إلى شاشة رقمية واضحة تعرض درجة الحرارة الحالية للمياه بشكل مباشر."
+      },
+      {
+        "question": "هل يعمل السخان فور فتح صنبور المياه وبشكل آمن؟",
+        "answer": "نعم، يعمل السخان بنظام الاشتعال التلقائي بمجرد فتح صنبور المياه الساخنة، ويتوقف تلقائياً عند إغلاقه، مع توفر أنظمة حماية متقدمة لقطع الغاز في حال انطفاء اللهب."
+      },
+      {
+        "question": "هل تتوفر خدمة تركيب السخان؟",
+        "answer": "نعم، توفر الشركة خدمة التركيب للسخان لضمان تشغيله بشكل سليم وآمن في منزلك."
+      },
+      {
+        "question": "هل تتوفر قطع التبديل والكفالة للسخان؟",
+        "answer": "نعم، يأتي السخان مع كفالة شاملة تغطي عيوب التصنيع، مع توفر جميع قطع التبديل الأصلية وضمان خدمات الصيانة لراحة بالك واستمرارية عمل الجهاز بأفضل كفاءة."
+      }
+    ],
+    "mainSpecs": [
+      {
+        "title": "أمان",
+        "desc": "مانع اختناق"
+      },
+      {
+        "title": "بواري نحاس",
+        "desc": "متانة عالية"
+      },
+      {
+        "title": "أمان",
+        "desc": "حساسين أمان"
+      }
+    ],
+    "url": "https://infinite-sy.com/products/water-heater",
+    "local_images": [
+      "images/water-heater/01.png",
+      "images/water-heater/02.jpg",
+      "images/water-heater/03.jpg"
+    ],
+    "local_video": "videos/heaters.mp4",
+    "status_ar": "متوفر",
+    "currency": "USD"
+  },
+  {
+    "id": "gas-heater",
+    "type": "available",
+    "category": {
+      "id": "heating",
+      "name": "أجهزة تدفئة",
+      "image": "https://infinite-sy.com/imgs/categories/heater.jpg"
+    },
+    "code": "X31",
+    "name": "صوبة غاز إنفنت",
+    "description": "صُممت مدفأة الغاز إنفنت لتمنحك دفئاً أسرع وأشمل في جميع أنحاء الغرفة، وذلك بفضل نظامها المزدوج الفريد الذي يجمع بين قوة شعلات الغاز السيراميكية في الوسط وعناصر التسخين الكهربائية في الأعلى. توفر لك هذه التقنية تدفئة مثالية حتى في أقسى أيام البرد.\n\nتمتاز المدفأة بمرونة عالية في استهلاك الطاقة، حيث يمكن تحويل نظام التسخين الكهربائي ليعمل على نظام 1 أمبير فقط بما يتناسب مع قدرة منزلك الكهربائية. كما تم تصميمها بعناية لتوفير مساحة خلفية أنيقة لإخفاء جرة الغاز بالكامل، مما يحافظ على جمالية ديكور منزلك. لا داعي للقلق بشأن السلامة، فهي مزودة بشبكة حماية أمامية وأنظمة أمان متقدمة، بالإضافة إلى كفالة شاملة وتوفر قطع الغيار الأصلية.",
+    "originalPrice": 80,
+    "price": 80,
+    "rating": 0,
+    "ratingCount": 0,
+    "images": [
+      "https://infinite-sy.com/imgs/products/gas-heater/0.png"
+    ],
+    "video": "https://infinite-sy.com/imgs/products/gas-heater/video.mp4",
+    "specifications": [
+      {
+        "key": "اللون",
+        "value": "أسود"
+      }
+    ],
+    "delivery": {
+      "aleppo": "1 يوم",
+      "other": "3 أيام"
+    },
+    "guarantee": "كفالة شاملة",
+    "cancellationPolicy": "يمكن إلغاء الطلب قبل الشحن مجاناً.",
+    "stores": [
+      {
+        "id": "aleppo",
+        "name": "العزيزية",
+        "city": "حلب",
+        "address": "شارع سينما أوغاريت, مقابل مدرسة المحبة"
+      },
+      {
+        "id": "damascus",
+        "name": "القصور",
+        "city": "دمشق",
+        "address": "القصور, شارع الكندي"
+      }
+    ],
+    "comments": [],
+    "faq": [
+      {
+        "question": "ما هي طرق التدفئة التي تدمجها المدفأة؟",
+        "answer": "تعمل المدفأة بنظام مزدوج يجمع بين التدفئة بالغاز (عبر شعلات سيراميكية قوية في الجزء الأوسط) والتدفئة الكهربائية (عبر عناصر تسخين/شمعات في الجزء العلوي)، لتمنحك دفئاً أسرع وأشمل."
+      },
+      {
+        "question": "هل تعمل الكهرباء في المدفأة على نظام الأمبير؟",
+        "answer": "نعم، يمكن تبديل أسلاك التدفئة الكهربائية لتصبح على نظام 1 أمبير بما يتناسب مع أحمال الطاقة المتاحة لديك."
+      },
+      {
+        "question": "كيف يتم تركيب جرة الغاز داخل المدفأة؟",
+        "answer": "توفر المدفأة مساحة خلفية مصممة خصيصاً وبشكل آمن لتثبيت وإخفاء جرة الغاز بداخلها بشكل مرتب وأنيق لا يؤثر على مظهر الديكور."
+      },
+      {
+        "question": "هل تتوفر أنظمة الأمان والحماية في مدفأة الغاز؟",
+        "answer": "نعم، صُممت مدفأة الغاز مع معايير أمان عالية تتضمن حماية متقدمة، بالإضافة إلى شبكة حماية خارجية أمامية لشعلات الغاز لضمان الاستخدام الآمن في المنزل."
+      },
+      {
+        "question": "هل تتوفر كفالة وقطع تبديل للمدفأة؟",
+        "answer": "نعم، تأتي المدفأة مع كفالة شاملة تغطي عيوب التصنيع، مع توفر جميع قطع التبديل الأصلية وضمان خدمات الصيانة لراحة بالك."
+      }
+    ],
+    "mainSpecs": [
+      {
+        "title": "تدفئة مزدوجة",
+        "desc": "غاز + كهرباء"
+      },
+      {
+        "title": "مرونة الأمبير",
+        "desc": "يعمل على 1 أمبير"
+      },
+      {
+        "title": "شبكة حماية",
+        "desc": "أمان عالي"
+      }
+    ],
+    "url": "https://infinite-sy.com/products/gas-heater",
+    "local_images": [
+      "images/gas-heater/01.png"
+    ],
+    "local_video": "videos/heaters.mp4",
+    "status_ar": "متوفر",
+    "currency": "USD"
+  },
+  {
+    "id": "robot-v8",
+    "type": "available",
+    "category": {
+      "id": "cleaning",
+      "name": "أجهزة تنظيف",
+      "image": "https://infinite-sy.com/imgs/categories/vacuum-robot.jpg"
+    },
+    "code": "X12",
+    "name": "روبوت V8",
+    "description": "مزود برادار لحفظ خريطة البيت على الذاكرة الداخلية, تحكم وايفاي عن طريق الجوّال, 600 مل خزان ماء للمسح, 400 مل خزان غبار, 3 بـ 1, يكنس, يمسح, يشفط الغبار, بطارية تعمل 120 دقيقة, عند فراغ البطارية, يعود لقاعدة الشحن تلقائياً, قوة الشفط 3500 بار",
+    "originalPrice": 225,
+    "price": 225,
+    "rating": 0,
+    "ratingCount": 0,
+    "images": [
+      "https://infinite-sy.com/imgs/products/robot-v8/0.jpg",
+      "https://infinite-sy.com/imgs/products/robot-v8/0.png",
+      "https://infinite-sy.com/imgs/products/robot-v8/1.jpg",
+      "https://infinite-sy.com/imgs/products/robot-v8/2.jpg"
+    ],
+    "video": "https://infinite-sy.com/imgs/products/robot-v8/video.mp4",
+    "specifications": [
+      {
+        "key": "اللون",
+        "value": "أسود"
+      }
+    ],
+    "delivery": {
+      "aleppo": "1 يوم",
+      "other": "3 أيام"
+    },
+    "guarantee": "سنة واحدة",
+    "cancellationPolicy": "يمكن إلغاء الطلب قبل الشحن مجاناً.",
+    "stores": [
+      {
+        "id": "aleppo",
+        "name": "العزيزية",
+        "city": "حلب",
+        "address": "شارع سينما أوغاريت, مقابل مدرسة المحبة"
+      },
+      {
+        "id": "damascus",
+        "name": "القصور",
+        "city": "دمشق",
+        "address": "القصور, شارع الكندي"
+      }
+    ],
+    "comments": [],
+    "faq": [
+      {
+        "question": "هل يعود الروبوت إلى قاعدة الشحن تلقائياً؟",
+        "answer": "نعم، يعود الروبوت إلى قاعدة الشحن بنفسه تلقائياً فور انخفاض مستوى البطارية أو عند الانتهاء من مهمة التنظيف."
+      },
+      {
+        "question": "هل يقوم الروبوت بالكنس والمسح معاً؟",
+        "answer": "نعم، يدعم الروبوت وظيفتي الكنس والمسح في نفس الوقت لتنظيف الأرضيات بكفاءة عالية."
+      },
+      {
+        "question": "هل يمكنني تشغيل والتحكم بالروبوت من خارج المنزل عبر الموبايل؟",
+        "answer": "نعم، يعمل الروبوت بنظام الواي فاي (Wi-Fi)، مما يتيح لك التحكم به، تشغيله، ومتابعة عمليات التنظيف من هاتفك المحمول وأنت في أي مكان خارج المنزل بكل سهولة."
+      },
+      {
+        "question": "ماذا عن عمر البطارية ووقت التشغيل؟",
+        "answer": "صُممت بطارية الروبوت لتمنحك وقتاً طويلاً ومناسباً لتنظيف مساحات واسعة، وفي حال نفادها أثناء العمل، يعود ليشحن نفسه ثم يتابع من حيث انتهى."
+      },
+      {
+        "question": "هل يقوم الروبوت برسم خريطة للبيت؟",
+        "answer": "نعم، يعتمد على أنظمة الملاحة الذكية لرسم خريطة دقيقة للمنزل بالكامل، مما يتيح له التحرك بذكاء وتحديد مناطق التنظيف بدقة عبر التطبيق."
+      },
+      {
+        "question": "هل تتوفر قطع التبديل والصيانة؟",
+        "answer": "نعم، توفر ماركة إنفنت جميع قطع التبديل الأصلية والكفالة الشاملة لضمان استمرارية عمل الروبوت بأفضل كفاءة."
+      }
+    ],
+    "mainSpecs": [
+      {
+        "title": "تحكم ذكي",
+        "desc": "عبر التطبيق"
+      },
+      {
+        "title": "رادار",
+        "desc": "حفظ خريطة البيت"
+      },
+      {
+        "title": "شحن تلقائي",
+        "desc": "يعود للقاعدة"
+      }
+    ],
+    "url": "https://infinite-sy.com/products/robot-v8",
+    "local_images": [
+      "images/robot-v8/01.jpg",
+      "images/robot-v8/02.png",
+      "images/robot-v8/03.jpg",
+      "images/robot-v8/04.jpg"
+    ],
+    "local_video": "videos/robot-v8.mp4",
+    "status_ar": "متوفر",
+    "currency": "USD"
+  },
+  {
+    "id": "robot-v6",
+    "type": "available",
+    "category": {
+      "id": "cleaning",
+      "name": "أجهزة تنظيف",
+      "image": "https://infinite-sy.com/imgs/categories/vacuum-robot.jpg"
+    },
+    "code": "X13",
+    "name": "روبوت V6",
+    "description": "تحكم وايفاي عن طريق الجوّال, مزود بجهاز تحكم, 600 مل خزان ماء للمسح, 400 مل خزان غبار, 3 بـ 1, يكنس, يمسح, يشفط الغبار, بطارية تعمل 120 دقيقة, عند فراغ البطارية, يعود لقاعدة الشحن تلقائياً, قوة الشفط 3500 بار",
+    "originalPrice": 190,
+    "price": 190,
+    "rating": 0,
+    "ratingCount": 0,
+    "images": [
+      "https://infinite-sy.com/imgs/products/robot-v6/0.jpg",
+      "https://infinite-sy.com/imgs/products/robot-v6/0.png",
+      "https://infinite-sy.com/imgs/products/robot-v6/1.jpg",
+      "https://infinite-sy.com/imgs/products/robot-v6/2.jpg",
+      "https://infinite-sy.com/imgs/products/robot-v6/3.jpg"
+    ],
+    "video": "https://infinite-sy.com/imgs/products/robot-v6/video.mp4",
+    "specifications": [
+      {
+        "key": "اللون",
+        "value": "أسود"
+      }
+    ],
+    "delivery": {
+      "aleppo": "1 يوم",
+      "other": "3 أيام"
+    },
+    "guarantee": "سنة واحدة",
+    "cancellationPolicy": "يمكن إلغاء الطلب قبل الشحن مجاناً.",
+    "stores": [
+      {
+        "id": "aleppo",
+        "name": "العزيزية",
+        "city": "حلب",
+        "address": "شارع سينما أوغاريت, مقابل مدرسة المحبة"
+      },
+      {
+        "id": "damascus",
+        "name": "القصور",
+        "city": "دمشق",
+        "address": "القصور, شارع الكندي"
+      }
+    ],
+    "comments": [],
+    "faq": [
+      {
+        "question": "هل يعود الروبوت إلى قاعدة الشحن تلقائياً؟",
+        "answer": "نعم، يعود الروبوت إلى قاعدة الشحن بنفسه تلقائياً فور انخفاض مستوى البطارية أو عند الانتهاء من مهمة التنظيف."
+      },
+      {
+        "question": "هل يقوم الروبوت بالكنس والمسح معاً؟",
+        "answer": "نعم، يدعم الروبوت وظيفتي الكنس والمسح في نفس الوقت لتنظيف الأرضيات بكفاءة عالية."
+      },
+      {
+        "question": "هل يمكنني تشغيل والتحكم بالروبوت من خارج المنزل عبر الموبايل؟",
+        "answer": "نعم، يعمل الروبوت بنظام الواي فاي (Wi-Fi)، مما يتيح لك التحكم به، تشغيله، ومتابعة عمليات التنظيف من هاتفك المحمول وأنت في أي مكان خارج المنزل بكل سهولة."
+      },
+      {
+        "question": "ماذا عن عمر البطارية ووقت التشغيل؟",
+        "answer": "صُممت بطارية الروبوت لتمنحك وقتاً طويلاً ومناسباً لتنظيف مساحات واسعة، وفي حال نفادها أثناء العمل، يعود ليشحن نفسه ثم يتابع من حيث انتهى."
+      },
+      {
+        "question": "هل تتوفر قطع التبديل والصيانة؟",
+        "answer": "نعم، توفر ماركة إنفنت جميع قطع التبديل الأصلية والكفالة الشاملة لضمان استمرارية عمل الروبوت بأفضل كفاءة."
+      }
+    ],
+    "mainSpecs": [
+      {
+        "title": "تحكم ذكي",
+        "desc": "عبر التطبيق"
+      },
+      {
+        "title": "3 في 1",
+        "desc": "يكنس، يمسح، يشفط"
+      },
+      {
+        "title": "شحن تلقائي",
+        "desc": "يعود للقاعدة"
+      }
+    ],
+    "url": "https://infinite-sy.com/products/robot-v6",
+    "local_images": [
+      "images/robot-v6/01.jpg",
+      "images/robot-v6/02.png",
+      "images/robot-v6/03.jpg",
+      "images/robot-v6/04.jpg",
+      "images/robot-v6/05.jpg"
+    ],
+    "local_video": "videos/robot-v6.mp4",
+    "status_ar": "متوفر",
+    "currency": "USD"
+  },
+  {
+    "id": "robot-d2",
+    "type": "available",
+    "category": {
+      "id": "cleaning",
+      "name": "أجهزة تنظيف",
+      "image": "https://infinite-sy.com/imgs/categories/vacuum-robot.jpg"
+    },
+    "code": "X14",
+    "name": "روبوت D2 لون الأبيض فقط",
+    "description": "تحكم وايفاي عن طريق الجوّال, مزود بجهاز تحكم, 200 مل خزان ماء للمسح, 300 مل خزان غبار, 3 بـ 1, يكنس, يمسح, يشفط الغبار, بطارية تعمل 120 دقيقة, عند فراغ البطارية, يعود لقاعدة الشحن تلقائياً, قوة الشفط 2500 بار",
+    "originalPrice": 125,
+    "price": 110,
+    "rating": 0,
+    "ratingCount": 0,
+    "images": [
+      "https://infinite-sy.com/imgs/products/robot-d2/0.png",
+      "https://infinite-sy.com/imgs/products/robot-d2/1.jpg",
+      "https://infinite-sy.com/imgs/products/robot-d2/2.jpg",
+      "https://infinite-sy.com/imgs/products/robot-d2/3.jpg"
+    ],
+    "video": "https://infinite-sy.com/imgs/products/robot-d2/video.mp4",
+    "specifications": [
+      {
+        "key": "اللون",
+        "value": "ابيض"
+      }
+    ],
+    "delivery": {
+      "aleppo": "1 يوم",
+      "other": "3 أيام"
+    },
+    "guarantee": "سنة واحدة",
+    "cancellationPolicy": "يمكن إلغاء الطلب قبل الشحن مجاناً.",
+    "stores": [
+      {
+        "id": "aleppo",
+        "name": "العزيزية",
+        "city": "حلب",
+        "address": "شارع سينما أوغاريت, مقابل مدرسة المحبة"
+      },
+      {
+        "id": "damascus",
+        "name": "القصور",
+        "city": "دمشق",
+        "address": "القصور, شارع الكندي"
+      }
+    ],
+    "comments": [],
+    "faq": [
+      {
+        "question": "هل يعود الروبوت إلى قاعدة الشحن تلقائياً؟",
+        "answer": "نعم، يعود الروبوت إلى قاعدة الشحن بنفسه تلقائياً فور انخفاض مستوى البطارية أو عند الانتهاء من مهمة التنظيف."
+      },
+      {
+        "question": "هل يقوم الروبوت بالكنس والمسح معاً؟",
+        "answer": "نعم، يدعم الروبوت وظيفتي الكنس والمسح في نفس الوقت لتنظيف الأرضيات بكفاءة عالية."
+      },
+      {
+        "question": "هل يمكنني تشغيل والتحكم بالروبوت من خارج المنزل عبر الموبايل؟",
+        "answer": "نعم، يعمل الروبوت بنظام الواي فاي (Wi-Fi)، مما يتيح لك التحكم به، تشغيله، ومتابعة عمليات التنظيف من هاتفك المحمول وأنت في أي مكان خارج المنزل بكل سهولة."
+      },
+      {
+        "question": "ماذا عن عمر البطارية ووقت التشغيل؟",
+        "answer": "صُممت بطارية الروبوت لتمنحك وقتاً طويلاً ومناسباً لتنظيف مساحات واسعة، وفي حال نفادها أثناء العمل، يعود ليشحن نفسه ثم يتابع من حيث انتهى."
+      },
+      {
+        "question": "هل تتوفر قطع التبديل والصيانة؟",
+        "answer": "نعم، توفر ماركة إنفنت جميع قطع التبديل الأصلية والكفالة الشاملة لضمان استمرارية عمل الروبوت بأفضل كفاءة."
+      }
+    ],
+    "mainSpecs": [
+      {
+        "title": "تحكم ذكي",
+        "desc": "عبر التطبيق"
+      },
+      {
+        "title": "3 في 1",
+        "desc": "يكنس، يمسح، يشفط"
+      },
+      {
+        "title": "شحن تلقائي",
+        "desc": "يعود للقاعدة"
+      }
+    ],
+    "url": "https://infinite-sy.com/products/robot-d2",
+    "local_images": [
+      "images/robot-d2/01.png",
+      "images/robot-d2/02.jpg",
+      "images/robot-d2/03.jpg",
+      "images/robot-d2/04.jpg"
+    ],
+    "local_video": "videos/robot-d2.mp4",
+    "status_ar": "متوفر",
+    "currency": "USD"
+  },
+  {
+    "id": "vacuum",
+    "type": "available",
+    "category": {
+      "id": "cleaning",
+      "name": "أجهزة تنظيف",
+      "image": "https://infinite-sy.com/imgs/categories/vacuum-robot.jpg"
+    },
+    "code": "X15",
+    "name": "مكنسة كهربائية لاسلكية",
+    "description": "3 بـ 1, تكنس, تمسح, تشفط الغبار, تكنيس سجاد, بطارية 3000 مللي أمبير, تدوم لـ 120 دقيقة, ميزة تنظيف ذاتي للرول + تجفيف ذاتي للرول, القاعدة مزودة بمراوح لتجفيف الرول, مزود بزر للرذاذ للبقع العنيدة, قوتين للشفط, ماكس واقتصادي, قوة الشفط 11000 بار",
+    "originalPrice": 200,
+    "price": 200,
+    "rating": 0,
+    "ratingCount": 0,
+    "images": [
+      "https://infinite-sy.com/imgs/products/vacuum/0.jpg",
+      "https://infinite-sy.com/imgs/products/vacuum/0.png",
+      "https://infinite-sy.com/imgs/products/vacuum/1.jpg",
+      "https://infinite-sy.com/imgs/products/vacuum/2.jpg"
+    ],
+    "video": "https://infinite-sy.com/imgs/products/vacuum/video.mp4",
+    "specifications": [
+      {
+        "key": "اللون",
+        "value": "أبيض"
+      }
+    ],
+    "delivery": {
+      "aleppo": "1 يوم",
+      "other": "3 أيام"
+    },
+    "guarantee": "سنة واحدة",
+    "cancellationPolicy": "يمكن إلغاء الطلب قبل الشحن مجاناً.",
+    "stores": [
+      {
+        "id": "aleppo",
+        "name": "العزيزية",
+        "city": "حلب",
+        "address": "شارع سينما أوغاريت, مقابل مدرسة المحبة"
+      },
+      {
+        "id": "damascus",
+        "name": "القصور",
+        "city": "دمشق",
+        "address": "القصور, شارع الكندي"
+      }
+    ],
+    "comments": [],
+    "faq": [
+      {
+        "question": "هل تقوم المكنسة بالكنس والمسح وتجفيف الأرضيات الصلبة وكنس السجاد؟",
+        "answer": "نعم، صُممت المكنسة لتؤدي مهام متعددة تشمل الكنس، ومسح وتجفيف الأرضيات الصلبة، بالإضافة إلى كنس السجاد بكفاءة عالية بخطوة واحدة."
+      },
+      {
+        "question": "كيف تعمل بطارية المكنسة اللاسلكية؟",
+        "answer": "تعمل المكنسة بواسطة بطارية ليثيوم خارجية قابلة للتبديل بسعة 3000 مللي أمبير، والتي توفر طاقة قوية ووقت تشغيل مناسباً لتنظيف مساحات واسعة بكل سهولة."
+      },
+      {
+        "question": "هل تدعم المكنسة نظام التنظيف الذاتي والتجفيف؟",
+        "answer": "نعم، تحتوي المكنسة على نظام تنظيف ذاتي، وتضم قاعدة الشحن مراوح مخصصة لتنشيف الرول وتجفيفه بعد الاستخدام، مما يحافظ عليه نظيفاً وخالياً من الروائح تماماً."
+      },
+      {
+        "question": "كيف يتم التعامل مع المياه النظيفة والمياه المتسخة؟",
+        "answer": "تحتوي المكنسة على خزانين منفصلين تماماً؛ خزان للمياه النظيفة مع محلول التنظيف، وخزان آخر مستقل لجمع المياه والأوساخ المتسخة لضمان نظافة دائمة وأداء صحي."
+      },
+      {
+        "question": "هل تنظف المكنسة البقع العنيدة؟",
+        "answer": "نعم، تحتوي المكنسة على زر تحكم أسفل القبضة يتيح ضخ كمية إضافية من محلول التنظيف عند الحاجة للتعامل مع البقع الصعبة والعنيدة وإزالتها بكفاءة."
+      },
+      {
+        "question": "هل تتوفر قطع التبديل والكفالة لهذه المكنسة؟",
+        "answer": "نعم، تأتي مع كفالة شاملة تغطي عيوب التصنيع، مع توفر جميع قطع التبديل الأصلية وملحقاتها لضمان استمرارية عمل الجهاز بكفاءة عالية."
+      }
+    ],
+    "mainSpecs": [
+      {
+        "title": "قوة شفط",
+        "desc": "11000 بار"
+      },
+      {
+        "title": "3 في 1",
+        "desc": "تكنس، تمسح، تشفط"
+      },
+      {
+        "title": "تنظيف ذاتي",
+        "desc": "تجفيف تلقائي للرول"
+      }
+    ],
+    "url": "https://infinite-sy.com/products/vacuum",
+    "local_images": [
+      "images/vacuum/01.jpg",
+      "images/vacuum/02.png",
+      "images/vacuum/03.jpg",
+      "images/vacuum/04.jpg"
+    ],
+    "local_video": "videos/vacuum.mp4",
+    "status_ar": "متوفر",
+    "currency": "USD"
+  },
+  {
+    "id": "laundry-machine",
+    "type": "soon",
+    "category": {
+      "id": "cleaning",
+      "name": "أجهزة تنظيف",
+      "image": "https://infinite-sy.com/imgs/categories/vacuum-robot.jpg"
+    },
+    "code": "X30",
+    "name": "غسالة إنفنت 10 كجم",
+    "description": "استمتع بتجربة غسيل استثنائية مع غسالة إنفنت سعة 10 كجم، المصممة لتوفر لك أعلى مستويات النظافة والعناية الفائقة بأقمشتك. بفضل سرعة العصر العالية التي تصل إلى 1400 دورة في الدقيقة، ستحصل على ملابس شبه جافة في وقت قياسي، مما يقلل من وقت التجفيف بشكل ملحوظ.\n\nتتميز الغسالة بمحرك الدفع المباشر (Direct Drive) الذي يعمل بهدوء وكفاءة عالية ليمنحك أداءً قوياً يدوم طويلاً. كما يضمن الحوض المصنوع بالكامل من الستيل المقاوم للصدأ حماية ملابسك من التلف والحفاظ على لمعانها. مع مجموعة واسعة من البرامج المصممة خصيصاً للقطن والأقمشة الحساسة والملابس الرياضية، يمكنك الوثوق بأن ملابسك في أيدٍ أمينة. يأتي المنتج مع خدمة تركيب وكفالة شاملة مع توفر جميع قطع الغيار الأصلية لراحة بالك.",
+    "originalPrice": 0,
+    "price": 0,
+    "rating": 0,
+    "ratingCount": 0,
+    "images": [
+      "https://infinite-sy.com/imgs/products/laundry-machine/0.png",
+      "https://infinite-sy.com/imgs/products/laundry-machine/1.jpg"
+    ],
+    "video": "",
+    "specifications": [
+      {
+        "key": "اللون",
+        "value": "أسود"
+      }
+    ],
+    "delivery": {
+      "aleppo": "1 يوم",
+      "other": "3 أيام"
+    },
+    "guarantee": "كفالة شاملة",
+    "cancellationPolicy": "يمكن إلغاء الطلب قبل الشحن مجاناً.",
+    "stores": [
+      {
+        "id": "aleppo",
+        "name": "العزيزية",
+        "city": "حلب",
+        "address": "شارع سينما أوغاريت, مقابل مدرسة المحبة"
+      },
+      {
+        "id": "damascus",
+        "name": "القصور",
+        "city": "دمشق",
+        "address": "القصور, شارع الكندي"
+      }
+    ],
+    "comments": [],
+    "faq": [
+      {
+        "question": "كم تبلغ سرعة العصر في هذه الغسالة؟",
+        "answer": "تأتي الغسالة بسرعات دوران عالية تصل إلى 1400 دورة في الدقيقة، مما يضمن تجفيفاً فعالاً وسريعاً للملابس."
+      },
+      {
+        "question": "كيف أختار البرنامج المناسب لأنواع الملابس المختلفة؟",
+        "answer": "تحتوي الغسالة على مجموعة واسعة من البرامج المتنوعة المصممة خصيصاً لتتناسب مع مختلف أنواع الأقمشة (مثل القطن، الأقمشة الحساسة، الملابس الرياضية، والغسيل السريع) للحفاظ على جودة الملابس ونظافتها القصوى."
+      },
+      {
+        "question": "هل محرك الغسالة يعمل بنظام الدفع المباشر (Direct Drive)؟",
+        "answer": "نعم، تعتمد الغسالة على محرك بنظام الدفع المباشر (Direct Drive) المرتبط مباشرة بالحوض، مما يوفر أداءً أقوى، كفاءة أعلى، وهدوءاً أكبر أثناء التشغيل."
+      },
+      {
+        "question": "هل حوض الغسالة مصنوع من الستيل بالكامل؟",
+        "answer": "نعم، حوض الغسالة مصنوع من الستيل بالكامل لضمان أعلى متانة، مقاومة الصدأ، وحماية الملابس لفترات طويلة."
+      },
+      {
+        "question": "هل توفر الشركة خدمة التركيب وهل يوجد كفالة؟",
+        "answer": "نعم، توفر الشركة خدمة التركيب لضمان التشغيل السليم، ويوجد كفالة شاملة تغطي عيوب التصنيع، مع توفر جميع قطع التبديل الأصلية وضمان خدمات الصيانة على المدى الطويل."
+      }
+    ],
+    "mainSpecs": [
+      {
+        "title": "سرعة عصر عالية",
+        "desc": "1400 دورة/دقيقة"
+      },
+      {
+        "title": "محرك Direct Drive",
+        "desc": "هدوء وكفاءة"
+      },
+      {
+        "title": "حوض ستيل بالكامل",
+        "desc": "متانة وحماية"
+      }
+    ],
+    "url": "https://infinite-sy.com/products/laundry-machine",
+    "local_images": [
+      "images/laundry-machine/01.png",
+      "images/laundry-machine/02.jpg"
+    ],
+    "local_video": null,
+    "status_ar": "قريباً",
+    "currency": "USD"
+  }
+]
