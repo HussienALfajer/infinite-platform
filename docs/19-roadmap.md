@@ -1,43 +1,65 @@
-# 19: Roadmap
+# 19: Roadmap & Build Order (APPROVED)
 
-The original three-phase plan, updated with the owner's decisions (D-xx). Items the owner asked for "now" are in P1.
+Approved by the owner on 2026-12-18 (decisions D-31 to D-35 in [02](02-confirmed-decisions.md)).
 
-## P1: Launch
+## 1. Strategy
 
-- Global layout, home, categories with smart filters, smart search, product page (four price modes, energy card, installment calculator, back-in-stock and price alerts), **360° viewer and the 360 Studio** (D-03).
-- **Multi-currency** with the header switcher and secondary-currency hint (D-01, D-02).
-- WhatsApp "ask for price" button with lead logging.
-- Cart and checkout with the **map pin** (D-05), **COD** and **Sham Cash QR with receipt upload** (D-06), **installments** (D-07), shipping companies for all governorates and branch pickup (D-16).
-- Accounts: Google, WhatsApp OTP, automatic account at order; my orders, addresses, wishlist, devices and warranties, installments, payments, notification settings; public order tracking.
-- **WhatsApp order cycle with Polls** (D-15): new order, payment receipt, customer messages, staff routing and escalation built for many staff and governorates (D-17), all anti-ban rules.
-- **Infy v1 on the website**: product expert, solar engineer (simple), customer service, smart salesperson, guardrails.
-- Solar: simple calculator, ready packages, site survey request, projects gallery.
-- Warranty: serial registry, QR check, activation, automatic activation on delivery.
-- **B2B dealer portal** (D-19).
-- **Careers page** (D-08).
-- **Arabic + English** with the language framework (D-09).
-- **Dark mode plus brand-color protection** (D-12, D-13).
-- **Notifications: in-site, web push (also when the site is closed), PWA** (D-10, D-11).
-- **SEO and GEO foundation**: technical SEO, structured data, redirects from the old site, sitemaps, llms.txt (D-14).
-- The admin panel modules backing all of the above.
-- Product data import ([18](18-product-data-import.md)).
+- **Demo-first.** The owner (the developer) will present the **customer storefront** to the company first, to win approval and the purchase. The admin panel and the real AI are built **after** the company approves.
+- **All P2 features are now pre-launch.** Feature tags in docs 03–18 keep their original P1/P2/P3 labels for traceability, but **P1 and P2 are both built before launch**. Only P3 comes after launch, followed by the mobile app.
+- **The demo is built on the real architecture.** The storefront calls the real NestJS API and the real PostgreSQL database; the demo is not throwaway code. During the demo track, the API covers only what the storefront needs.
+- **Everything that can be real in the demo is real**: catalog, currency, search, cart, orders, payments with receipt upload, the solar calculator (deterministic code), warranty check with seeded serials, comparisons. **Only Infy is simulated** (scripted scenarios on the real catalog) until stage 10.
+- **The demo site is hidden from search engines** (`noindex`, robots disallow, ideally basic auth) on a demo subdomain, so it never competes with `infinite-sy.com` and demo data is never public.
 
-## P2: Differentiation
+## 2. Data seeding (demo track)
 
-- Full solar calculator and **"is my system enough?"**; installed systems and maintenance reminders; energy guide.
-- Maintenance tickets, self-diagnosis, service centers, frequent-faults report, warranty-ending reminders.
-- Compare page plus Infy comparison summary.
-- **Infy lead follow-up** (D-04) (can be pulled into P1 in review-queue mode if time allows).
-- Infy with images and voice; voice search.
-- Formal PDF quotes (if not done in P1), abandoned-cart flows, upsell.
-- Knowledge hub content, governorate landing pages, programmatic solar pages, Merchant Center feed.
-- More payment methods; AI read of receipts.
+- `data/source-products/` stays untouched (the raw scrape).
+- Normalized, corrected seed files live in `data/seed/*.json`: products (with the 14 data issues from [18 §5](18-product-data-import.md#5-data-quality-issues-must-be-fixed-or-confirmed-with-the-owner) fixed or flagged), English translations, categories and sub-categories, currencies and exchange rates, branches, shipping zones and companies, solar packages and calculator parameters, demo serial numbers, service centers, FAQs, guides, governorate pages content, jobs.
+- **Idempotent seed scripts**: running them twice creates no duplicates; they upsert by stable keys (slug, SKU, code). They upload media to MinIO and generate image variants.
+- **Demo-only content** (sample reviews, sample installed projects, sample tickets) is flagged `is_demo = true`, visibly marked as demo where shown, and **deleted before launch** (stage 11). It must never be presented to real customers as genuine.
+- From stage 7 on, **the admin panel becomes the source of truth**; the seeds remain for development and tests only.
 
-## P3: Expansion
+## 3. Stages
 
-- Loyalty and referrals.
-- Infy on WhatsApp.
-- AR "view in your room".
-- Shipping-company system integrations.
-- Advanced reports and BI.
-- Additional languages.
+★ = a former P2 feature now included.
+
+### Track A: Demo for the company
+
+| # | Stage | Contents |
+|---|---|---|
+| **0** | **Foundation** | Monorepo, database schema for storefront domains, design system (tokens, components, light/dark, brand-color lock), i18n AR/EN, auth base, seed JSON plus scripts, media pipeline (★ automatic background cleanup), Contabo server with Coolify, hidden demo subdomain, CI |
+| **1** | **Catalog & browsing** | Home, categories with smart filters, smart search with synonyms, product page (4 price modes, energy card, variants, installment calculator), currency switcher plus secondary hint, WhatsApp "ask for price" (real) with lead logging, 360° viewer, back-in-stock and price-drop subscriptions. ★ Product Q&A. ★ Voice search (browser speech recognition) |
+| **2** | **Purchase journey** | Account (Google, WhatsApp OTP or a demo fallback), cart, checkout with map pin, COD, Sham Cash QR plus receipt upload, installment application, branch pickup, order tracking, in-site notifications, web push, PWA. ★ Accessory upsell. ★ Abandoned-cart reminders (in-site and push). ★ Additional payment methods. ★ Offline background sync |
+| **3** | **Solar, warranty & maintenance** | Ready packages, site-survey request, projects gallery, warranty check and activation by serial or QR. ★ Full solar calculator. ★ "Is my system enough?". ★ "My solar systems" plus maintenance reminders. ★ Energy guide. ★ Maintenance tickets and tracking. ★ Service centers map. ★ Warranty-ending reminders |
+| **4** | **Compare, content, B2B, careers** | B2B dealer portal (application, wholesale prices, bulk order, materials, sell-and-activate), careers page and applications, branches and dealers map, static pages and policies, FAQ. ★ Compare page. ★ Full knowledge hub. ★ Governorate landing pages. ★ Programmatic solar-by-load pages |
+| **5** | **Infy demo (simulated)** | The full chat UI with the code-animated mascot ([21 §8](21-tech-stack.md#8-infy-mascot-animation-no-rive)), product cards, add-to-cart from chat. A **mock model provider** plays scripted scenarios on the real catalog: solar consultation (real numbers from `packages/solar`), product recommendation, warranty check, order tracking. ★ Compare summary. ★ Self-diagnosis. ★ Error-code image diagnosis. ★ Voice input. ★ Lead follow-up message preview. The chat interface is identical to the real one, so stage 10 swaps only the provider |
+| **6** | **Demo polish** | Performance on weak networks, real-device test matrix, final motion and micro-interactions, a demo script for the meeting; optional live demo of an order arriving on the sales manager's WhatsApp with the Poll (test number) |
+
+**→ Presentation to the company. The company approves → Track B.**
+
+### Track B: After the company approves
+
+| # | Stage | Contents |
+|---|---|---|
+| **7** | **Admin foundation & catalog** | Admin app, roles and permissions, 2FA, activity log; products, variants, price matrix, currencies and rates, categories and attributes, 360 Studio, media, content and homepage builder, SEO tools, translations. The admin replaces the seeds |
+| **8** | **Operations & WhatsApp** | Orders, receipts review, shipping companies, zones, labels, COD reconciliation, installment plans, applications and ledger; the full WhatsApp gateway (Polls, commands, customer messages, routing, escalation, all anti-ban rules, health, failover). ★ Additional payment methods management. ★ Abandoned-cart campaigns |
+| **9** | **Remaining admin** | Solar (surveys, projects, technicians, packages, calculator parameters), warranty and serials, B2B (applications, tiers, price lists, credit), careers, leads and quotes CRM, customers, marketing, reports. ★ Maintenance tickets, technicians and centers. ★ Frequent-faults report |
+| **10** | **Real Infy** | DeepSeek via the AI SDK, embeddings service, RAG over pgvector, tools, guardrails in code, the Arabic evaluation set, knowledge-base admin and unanswered questions. ★ Image understanding. ★ Real voice input. ★ Self-diagnosis. ★ Compare summary. ★ Lead follow-up (with review queue). ★ AI receipt reading |
+| **11** | **Launch** | Complete SEO and GEO, 301 redirects from the old site, delete demo data, security review, backups and restore test, monitoring, production cut-over. ★ Google Merchant Center feed |
+
+### After launch
+
+- **P3**: loyalty and referrals, Infy on WhatsApp, AR "view in your room", shipping-company integrations, advanced reports, additional languages.
+- **Mobile app** (Expo) for the App Store and Google Play.
+
+## 4. Workflow inside every stage (recommended, design-first)
+
+1. **Design** the stage's screens in **Figma** (mobile first, then tablet and desktop; Arabic RTL and English LTR; light and dark), built from the stage-0 design system. The owner reviews and approves.
+2. **API contract**: derive the endpoints and Zod schemas from the approved screens (OpenAPI).
+3. **Backend**: schema and migrations, seeds, endpoints, tests.
+4. **Frontend**: implement the screens from Figma (Figma connector), wired to the API.
+5. **Verify**: unit and E2E tests (AR/EN, RTL/LTR, light/dark, mobile), a real-device check, then deploy to the demo server.
+6. **Close the stage**: commit, push, and update the docs if anything changed.
+
+Stage 0 designs the **design system** in Figma first (color tokens sampled from the logo, Arabic and Latin typography, core components, light and dark variables, Infy mascot states), and its variables map 1:1 to the code tokens in `packages/ui`.
+
+Backend work that does not depend on screens (schema for well-specified domains, seeds, infrastructure) may run in parallel with design.

@@ -2,7 +2,9 @@
 
 This repository will hold the website, online store and admin panel for **Infinite / Infinite Power (انفنيت / انفنيت بور)**, a Syrian trading company that imports and supplies electrical home appliances and solar-energy equipment under its own brand and warranty.
 
-**Current phase: specification and technology stack approved; next step is project setup and building P1.**
+**Current phase: specification, technology stack and build order approved; next step is Stage 0 (foundation).**
+
+Build order (see [docs/19-roadmap.md](docs/19-roadmap.md)): **Track A, the demo storefront for the company (stages 0–6)**, then, after the company approves, **Track B: admin, WhatsApp operations, real Infy, launch (stages 7–11)**. In Track A, data comes from idempotent seed scripts (`data/seed/`), Infy is simulated with a mock provider, and the demo site is `noindex`. In every stage: Figma design → API contract → backend → frontend → verify → commit and push.
 
 The approved stack is in [docs/21-tech-stack.md](docs/21-tech-stack.md). Use it exactly. Do not add or swap frameworks, libraries or services without the owner's approval, and record any approved change there.
 
@@ -15,7 +17,7 @@ All requirements live in [`docs/`](docs/README.md). Start with:
 1. [docs/README.md](docs/README.md): index and how the docs are organized.
 2. [docs/02-confirmed-decisions.md](docs/02-confirmed-decisions.md): decisions the owner made. These override anything else, including the original analysis.
 3. The feature doc for the area you are touching.
-4. [docs/19-roadmap.md](docs/19-roadmap.md): what belongs to which phase.
+4. [docs/19-roadmap.md](docs/19-roadmap.md): the build order (12 stages, demo-first) and the per-stage workflow.
 5. [docs/21-tech-stack.md](docs/21-tech-stack.md): the approved technology stack and repository layout.
 
 [docs/appendix-a-original-analysis-ar.md](docs/appendix-a-original-analysis-ar.md) keeps the original Arabic analysis and the owner's comments word for word. The numbered docs are the normalized, authoritative version of the same content.
