@@ -10,7 +10,7 @@ Build order (see [docs/19-roadmap.md](docs/19-roadmap.md)): **Track A, the demo 
 
 The approved stack is in [docs/21-tech-stack.md](docs/21-tech-stack.md). Use it exactly. Do not add or swap frameworks, libraries or services without the owner's approval, and record any approved change there.
 
-Stack at a glance: TypeScript monorepo (pnpm + Turborepo) · Next.js 16 storefront + PWA and a separate Next.js admin · NestJS API (modular monolith) · PostgreSQL + pgvector (Prisma) · Redis + BullMQ · Meilisearch · MinIO on the server · Baileys in an isolated WhatsApp gateway · Vercel AI SDK with DeepSeek V4 (provider-agnostic) for Infy · Better Auth · Tailwind v4 + shadcn/ui + Motion · next-intl · Docker + Coolify on a dedicated Contabo VPS · Expo for the future mobile app.
+Stack at a glance: TypeScript monorepo (pnpm + Turborepo) · Next.js 16 storefront + PWA and a separate Next.js admin · NestJS API (modular monolith) · PostgreSQL + pgvector (Prisma) · Redis + BullMQ · Meilisearch · SeaweedFS (S3 API) on the server · Baileys in an isolated WhatsApp gateway · Vercel AI SDK with DeepSeek V4 (provider-agnostic) for Infy · Better Auth · Tailwind v4 + shadcn/ui + Motion · next-intl · Docker + Coolify on a dedicated Contabo VPS · Expo for the future mobile app.
 
 ## Read before working
 

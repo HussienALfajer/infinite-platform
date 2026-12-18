@@ -70,7 +70,9 @@ Solar includes 6 inverters (2.5 to 11 kW), 10 lithium batteries (Felicity FLA an
 | `local_images` / `local_video` | media upload; the first image is the main image |
 | Arabic only | English translations must be created (AI-suggested, then reviewed) |
 
-## 5. Data-quality issues (must be fixed or confirmed with the owner)
+## 5. Data-quality issues found in the source
+
+Items 1–7 are corrected in the seed (see §6). The rest are content gaps handled in later stages.
 
 1. **Inverter power units are wrong**: names say "2500kw", "4000kw", "6000kw" and so on, but they are 2.5 kW, 4 kW, 6 kW inverters (2500 W). Normalize to W or kW.
 2. `inverter-4000` description says "كرت الشمسي 5000kw" while the name says 4000: confirm.
@@ -86,3 +88,21 @@ Solar includes 6 inverters (2.5 to 11 kW), 10 lithium batteries (Felicity FLA an
 12. Product names mix Arabic and English and are inconsistent ("لوح" vs "لوحة").
 13. Kitchen category items "ليزرية" are induction cookers. Add synonyms for search.
 14. Every product lists both branches. Confirm the actual stock per branch.
+
+## 6. Corrections applied (D-38)
+
+`packages/db/scripts/build-seed.ts` applies these rules and logs each one in the product's `dataFixes` field (`data/seed/products.json`). Nothing is invented: when the source has no fact, the product shows neutral company wording instead.
+
+| Product(s) | Source problem | Correction |
+|---|---|---|
+| All 6 inverters | Name says "2500kw" (W written as kW) | Name and description in kW: "انفرتر 2.5 كيلوواط" |
+| All inverters | Description says "كرت الشمسي 5000kw" | "شاحن شمسي حتى 5 كيلوواط"; feature list uses Arabic commas |
+| `inverter-4000` | Charger 5 kW vs inverter 4 kW looked contradictory | Not a contradiction: 4 kW is the AC output and 5 kW the solar charger (PV input) limit. The description now says so explicitly |
+| `inverter-6000` | Ask-price, but carries 315 | Stays "ask via WhatsApp" as on the current site; 315 kept as internal price for staff only |
+| `inverter-11000-max` | Coming soon, but shows 600 | Price hidden until arrival ("notify me when available"); 600 kept as internal price |
+| `felicity-fla-24100` | Warranty "7 سنوات2" | 7 years (84 months) |
+| `felicity-fla-24200` | 10 years vs 7 for other Felicity batteries | 10 years kept: the product's own description states it |
+| 4 solar panels | Warranty "غير محدد" | "حسب ضمان الشركة المصنّعة، اسألنا عن التفاصيل" (no duration shown) |
+| `heater-2`, `heater-all`, `gas-heater`, `laundry-machine` | Warranty "كفالة شاملة" without duration | Shown as "كفالة شاملة" without a duration |
+
+The company can later replace any of these from the admin (stage 7): for example real panel warranty durations or a public price for `inverter-6000`.

@@ -19,7 +19,7 @@
 - Add or edit currencies: code (USD, SYP, …), name per language, symbol, decimal places, symbol position, **rounding rule** (for example round SYP to the nearest 1,000 or 500, USD to whole numbers or .99), and active or inactive.
 - **One base currency** (USD recommended, matching the data). Every product has a base price in it.
 - **Exchange rates**: the admin sets the rate of each currency against the base currency. Every change is logged in a rate history with time and user. Rates can be scheduled to take effect later.
-- **Currency redenomination support**: the Syrian pound was redenominated (two zeros removed). Verify the current official denomination before launch. The currency definition must allow changing the code, symbol and scale without touching product data.
+- **Currency redenomination support**: the Syrian pound was redenominated (two zeros removed). Current values (D-37): new pound, 158.5 SYP per USD (market selling rate, 2026-12-18), rounded up to the nearest 100. The currency definition must allow changing the code, symbol and scale without touching product data.
 - Which currencies each payment method accepts (for example Sham Cash in USD and SYP, each with its own QR).
 
 ## 3. Product price resolution

@@ -49,6 +49,6 @@ describe.skipIf(!hasDb)('catalog API', () => {
       .get('/v1/catalog/products/inverter-2500?currency=SYP')
       .expect(200);
     expect(res.body.price.currency).toBe('SYP');
-    expect(res.body.price.amount).toBe('22200'); // 185 × 120, rounded up to 10
+    expect(res.body.price.amount).toBe('29400'); // 185 × 158.5 = 29322.5, rounded up to 100
   });
 });

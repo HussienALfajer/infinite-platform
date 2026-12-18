@@ -14,7 +14,7 @@ Approved by the owner on 2026-12-18 (decisions D-31 to D-35 in [02](02-confirmed
 
 - `data/source-products/` stays untouched (the raw scrape).
 - Normalized, corrected seed files live in `data/seed/*.json`: products (with the 14 data issues from [18 §5](18-product-data-import.md#5-data-quality-issues-must-be-fixed-or-confirmed-with-the-owner) fixed or flagged), English translations, categories and sub-categories, currencies and exchange rates, branches, shipping zones and companies, solar packages and calculator parameters, demo serial numbers, service centers, FAQs, guides, governorate pages content, jobs.
-- **Idempotent seed scripts**: running them twice creates no duplicates; they upsert by stable keys (slug, SKU, code). They upload media to MinIO and generate image variants.
+- **Idempotent seed scripts**: running them twice creates no duplicates; they upsert by stable keys (slug, SKU, code). They upload media to object storage (SeaweedFS) and generate image variants.
 - **Demo-only content** (sample reviews, sample installed projects, sample tickets) is flagged `is_demo = true`, visibly marked as demo where shown, and **deleted before launch** (stage 11). It must never be presented to real customers as genuine.
 - From stage 7 on, **the admin panel becomes the source of truth**; the seeds remain for development and tests only.
 
@@ -72,11 +72,12 @@ Backend work that does not depend on screens (schema for well-specified domains,
 | Monorepo (pnpm + Turborepo), shared TypeScript config | Done |
 | `packages/pricing`, `solar`, `i18n`, `validation`, `ui` (tokens) | Done, with unit tests |
 | Database schema for storefront domains + auth tables, first migrations | Done (`packages/db`) |
-| Seed JSON (32 products, EN translations marked `machine`, data fixes) + idempotent seed scripts + media upload | Done; open data issues in [20 Q-23](20-open-questions.md) |
+| Seed JSON (32 products, EN translations marked `machine`, data fixes) + idempotent seed scripts + media upload | Done; data corrections in [18 §6](18-product-data-import.md#6-corrections-applied-d-38) |
 | Storefront skeleton: `/ar` and `/en`, RTL/LTR, light/dark/auto, brand-color protection, `noindex`, demo banner, 301 from `/products/<id>` | Done (`apps/web`) |
 | API skeleton: health, catalog (hidden prices never exposed), Swagger, rate limiting, Better Auth base | Done (`apps/api`) |
 | CI (format, migrate, seed, typecheck, test, build) | Done (`.github/workflows/ci.yml`) |
 | ESLint configuration | Pending |
 | Media pipeline in the worker (image variants, background cleanup) | Pending (moved into Stage 1, where product pages first need it) |
 | Contabo VPS with Coolify, demo subdomain, deploys | Pending: needs the server and the domain ([20 Q-20](20-open-questions.md)) |
-| Object storage decision after MinIO's end of life | Pending owner decision ([20 Q-21](20-open-questions.md)) |
+| Object storage: SeaweedFS (D-36), public-read `media` bucket | Done (`docker-compose.dev.yml`, `infra/seaweedfs/`) |
+| SYP rate and rounding (D-37) | Done |

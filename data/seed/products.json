@@ -9,8 +9,8 @@
       "en": "2.5 kW Inverter"
     },
     "description": {
-      "ar": "كرت الشمسي 2.5 كيلوواط, فلاتر خارجية, شاشة ثابتة, وايفاي, مخرج واحد, يدعم بطاريات ليثيوم (BMS)",
-      "en": "2.5 kW solar charger, external filters, fixed display, Wi-Fi, one output, supports lithium batteries (BMS)"
+      "ar": "شاحن شمسي حتى 2.5 كيلوواط، فلاتر خارجية، شاشة ثابتة، وايفاي، مخرج واحد، يدعم بطاريات ليثيوم (BMS)",
+      "en": "Solar charger up to 2.5 kW, external filters, fixed display, Wi-Fi, one output, supports lithium batteries (BMS)"
     },
     "highlights": [
       {
@@ -125,7 +125,8 @@
     ],
     "video": "data/source-products/videos/inverters.mp4",
     "legacyPath": "/products/inverter-2500",
-    "reviewNotes": [
+    "reviewNotes": [],
+    "dataFixes": [
       "Name unit fixed from \"انفرتر 2500kw\" (W, not kW)."
     ],
     "translationStatus": "machine"
@@ -140,8 +141,8 @@
       "en": "4 kW Inverter"
     },
     "description": {
-      "ar": "كرت الشمسي 5 كيلوواط, فلاتر خارجية, شاشة متحركة, وايفاي, مخرجين, يدعم بطاريات ليثيوم (BMS)",
-      "en": "5 kW solar charger, external filters, removable display, Wi-Fi, two outputs, supports lithium batteries (BMS)"
+      "ar": "شاحن شمسي حتى 5 كيلوواط، فلاتر خارجية، شاشة متحركة، وايفاي، مخرجين، يدعم بطاريات ليثيوم (BMS)",
+      "en": "Solar charger up to 5 kW, external filters, removable display, Wi-Fi, two outputs, supports lithium batteries (BMS)"
     },
     "highlights": [
       {
@@ -256,8 +257,9 @@
     ],
     "video": "data/source-products/videos/inverters.mp4",
     "legacyPath": "/products/inverter-4000",
-    "reviewNotes": [
-      "Description mentions a 5000 W solar charger while the name says 4000 W; confirm.",
+    "reviewNotes": [],
+    "dataFixes": [
+      "Not a contradiction: 4 kW is the inverter output and 5 kW is the solar charger (PV input) limit; the description now says so explicitly.",
       "Name unit fixed from \"انفرتر 4000kw\" (W, not kW)."
     ],
     "translationStatus": "machine"
@@ -272,8 +274,8 @@
       "en": "6 kW Inverter"
     },
     "description": {
-      "ar": "كرت الشمسي 6 كيلوواط, فلاتر خارجية, شاشة متحركة, وايفاي, مخرجين, يدعم بطاريات ليثيوم (BMS)",
-      "en": "6 kW solar charger, external filters, removable display, Wi-Fi, two outputs, supports lithium batteries (BMS)"
+      "ar": "شاحن شمسي حتى 6 كيلوواط، فلاتر خارجية، شاشة متحركة، وايفاي، مخرجين، يدعم بطاريات ليثيوم (BMS)",
+      "en": "Solar charger up to 6 kW, external filters, removable display, Wi-Fi, two outputs, supports lithium batteries (BMS)"
     },
     "highlights": [
       {
@@ -388,8 +390,9 @@
     ],
     "video": "data/source-products/videos/inverters.mp4",
     "legacyPath": "/products/inverter-6000",
-    "reviewNotes": [
-      "Ask-price product has a price in the source (315); kept as internal price only. Confirm whether it should be public.",
+    "reviewNotes": [],
+    "dataFixes": [
+      "Ask-price product carried a price (315); kept hidden as on the current site, stored as internal price.",
       "Name unit fixed from \"انفرتر 6000kw\" (W, not kW)."
     ],
     "translationStatus": "machine"
@@ -404,8 +407,8 @@
       "en": "6.2 kW Inverter"
     },
     "description": {
-      "ar": "كرت الشمسي 6.2 كيلوواط, مع منظّم, رافع خافض جهد, فلاتر خارجية, شاشة متحركة, وايفاي, مخرجين, يدعم بطاريات ليثيوم (BMS)",
-      "en": "6.2 kW solar charger, with regulator, buck-boost voltage converter, external filters, removable display, Wi-Fi, two outputs, supports lithium batteries (BMS)"
+      "ar": "شاحن شمسي حتى 6.2 كيلوواط، مع منظّم، رافع خافض جهد، فلاتر خارجية، شاشة متحركة، وايفاي، مخرجين، يدعم بطاريات ليثيوم (BMS)",
+      "en": "Solar charger up to 6.2 kW, with regulator, buck-boost voltage converter, external filters, removable display, Wi-Fi, two outputs, supports lithium batteries (BMS)"
     },
     "highlights": [
       {
@@ -520,7 +523,8 @@
     ],
     "video": "data/source-products/videos/inverters.mp4",
     "legacyPath": "/products/inverter-6200",
-    "reviewNotes": [
+    "reviewNotes": [],
+    "dataFixes": [
       "Name unit fixed from \"انفرتر 6200kw\" (W, not kW)."
     ],
     "translationStatus": "machine"
@@ -535,8 +539,8 @@
       "en": "11 kW MAX Inverter"
     },
     "description": {
-      "ar": "كرت الشمسي 11 كيلوواط, مع منظّم, رافع خافض جهد, فلاتر خارجية,مدخلين شمسيات, شاشة متحركة, وايفاي, مخرجين, يدعم بطاريات ليثيوم (BMS)",
-      "en": "11 kW solar charger, with regulator, buck-boost voltage converter, external filters, two PV inputs, removable display, Wi-Fi, two outputs, supports lithium batteries (BMS)"
+      "ar": "شاحن شمسي حتى 11 كيلوواط، مع منظّم، رافع خافض جهد، فلاتر خارجية، مدخلين شمسيات، شاشة متحركة، وايفاي، مخرجين، يدعم بطاريات ليثيوم (BMS)",
+      "en": "Solar charger up to 11 kW, with regulator, buck-boost voltage converter, external filters, two PV inputs, removable display, Wi-Fi, two outputs, supports lithium batteries (BMS)"
     },
     "highlights": [
       {
@@ -585,11 +589,11 @@
     "energy": {
       "inverterW": 11000
     },
-    "priceMode": "visible",
+    "priceMode": "ask_price",
     "availability": "coming_soon",
-    "basePrice": "600",
+    "basePrice": null,
     "compareAtPrice": null,
-    "internalPrice": null,
+    "internalPrice": "600",
     "warrantyMonths": 24,
     "warrantyTerms": null,
     "faq": [
@@ -651,8 +655,9 @@
     ],
     "video": "data/source-products/videos/inverters.mp4",
     "legacyPath": "/products/inverter-11000-max",
-    "reviewNotes": [
-      "Coming-soon product shows a public price (600); confirm it.",
+    "reviewNotes": [],
+    "dataFixes": [
+      "Coming-soon product price (600) hidden until arrival; stored as internal price.",
       "Name unit fixed from \"انفرتر 11000 kw MAX\" (W, not kW)."
     ],
     "translationStatus": "machine"
@@ -667,8 +672,8 @@
       "en": "11 kW ULTRA Inverter"
     },
     "description": {
-      "ar": "كرت الشمسي 11 كيلوواط, مع منظّم, رافع خافض جهد, فلاتر خارجية,مدخلين شمسيات, شاشة ثابتة, وايفاي, مخرجين, يدعم بطاريات ليثيوم (BMS)",
-      "en": "11 kW solar charger, with regulator, buck-boost voltage converter, external filters, two PV inputs, fixed display, Wi-Fi, two outputs, supports lithium batteries (BMS)"
+      "ar": "شاحن شمسي حتى 11 كيلوواط، مع منظّم، رافع خافض جهد، فلاتر خارجية، مدخلين شمسيات، شاشة ثابتة، وايفاي، مخرجين، يدعم بطاريات ليثيوم (BMS)",
+      "en": "Solar charger up to 11 kW, with regulator, buck-boost voltage converter, external filters, two PV inputs, fixed display, Wi-Fi, two outputs, supports lithium batteries (BMS)"
     },
     "highlights": [
       {
@@ -783,7 +788,8 @@
     ],
     "video": "data/source-products/videos/inverters.mp4",
     "legacyPath": "/products/inverter-11000-ultra",
-    "reviewNotes": [
+    "reviewNotes": [],
+    "dataFixes": [
       "Name unit fixed from \"انفرتر 11000 kw ULTRA\" (W, not kW)."
     ],
     "translationStatus": "machine"
@@ -988,8 +994,9 @@
     ],
     "video": "data/source-products/videos/felicity-batteries.mp4",
     "legacyPath": "/products/felicity-fla-24100",
-    "reviewNotes": [
-      "Warranty was \"7 سنوات2\" in the source (typo); normalized to 7 years."
+    "reviewNotes": [],
+    "dataFixes": [
+      "Warranty \"7 سنوات2\" (typo) normalized to 7 years."
     ],
     "translationStatus": "machine"
   },
@@ -1193,8 +1200,9 @@
     ],
     "video": null,
     "legacyPath": "/products/felicity-fla-24200",
-    "reviewNotes": [
-      "Warranty is 10 years while other Felicity batteries have 7; confirm."
+    "reviewNotes": [],
+    "dataFixes": [
+      "Warranty of 10 years kept: it matches the product's own description (\"ضمان طويل يصل إلى 10 سنوات\")."
     ],
     "translationStatus": "machine"
   },
@@ -1399,6 +1407,7 @@
     "video": "data/source-products/videos/felicity-batteries.mp4",
     "legacyPath": "/products/felicity-fla-48100",
     "reviewNotes": [],
+    "dataFixes": [],
     "translationStatus": "machine"
   },
   {
@@ -1602,6 +1611,7 @@
     "video": null,
     "legacyPath": "/products/felicity-fla-48200",
     "reviewNotes": [],
+    "dataFixes": [],
     "translationStatus": "machine"
   },
   {
@@ -1805,6 +1815,7 @@
     "video": null,
     "legacyPath": "/products/felicity-fla-48300",
     "reviewNotes": [],
+    "dataFixes": [],
     "translationStatus": "machine"
   },
   {
@@ -2018,6 +2029,7 @@
     "video": null,
     "legacyPath": "/products/felicity-fla-48300tg",
     "reviewNotes": [],
+    "dataFixes": [],
     "translationStatus": "machine"
   },
   {
@@ -2221,6 +2233,7 @@
     "video": null,
     "legacyPath": "/products/felicity-fla-48500",
     "reviewNotes": [],
+    "dataFixes": [],
     "translationStatus": "machine"
   },
   {
@@ -2398,6 +2411,7 @@
     "video": null,
     "legacyPath": "/products/must-200-24",
     "reviewNotes": [],
+    "dataFixes": [],
     "translationStatus": "machine"
   },
   {
@@ -2575,6 +2589,7 @@
     "video": null,
     "legacyPath": "/products/must-300-24",
     "reviewNotes": [],
+    "dataFixes": [],
     "translationStatus": "machine"
   },
   {
@@ -2752,6 +2767,7 @@
     "video": null,
     "legacyPath": "/products/must-300-48",
     "reviewNotes": [],
+    "dataFixes": [],
     "translationStatus": "machine"
   },
   {
@@ -2910,7 +2926,10 @@
     "compareAtPrice": null,
     "internalPrice": null,
     "warrantyMonths": null,
-    "warrantyTerms": null,
+    "warrantyTerms": {
+      "ar": "حسب ضمان الشركة المصنّعة، اسألنا عن التفاصيل",
+      "en": "Per the manufacturer's warranty; ask us for details"
+    },
     "faq": [
       {
         "question": {
@@ -2969,8 +2988,9 @@
     ],
     "video": null,
     "legacyPath": "/products/jinko-725",
-    "reviewNotes": [
-      "Warranty \"غير محدد\" has no duration; owner must set it."
+    "reviewNotes": [],
+    "dataFixes": [
+      "Warranty \"غير محدد\" shown as \"per the manufacturer's warranty, ask us for details\"."
     ],
     "translationStatus": "machine"
   },
@@ -3080,7 +3100,10 @@
     "compareAtPrice": null,
     "internalPrice": null,
     "warrantyMonths": null,
-    "warrantyTerms": null,
+    "warrantyTerms": {
+      "ar": "حسب ضمان الشركة المصنّعة، اسألنا عن التفاصيل",
+      "en": "Per the manufacturer's warranty; ask us for details"
+    },
     "faq": [
       {
         "question": {
@@ -3139,8 +3162,9 @@
     ],
     "video": null,
     "legacyPath": "/products/longi-himo-x10-650",
-    "reviewNotes": [
-      "Warranty \"غير محدد\" has no duration; owner must set it."
+    "reviewNotes": [],
+    "dataFixes": [
+      "Warranty \"غير محدد\" shown as \"per the manufacturer's warranty, ask us for details\"."
     ],
     "translationStatus": "machine"
   },
@@ -3300,7 +3324,10 @@
     "compareAtPrice": null,
     "internalPrice": null,
     "warrantyMonths": null,
-    "warrantyTerms": null,
+    "warrantyTerms": {
+      "ar": "حسب ضمان الشركة المصنّعة، اسألنا عن التفاصيل",
+      "en": "Per the manufacturer's warranty; ask us for details"
+    },
     "faq": [
       {
         "question": {
@@ -3359,8 +3386,9 @@
     ],
     "video": null,
     "legacyPath": "/products/trina-710",
-    "reviewNotes": [
-      "Warranty \"غير محدد\" has no duration; owner must set it."
+    "reviewNotes": [],
+    "dataFixes": [
+      "Warranty \"غير محدد\" shown as \"per the manufacturer's warranty, ask us for details\"."
     ],
     "translationStatus": "machine"
   },
@@ -3450,7 +3478,10 @@
     "compareAtPrice": null,
     "internalPrice": null,
     "warrantyMonths": null,
-    "warrantyTerms": null,
+    "warrantyTerms": {
+      "ar": "حسب ضمان الشركة المصنّعة، اسألنا عن التفاصيل",
+      "en": "Per the manufacturer's warranty; ask us for details"
+    },
     "faq": [
       {
         "question": {
@@ -3509,8 +3540,9 @@
     ],
     "video": null,
     "legacyPath": "/products/risen-700",
-    "reviewNotes": [
-      "Warranty \"غير محدد\" has no duration; owner must set it."
+    "reviewNotes": [],
+    "dataFixes": [
+      "Warranty \"غير محدد\" shown as \"per the manufacturer's warranty, ask us for details\"."
     ],
     "translationStatus": "machine"
   },
@@ -3524,7 +3556,7 @@
       "en": "1.5-Ton Air Conditioner"
     },
     "description": {
-      "ar": "18000 BTU, بواري نحاس, رادياتور نحاس, شاشة ديجيتال, تحكم وايفاي, 4 مراحل تحكم أمبير, توزيع هواء 360 درجة, ضاغط T1, غاز 410",
+      "ar": "18000 BTU، بواري نحاس، رادياتور نحاس، شاشة ديجيتال، تحكم وايفاي، 4 مراحل تحكم أمبير، توزيع هواء 360 درجة، ضاغط T1، غاز 410",
       "en": "18000 BTU, copper pipes, copper radiator, digital display, Wi-Fi control, 4-step amp control, 360° air distribution, T1 compressor, R410 refrigerant"
     },
     "highlights": [
@@ -3651,6 +3683,7 @@
     "video": "data/source-products/videos/ac.mp4",
     "legacyPath": "/products/ac-2",
     "reviewNotes": [],
+    "dataFixes": [],
     "translationStatus": "machine"
   },
   {
@@ -3663,7 +3696,7 @@
       "en": "1-Ton Air Conditioner"
     },
     "description": {
-      "ar": "12000 BTU, بواري نحاس, رادياتور نحاس, شاشة ديجيتال, تحكم وايفاي, 4 مراحل تحكم أمبير, توزيع هواء 360 درجة, ضاغط T1, غاز 410",
+      "ar": "12000 BTU، بواري نحاس، رادياتور نحاس، شاشة ديجيتال، تحكم وايفاي، 4 مراحل تحكم أمبير، توزيع هواء 360 درجة، ضاغط T1، غاز 410",
       "en": "12000 BTU, copper pipes, copper radiator, digital display, Wi-Fi control, 4-step amp control, 360° air distribution, T1 compressor, R410 refrigerant"
     },
     "highlights": [
@@ -3790,6 +3823,7 @@
     "video": "data/source-products/videos/ac.mp4",
     "legacyPath": "/products/ac-1",
     "reviewNotes": [],
+    "dataFixes": [],
     "translationStatus": "machine"
   },
   {
@@ -3802,7 +3836,7 @@
       "en": "Infinite Refrigerator"
     },
     "description": {
-      "ar": "براد 24 قدم, تبريد ثلاثي الأبعاد, توزيع هواء مثالي, مزود بشاشة لفصل البراد عن الفريزر, 4 مراحل, مرحلة تجميد, مرحلة تبريد, مرحلة العطلة الاسبوعية, مرحلة الذكي, رفوف زجاجية بالكامل, درج مخصص لفك التجميد, درج مخصص للخضروات للحفاظ عليها طازجة, محرك بغاز 600, يعمل على نصف أمبير, ضمان شامل لمدة 3 سنوات, القياسات: ارتفاع 180 سم, عرض 75 سم, عمق 70 سم",
+      "ar": "براد 24 قدم، تبريد ثلاثي الأبعاد، توزيع هواء مثالي، مزود بشاشة لفصل البراد عن الفريزر، 4 مراحل، مرحلة تجميد، مرحلة تبريد، مرحلة العطلة الاسبوعية، مرحلة الذكي، رفوف زجاجية بالكامل، درج مخصص لفك التجميد، درج مخصص للخضروات للحفاظ عليها طازجة، محرك بغاز 600، يعمل على نصف أمبير، ضمان شامل لمدة 3 سنوات، القياسات: ارتفاع 180 سم، عرض 75 سم، عمق 70 سم",
       "en": "24 ft fridge, 3D cooling, ideal air distribution, display to separate fridge and freezer control, 4 modes (freeze, cool, weekend holiday, smart), all-glass shelves, defrost drawer, vegetable drawer to keep produce fresh, R600 refrigerant, runs on half an amp, 3-year comprehensive warranty, dimensions: height 180 cm, width 75 cm, depth 70 cm"
     },
     "highlights": [
@@ -4013,6 +4047,7 @@
     "video": "data/source-products/videos/fridge.mp4",
     "legacyPath": "/products/fridge",
     "reviewNotes": [],
+    "dataFixes": [],
     "translationStatus": "machine"
   },
   {
@@ -4150,8 +4185,9 @@
     ],
     "video": null,
     "legacyPath": "/products/heater-2",
-    "reviewNotes": [
-      "Warranty \"كفالة شاملة\" has no duration; owner must set it."
+    "reviewNotes": [],
+    "dataFixes": [
+      "Warranty \"كفالة شاملة\" shown as written, without a duration."
     ],
     "translationStatus": "machine"
   },
@@ -4290,8 +4326,9 @@
     ],
     "video": null,
     "legacyPath": "/products/heater-all",
-    "reviewNotes": [
-      "Warranty \"كفالة شاملة\" has no duration; owner must set it."
+    "reviewNotes": [],
+    "dataFixes": [
+      "Warranty \"كفالة شاملة\" shown as written, without a duration."
     ],
     "translationStatus": "machine"
   },
@@ -4305,7 +4342,7 @@
       "en": "Gas Water Heater"
     },
     "description": {
-      "ar": "12 لتر, بواري نحاس, حساسين أمان, مانع اختناق, يعمل ع ضغط مياه 0",
+      "ar": "12 لتر، بواري نحاس، حساسين أمان، مانع اختناق، يعمل ع ضغط مياه 0",
       "en": "12 liters, copper pipes, two safety sensors, anti-suffocation protection, works at zero water pressure"
     },
     "highlights": [
@@ -4440,6 +4477,7 @@
     "video": "data/source-products/videos/heaters.mp4",
     "legacyPath": "/products/water-heater",
     "reviewNotes": [],
+    "dataFixes": [],
     "translationStatus": "machine"
   },
   {
@@ -4567,8 +4605,9 @@
     ],
     "video": "data/source-products/videos/heaters.mp4",
     "legacyPath": "/products/gas-heater",
-    "reviewNotes": [
-      "Warranty \"كفالة شاملة\" has no duration; owner must set it."
+    "reviewNotes": [],
+    "dataFixes": [
+      "Warranty \"كفالة شاملة\" shown as written, without a duration."
     ],
     "translationStatus": "machine"
   },
@@ -4582,7 +4621,7 @@
       "en": "Robot V8"
     },
     "description": {
-      "ar": "مزود برادار لحفظ خريطة البيت على الذاكرة الداخلية, تحكم وايفاي عن طريق الجوّال, 600 مل خزان ماء للمسح, 400 مل خزان غبار, 3 بـ 1, يكنس, يمسح, يشفط الغبار, بطارية تعمل 120 دقيقة, عند فراغ البطارية, يعود لقاعدة الشحن تلقائياً, قوة الشفط 3500 بار",
+      "ar": "مزود برادار لحفظ خريطة البيت على الذاكرة الداخلية، تحكم وايفاي عن طريق الجوّال، 600 مل خزان ماء للمسح، 400 مل خزان غبار، 3 بـ 1، يكنس، يمسح، يشفط الغبار، بطارية تعمل 120 دقيقة، عند فراغ البطارية، يعود لقاعدة الشحن تلقائياً، قوة الشفط 3500 بار",
       "en": "Radar that saves the home map to internal memory, Wi-Fi control from your phone, 600 ml mopping water tank, 400 ml dust bin, 3-in-1: sweeps, mops and vacuums, 120-minute battery, returns to its charging base automatically when the battery runs low, 3500 Pa suction"
     },
     "highlights": [
@@ -4708,6 +4747,7 @@
     "video": "data/source-products/videos/robot-v8.mp4",
     "legacyPath": "/products/robot-v8",
     "reviewNotes": [],
+    "dataFixes": [],
     "translationStatus": "machine"
   },
   {
@@ -4720,7 +4760,7 @@
       "en": "Robot V6"
     },
     "description": {
-      "ar": "تحكم وايفاي عن طريق الجوّال, مزود بجهاز تحكم, 600 مل خزان ماء للمسح, 400 مل خزان غبار, 3 بـ 1, يكنس, يمسح, يشفط الغبار, بطارية تعمل 120 دقيقة, عند فراغ البطارية, يعود لقاعدة الشحن تلقائياً, قوة الشفط 3500 بار",
+      "ar": "تحكم وايفاي عن طريق الجوّال، مزود بجهاز تحكم، 600 مل خزان ماء للمسح، 400 مل خزان غبار، 3 بـ 1، يكنس، يمسح، يشفط الغبار، بطارية تعمل 120 دقيقة، عند فراغ البطارية، يعود لقاعدة الشحن تلقائياً، قوة الشفط 3500 بار",
       "en": "Wi-Fi control from your phone, remote control included, 600 ml mopping water tank, 400 ml dust bin, 3-in-1: sweeps, mops and vacuums, 120-minute battery, returns to its charging base automatically when the battery runs low, 3500 Pa suction"
     },
     "highlights": [
@@ -4837,6 +4877,7 @@
     "video": "data/source-products/videos/robot-v6.mp4",
     "legacyPath": "/products/robot-v6",
     "reviewNotes": [],
+    "dataFixes": [],
     "translationStatus": "machine"
   },
   {
@@ -4849,7 +4890,7 @@
       "en": "Robot D2 (white only)"
     },
     "description": {
-      "ar": "تحكم وايفاي عن طريق الجوّال, مزود بجهاز تحكم, 200 مل خزان ماء للمسح, 300 مل خزان غبار, 3 بـ 1, يكنس, يمسح, يشفط الغبار, بطارية تعمل 120 دقيقة, عند فراغ البطارية, يعود لقاعدة الشحن تلقائياً, قوة الشفط 2500 بار",
+      "ar": "تحكم وايفاي عن طريق الجوّال، مزود بجهاز تحكم، 200 مل خزان ماء للمسح، 300 مل خزان غبار، 3 بـ 1، يكنس، يمسح، يشفط الغبار، بطارية تعمل 120 دقيقة، عند فراغ البطارية، يعود لقاعدة الشحن تلقائياً، قوة الشفط 2500 بار",
       "en": "Wi-Fi control from your phone, remote control included, 200 ml mopping water tank, 300 ml dust bin, 3-in-1: sweeps, mops and vacuums, 120-minute battery, returns to its charging base automatically when the battery runs low, 2500 Pa suction"
     },
     "highlights": [
@@ -4965,6 +5006,7 @@
     "video": "data/source-products/videos/robot-d2.mp4",
     "legacyPath": "/products/robot-d2",
     "reviewNotes": [],
+    "dataFixes": [],
     "translationStatus": "machine"
   },
   {
@@ -4977,7 +5019,7 @@
       "en": "Cordless Vacuum Cleaner"
     },
     "description": {
-      "ar": "3 بـ 1, تكنس, تمسح, تشفط الغبار, تكنيس سجاد, بطارية 3000 مللي أمبير, تدوم لـ 120 دقيقة, ميزة تنظيف ذاتي للرول + تجفيف ذاتي للرول, القاعدة مزودة بمراوح لتجفيف الرول, مزود بزر للرذاذ للبقع العنيدة, قوتين للشفط, ماكس واقتصادي, قوة الشفط 11000 بار",
+      "ar": "3 بـ 1، تكنس، تمسح، تشفط الغبار، تكنيس سجاد، بطارية 3000 مللي أمبير، تدوم لـ 120 دقيقة، ميزة تنظيف ذاتي للرول + تجفيف ذاتي للرول، القاعدة مزودة بمراوح لتجفيف الرول، مزود بزر للرذاذ للبقع العنيدة، قوتين للشفط، ماكس واقتصادي، قوة الشفط 11000 بار",
       "en": "3-in-1: sweeps, mops and vacuums, carpet cleaning, 3000 mAh battery lasting 120 minutes, self-cleaning and self-drying roller, base with fans to dry the roller, spray button for stubborn stains, two suction modes (max and eco), 11000 Pa suction"
     },
     "highlights": [
@@ -5103,6 +5145,7 @@
     "video": "data/source-products/videos/vacuum.mp4",
     "legacyPath": "/products/vacuum",
     "reviewNotes": [],
+    "dataFixes": [],
     "translationStatus": "machine"
   },
   {
@@ -5231,8 +5274,9 @@
     ],
     "video": null,
     "legacyPath": "/products/laundry-machine",
-    "reviewNotes": [
-      "Warranty \"كفالة شاملة\" has no duration; owner must set it."
+    "reviewNotes": [],
+    "dataFixes": [
+      "Warranty \"كفالة شاملة\" shown as written, without a duration."
     ],
     "translationStatus": "machine"
   }

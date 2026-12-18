@@ -86,6 +86,8 @@ export const productSeed = z.object({
   legacyPath: z.string(),
   /** Data issues still waiting for the owner (docs/18 §5). */
   reviewNotes: z.array(z.string()).default([]),
+  /** Corrections applied to the source data, kept for traceability (docs/18 §6). */
+  dataFixes: z.array(z.string()).default([]),
   translationStatus: z.enum(['source', 'machine', 'reviewed']).default('machine'),
 });
 export type ProductSeed = z.infer<typeof productSeed>;

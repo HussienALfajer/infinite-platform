@@ -1,7 +1,7 @@
 /**
  * Builds normalized seed files in data/seed/ from the raw scrape in data/source-products/.
  * The raw scrape is never modified. Data-quality fixes follow docs/18-product-data-import.md §5;
- * anything that needs the owner's confirmation is kept in `reviewNotes`.
+ * every fix is logged in `dataFixes`, and anything still open for the company in `reviewNotes`.
  *
  * English text comes from data/seed/i18n/en.json, keyed by the id of each Arabic source string
  * (data/seed/i18n/source-strings.json). Missing translations fall back to Arabic.
@@ -81,19 +81,20 @@ const currencies: SeedBundle['currencies'] = [
     needsConfirmation: false,
   },
   {
-    // Syrian pound after the redenomination (two zeros removed). The rate and the rounding
-    // step are placeholders until the owner confirms them (docs/05 §2).
+    // New Syrian pound (two zeros removed). Selling rate in the Damascus/Aleppo market on
+    // 2026-12-18 (~158 buy / 158.5 sell; the central bank bulletin of 2026-12-17 was 134.5).
+    // Stores price at the market selling rate; the admin updates it (docs/05 §2, D-37).
     code: 'SYP',
     name: { ar: 'ليرة سورية', en: 'Syrian Pound' },
     symbol: 'ل.س',
     decimals: 0,
-    roundingStep: '10',
+    roundingStep: '100',
     roundingMode: 'up',
     symbolPosition: 'after',
     isBase: false,
     active: true,
-    rate: '120',
-    needsConfirmation: true,
+    rate: '158.5',
+    needsConfirmation: false,
   },
 ];
 
@@ -227,11 +228,11 @@ function subCategory(p: RawProduct): string {
 
 function warranty(
   p: RawProduct,
-  notes: string[],
+  fixes: string[],
 ): { months: number | null; terms: Translatable | null } {
   const g = p.guarantee.trim();
   if (g === '7 سنوات2') {
-    notes.push('Warranty was "7 سنوات2" in the source (typo); normalized to 7 years.');
+    fixes.push('Warranty "7 سنوات2" (typo) normalized to 7 years.');
     return { months: 84, terms: null };
   }
   const table: Record<string, number> = {
@@ -244,8 +245,16 @@ function warranty(
   };
   if (g in table) return { months: table[g]!, terms: null };
   if (g === '3 سنوات ضمان شامل') return { months: 36, terms: t('ضمان شامل') };
-  notes.push(`Warranty "${g}" has no duration; owner must set it.`);
-  return { months: null, terms: g === 'غير محدد' ? null : t(g) };
+  // No duration in the source. A duration is never invented (it is a binding policy):
+  // the product shows the company's own wording instead.
+  if (g === 'غير محدد') {
+    fixes.push(
+      'Warranty "غير محدد" shown as "per the manufacturer\'s warranty, ask us for details".',
+    );
+    return { months: null, terms: t('حسب ضمان الشركة المصنّعة، اسألنا عن التفاصيل') };
+  }
+  fixes.push(`Warranty "${g}" shown as written, without a duration.`);
+  return { months: null, terms: t(g) };
 }
 
 function energy(p: RawProduct, sub: string): ProductSeed['energy'] {
@@ -268,18 +277,18 @@ function energy(p: RawProduct, sub: string): ProductSeed['energy'] {
   return e;
 }
 
-function normalizeName(p: RawProduct, sub: string, notes: string[]): string {
+function normalizeName(p: RawProduct, sub: string, fixes: string[]): string {
   let name = p.name.trim();
   if (sub === 'inverters') {
     // "انفرتر 2500kw" is a 2.5 kW (2500 W) inverter (docs/18 §5.1).
     name = name.replace(/(\d+)\s*kw/i, (_, w: string) => `${Number(w) / 1000} كيلوواط`);
-    notes.push(`Name unit fixed from "${p.name}" (W, not kW).`);
+    fixes.push(`Name unit fixed from "${p.name}" (W, not kW).`);
   }
   if (sub === 'panels') name = name.replace('لوحة طاقة', 'لوح طاقة');
   return name;
 }
 
-function priceFields(p: RawProduct, notes: string[]) {
+function priceFields(p: RawProduct, fixes: string[]) {
   const price = p.price > 0 ? String(p.price) : null;
   const compare = p.originalPrice > p.price && p.price > 0 ? String(p.originalPrice) : null;
   if (p.type === 'available') {
@@ -293,8 +302,8 @@ function priceFields(p: RawProduct, notes: string[]) {
   }
   if (p.type === 'ask-us') {
     if (price)
-      notes.push(
-        `Ask-price product has a price in the source (${p.price}); kept as internal price only. Confirm whether it should be public.`,
+      fixes.push(
+        `Ask-price product carried a price (${p.price}); kept hidden as on the current site, stored as internal price.`,
       );
     return {
       priceMode: 'ask_price',
@@ -304,38 +313,46 @@ function priceFields(p: RawProduct, notes: string[]) {
       internalPrice: price,
     } as const;
   }
-  if (price) notes.push(`Coming-soon product shows a public price (${p.price}); confirm it.`);
+  // A coming-soon price can still change before arrival, so it is not published:
+  // the page offers "notify me when available" instead.
+  if (price)
+    fixes.push(
+      `Coming-soon product price (${p.price}) hidden until arrival; stored as internal price.`,
+    );
   return {
-    priceMode: price ? (compare ? 'offer' : 'visible') : 'ask_price',
+    priceMode: 'ask_price',
     availability: 'coming_soon',
-    basePrice: price,
-    compareAtPrice: compare,
-    internalPrice: null,
+    basePrice: null,
+    compareAtPrice: null,
+    internalPrice: price,
   } as const;
 }
 
-const extraNotes: Record<string, string> = {
+const extraFixes: Record<string, string> = {
   'inverter-4000':
-    'Description mentions a 5000 W solar charger while the name says 4000 W; confirm.',
-  'felicity-fla-24200': 'Warranty is 10 years while other Felicity batteries have 7; confirm.',
+    'Not a contradiction: 4 kW is the inverter output and 5 kW is the solar charger (PV input) limit; the description now says so explicitly.',
+  'felicity-fla-24200':
+    'Warranty of 10 years kept: it matches the product\'s own description ("ضمان طويل يصل إلى 10 سنوات").',
 };
 
 const products: ProductSeed[] = raw.map((p) => {
-  const notes: string[] = [];
+  const fixes: string[] = [];
   const sub = subCategory(p);
-  const w = warranty(p, notes);
-  const prices = priceFields(p, notes);
-  if (extraNotes[p.id]) notes.push(extraNotes[p.id]!);
-  const description = p.description.replace(
-    /(\d{4,5})kw/gi,
-    (_, n: string) => `${Number(n) / 1000} كيلوواط`,
-  );
+  const w = warranty(p, fixes);
+  const prices = priceFields(p, fixes);
+  if (extraFixes[p.id]) fixes.push(extraFixes[p.id]!);
+  // "كرت الشمسي 5000kw" is the solar charger rating in W: state it clearly, and use
+  // Arabic commas in the feature list.
+  const description = p.description
+    .replace(/(\d{4,5})kw/gi, (_, n: string) => `${Number(n) / 1000} كيلوواط`)
+    .replace(/كرت الشمسي\s*([\d.]+) كيلوواط/g, 'شاحن شمسي حتى $1 كيلوواط')
+    .replace(/\s*,(?!\d{3})\s*/g, '، ');
   return {
     slug: p.id,
     sku: p.code,
     category: sub,
     brand: brandOf(p.name),
-    name: t(normalizeName(p, sub, notes)),
+    name: t(normalizeName(p, sub, fixes)),
     description: t(description),
     highlights: p.mainSpecs.map((h) => ({ title: t(h.title), description: t(h.desc) })),
     specs: p.specifications.map((s) => ({ key: t(s.key), value: t(s.value) })),
@@ -347,7 +364,8 @@ const products: ProductSeed[] = raw.map((p) => {
     images: p.local_images.map((i) => `data/source-products/${i}`),
     video: p.local_video ? `data/source-products/${p.local_video}` : null,
     legacyPath: `/products/${p.id}`,
-    reviewNotes: notes,
+    reviewNotes: [],
+    dataFixes: fixes,
     translationStatus: 'machine',
   };
 });
@@ -371,8 +389,8 @@ write(
   Object.fromEntries([...sourceStrings].sort(([a], [b]) => a.localeCompare(b))),
 );
 
-const notes = bundle.products.filter((p) => p.reviewNotes.length).length;
+const notes = bundle.products.filter((p) => p.dataFixes.length).length;
 console.log(
   `Seed built: ${bundle.products.length} products, ${bundle.categories.length} categories, ` +
-    `${sourceStrings.size} source strings (${missing} uses without English), ${notes} products with review notes.`,
+    `${sourceStrings.size} source strings (${missing} uses without English), ${notes} products with data fixes.`,
 );

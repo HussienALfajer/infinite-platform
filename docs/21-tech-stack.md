@@ -30,7 +30,7 @@ Approved by the owner on 2026-12-18, after one review round (decisions D-24 to D
                              │
    ┌──────────┬──────────┬───┴────────┬──────────────┬──────────────┬───────────────┐
    ▼          ▼          ▼            ▼              ▼              ▼               ▼
-PostgreSQL  Redis     Meilisearch  WhatsApp       Worker          MinIO (S3 API)  Embeddings
+PostgreSQL  Redis     Meilisearch  WhatsApp       Worker      SeaweedFS (S3 API)  Embeddings
 + pgvector  + BullMQ  (search)     gateway        (media, 360,    on the server   service
                                    (Baileys)      PDF, jobs)                      (self-hosted)
 ```
@@ -101,7 +101,7 @@ docs/                   Specification
 | Money | `numeric` columns plus a decimal library; never floats. Order lines store the currency, the price, the base equivalent and the rate snapshot |
 | Cache / queues / schedules | **Redis + BullMQ**: the WhatsApp send queue (random delays, hourly and daily caps, warm-up, quiet hours, retries with backoff), escalation timers, Infy follow-ups, installment reminders, back-in-stock batches, media jobs |
 | Store search | **Meilisearch**: instant search, typo tolerance, Arabic/colloquial **synonyms**, facets |
-| Files | **MinIO** (S3-compatible) on the project server (D-28). Code uses only the S3 API, so moving later to another S3 provider is a config change |
+| Files | **SeaweedFS** (S3-compatible, Apache-2.0) on the project server (D-28, D-36). Code uses only the S3 API, so moving later to another S3 provider is a config change |
 | Excel import/export | **ExcelJS** |
 | PDFs (invoices, quotes, solar reports) | **Gotenberg** (HTML to PDF with headless Chromium), which renders Arabic correctly |
 
@@ -154,8 +154,8 @@ docs/                   Specification
 - **A dedicated Contabo VPS for this project** (separate from the owner's other servers).
 - Everything runs in **Docker** containers, deployed and managed with **Coolify** on that server (Git-based deploys from GitHub, automatic TLS, environment secrets, scheduled backups).
 - **Reverse proxy** with automatic HTTPS, HTTP/2 or 3, Brotli compression and long-lived cache headers for hashed assets and media.
-- **Media** in MinIO on the same server, served through the proxy with caching.
-- **Backups**: continuous PostgreSQL backups (WAL-G class) plus a MinIO mirror to **off-server storage** (for example Contabo Object Storage in another region), with periodic restore tests.
+- **Media** in SeaweedFS on the same server, served through the proxy with caching.
+- **Backups**: continuous PostgreSQL backups (WAL-G class) plus a mirror of the object store to **off-server storage** (for example Contabo Object Storage in another region), with periodic restore tests.
 - **CDN**: [OPEN] whether a CDN/DNS proxy (Cloudflare or another) is usable for this account. The platform must perform well **without** one: optimized assets, caching headers, PWA caching.
 - Growth path: a separate database server → more app servers behind a load balancer → container orchestration only when really needed.
 - Environments: `production`, `staging` (with its own WhatsApp test number), local dev via Docker Compose.
@@ -198,7 +198,8 @@ docs/                   Specification
 |---|---|
 | **Vercel UI SDK** (`@ui-sdk/*`, Vercel Labs) | Not adopted now (D-25). It is a 0.1 beta that provides interaction behaviors (keyboard, focus, popups, drag-and-drop) without styled components. Too early as the foundation for a production store. Re-evaluate when stable. The UI layer is isolated in `packages/ui`, so a later adoption stays local |
 | Rive | Not adopted (D-26): code-driven SVG and Motion instead |
-| Cloudflare R2 | Blocked in Syria → MinIO on our server (D-28) |
+| Cloudflare R2 | Blocked in Syria → own S3 storage on our server (D-28), SeaweedFS (D-36) |
+| MinIO | Upstream archived in 2026, no more security fixes → SeaweedFS (D-36) |
 | Vercel hosting | Self-hosted on Contabo instead (cost, control, regional risk) |
 | Payload / Strapi | Custom admin (see §5) |
 | Firebase (push) | Self-hosted Web Push (regional risk) |
@@ -226,4 +227,4 @@ Versions pinned at setup (2026-12-18):
 | Vitest | 5.1 | |
 | Turborepo | 2.11 | |
 
-MinIO: see [20 Q-21](20-open-questions.md). Local development uses the community `pgsty/minio` image until the owner decides. Known at the time of writing: Next.js 16.x (active LTS), React 19.x, Baileys 7.0.x, DeepSeek V4 models. Never use beta or RC packages in production code paths without the owner's approval.
+Object storage: SeaweedFS `chrislusf/seaweedfs:4.57` (D-36). Known at the time of writing: Next.js 16.x (active LTS), React 19.x, Baileys 7.0.x, DeepSeek V4 models. Never use beta or RC packages in production code paths without the owner's approval.

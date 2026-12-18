@@ -23,12 +23,12 @@
     },
     "symbol": "ل.س",
     "decimals": 0,
-    "roundingStep": "10",
+    "roundingStep": "100",
     "roundingMode": "up",
     "symbolPosition": "after",
     "isBase": false,
     "active": true,
-    "rate": "120",
-    "needsConfirmation": true
+    "rate": "158.5",
+    "needsConfirmation": false
   }
 ]
