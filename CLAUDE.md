@@ -53,5 +53,5 @@ All requirements live in [`docs/`](docs/README.md). Start with:
 
 ## Brand
 
-- Logo: blue infinity mark with the Arabic wordmark "انفنيت" or the Latin "INFINITE". The brand blue is about `#0A5C9B` (sample it from the official logo files before using it).
+- Logo: blue infinity mark with the Arabic wordmark "انفنيت" or the Latin "INFINITE". The brand blue is `#00639C` and the light blue `#D4E9FD`, both sampled from the official files. Design tokens, fonts and components are in [docs/22-design-system.md](docs/22-design-system.md) and the Figma file it links.
 - Infy mascot: a friendly white robot with a black visor, glowing blue eyes, blue headphones and the infinity logo on its chest. The owner will supply the official image set.

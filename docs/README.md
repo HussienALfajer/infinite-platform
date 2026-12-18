@@ -1,6 +1,6 @@
 # Infinite: Product Specification Index
 
-Status: **features, interfaces and technology stack approved** (see [21](21-tech-stack.md)).
+Status: **features, interfaces, technology stack and build order approved; Stage 0 design system in review** (see [21](21-tech-stack.md)).
 Date of spec: 2026-12-18. Owner language: Arabic.
 
 ## How to read these docs
@@ -36,6 +36,7 @@ Date of spec: 2026-12-18. Owner language: Arabic.
 | 19 | [Roadmap & build order](19-roadmap.md) | Demo-first strategy, seeding, the 12 stages, per-stage workflow |
 | 20 | [Open questions](20-open-questions.md) | What is still undecided |
 | 21 | [Technology stack](21-tech-stack.md) | Approved stack, architecture, repo layout, hosting, AI, WhatsApp |
+| 22 | [Design system](22-design-system.md) | Figma file, brand colors, variables (Light/Dark), typography, core components, Infy face states |
 | A | [Original analysis (Arabic, verbatim)](appendix-a-original-analysis-ar.md) | The original analysis and the owner's comments, word for word |
 
 ## Glossary

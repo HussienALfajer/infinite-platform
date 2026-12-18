@@ -51,7 +51,7 @@ Approved by the owner on 2026-12-18 (decisions D-31 to D-35 in [02](02-confirmed
 - **P3**: loyalty and referrals, Infy on WhatsApp, AR "view in your room", shipping-company integrations, advanced reports, additional languages.
 - **Mobile app** (Expo) for the App Store and Google Play.
 
-## 4. Workflow inside every stage (recommended, design-first)
+## 4. Workflow inside every stage (design-first, confirmed)
 
 1. **Design** the stage's screens in **Figma** (mobile first, then tablet and desktop; Arabic RTL and English LTR; light and dark), built from the stage-0 design system. The owner reviews and approves.
 2. **API contract**: derive the endpoints and Zod schemas from the approved screens (OpenAPI).
