@@ -2,7 +2,11 @@
 
 This repository will hold the website, online store and admin panel for **Infinite / Infinite Power (انفنيت / انفنيت بور)**, a Syrian trading company that imports and supplies electrical home appliances and solar-energy equipment under its own brand and warranty.
 
-**Current phase: specification complete; technology stack NOT chosen yet.** Do not pick frameworks, libraries or services on your own. The next step with the owner is choosing the stack, then building. Where a doc mentions a technique, it describes a requirement or a known approach to verify, not a chosen technology.
+**Current phase: specification and technology stack approved; next step is project setup and building P1.**
+
+The approved stack is in [docs/21-tech-stack.md](docs/21-tech-stack.md). Use it exactly. Do not add or swap frameworks, libraries or services without the owner's approval, and record any approved change there.
+
+Stack at a glance: TypeScript monorepo (pnpm + Turborepo) · Next.js 16 storefront + PWA and a separate Next.js admin · NestJS API (modular monolith) · PostgreSQL + pgvector (Prisma) · Redis + BullMQ · Meilisearch · MinIO on the server · Baileys in an isolated WhatsApp gateway · Vercel AI SDK with DeepSeek V4 (provider-agnostic) for Infy · Better Auth · Tailwind v4 + shadcn/ui + Motion · next-intl · Docker + Coolify on a dedicated Contabo VPS · Expo for the future mobile app.
 
 ## Read before working
 
@@ -12,6 +16,7 @@ All requirements live in [`docs/`](docs/README.md). Start with:
 2. [docs/02-confirmed-decisions.md](docs/02-confirmed-decisions.md): decisions the owner made. These override anything else, including the original analysis.
 3. The feature doc for the area you are touching.
 4. [docs/19-roadmap.md](docs/19-roadmap.md): what belongs to which phase.
+5. [docs/21-tech-stack.md](docs/21-tech-stack.md): the approved technology stack and repository layout.
 
 [docs/appendix-a-original-analysis-ar.md](docs/appendix-a-original-analysis-ar.md) keeps the original Arabic analysis and the owner's comments word for word. The numbered docs are the normalized, authoritative version of the same content.
 
@@ -33,6 +38,9 @@ All requirements live in [`docs/`](docs/README.md). Start with:
 - **Build for several sales staff and several governorates**, although there is only one sales manager today.
 - **Infy (إنفي), the AI assistant, must never invent prices, specs, stock or policies.** It answers only from the catalog, the knowledge base and live order or warranty data.
 - **Brand colors must not be altered by browser forced-dark modes.** The site has its own light and dark themes. See [docs/14-i18n-and-theming.md](docs/14-i18n-and-theming.md).
+- **Solar sizing math lives in code (`packages/solar`)**, never in LLM output. Infy calls it as a tool.
+- **Money is never a float.** Use exact decimals, and snapshot the currency rate on every order.
+- **Every external service sits behind an interface with a fallback** (AI provider, WhatsApp library, storage, maps), because of regional blocks in Syria.
 - **Keep the URLs of the current site** (`/products/<id>`) or 301-redirect them, so existing SEO is not lost.
 
 ## Language conventions

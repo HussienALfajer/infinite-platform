@@ -26,4 +26,11 @@ These are the owner's decisions after reviewing the original analysis. They **ov
 | D-20 | **Product data source:** `data/source-products/` (JSON, Excel, images, videos). | [18](18-product-data-import.md) |
 | D-21 | Infy starts **on the website only**; WhatsApp comes later. | [11](11-infy-ai-assistant.md) |
 | D-22 | Customer accounts: created at order time, Google sign-in, order tracking, cart and the rest. | [07](07-customer-account-and-tracking.md) |
-| D-23 | **Technology is not chosen yet.** This phase covers features and interfaces only. WhatsApp library selection happens in the technology phase, and the anti-ban rules apply to whichever library is chosen. | — |
+| D-23 | ~~Technology is not chosen yet.~~ **Superseded by D-24.** The anti-ban rules apply to whichever WhatsApp library is used. | — |
+| D-24 | **Technology stack approved** as documented. | [21](21-tech-stack.md) |
+| D-25 | The owner asked about the new **Vercel UI SDK**. Decision: keep **shadcn/ui** (plus Vercel **AI Elements** for the Infy chat) now. UI SDK is an early beta of interaction behaviors without styled components; re-evaluate when it is stable. | [21 §16](21-tech-stack.md#16-considered-and-not-adopted-for-now) |
+| D-26 | **No Rive** (the owner has no experience with it). The Infy mascot is animated in code: SVG face expressions plus Motion over the official pose images. Claude builds it. | [21 §8](21-tech-stack.md#8-infy-mascot-animation-no-rive) |
+| D-27 | **AI models: DeepSeek V4** (Flash for chat and tools, Pro for hard reasoning, Flash Vision for images), chosen for cost and quality. Google or Anthropic models only as fallbacks, if available to the company in Syria. Final choice is confirmed by an Arabic evaluation set before launch. | [21 §9](21-tech-stack.md#9-ai-layer-infy) |
+| D-28 | **Cloudflare R2 is blocked in Syria.** Files are stored on the project's own server (MinIO, S3-compatible) for now; another solution can come later. | [21 §7](21-tech-stack.md#7-data), [§11](21-tech-stack.md#11-hosting--infrastructure) |
+| D-29 | **WhatsApp library: Baileys**, isolated in its own gateway process behind a swappable interface. | [21 §10](21-tech-stack.md#10-whatsapp-baileys-in-an-isolated-gateway) |
+| D-30 | **Hosting: a dedicated Contabo VPS for this project**, with Docker and Coolify. | [21 §11](21-tech-stack.md#11-hosting--infrastructure) |

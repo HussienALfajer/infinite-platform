@@ -4,7 +4,10 @@ To settle with the owner before or during the technology phase.
 
 | # | Question | Affects |
 |---|---|---|
-| Q-01 | Technology stack (frontend, backend, database, hosting, the WhatsApp library, the AI model provider, the image-to-3D service, maps provider, push provider) | Everything |
+| Q-01 | ~~Technology stack~~ **Resolved** by [21](21-tech-stack.md). Still open: the image-to-3D service (decide at implementation) and speech-to-text (P2) | [21](21-tech-stack.md) |
+| Q-18 | Is a CDN/DNS proxy (Cloudflare or another) usable for this account, given that R2 is blocked in Syria? The platform must perform well without one | [21 §11](21-tech-stack.md#11-hosting--infrastructure) |
+| Q-19 | DeepSeek API access and payment for the company; confirm which fallback provider (Google, Anthropic, other) is legally available | [21 §9](21-tech-stack.md#9-ai-layer-infy) |
+| Q-20 | Specs of the dedicated Contabo VPS (CPU, RAM, disk) and the off-server backup target | [21 §11](21-tech-stack.md#11-hosting--infrastructure) |
 | Q-02 | Default currency for new visitors (USD or SYP), and the current official Syrian pound denomination and its rounding rules | [05](05-currency-and-pricing.md) |
 | Q-03 | Installment policy: who finances it (in-house or a partner), plans, markup, guarantor rules, required documents | [06](06-checkout-payment-shipping.md#6-installments) |
 | Q-04 | Which shipping companies, their rates per governorate, and whether they offer any tracking system | [06](06-checkout-payment-shipping.md#7-shipping) |

@@ -2,12 +2,13 @@
 
 Website, online store, admin panel and the **Infy (إنفي)** AI assistant for **Infinite / Infinite Power (انفنيت)**, a Syrian company that supplies electrical home appliances and solar-energy equipment under its own brand and warranty.
 
-**Status:** the specification is complete and the technology stack has not been chosen yet.
+**Status:** the specification and technology stack are approved, and the next step is project setup.
 
 - Specification: [docs/](docs/README.md)
 - Owner decisions: [docs/02-confirmed-decisions.md](docs/02-confirmed-decisions.md)
 - Roadmap: [docs/19-roadmap.md](docs/19-roadmap.md)
 - Source product data (32 products, scraped from infinite-sy.com): [data/source-products/](data/source-products/). The videos are stored with Git LFS.
+- Technology stack: [docs/21-tech-stack.md](docs/21-tech-stack.md)
 - Instructions for Claude Code: [CLAUDE.md](CLAUDE.md)
 
 ## Highlights

@@ -1,6 +1,6 @@
 # Infinite: Product Specification Index
 
-Status: **features and interfaces specified; technology stack not yet chosen.**
+Status: **features, interfaces and technology stack approved** (see [21](21-tech-stack.md)).
 Date of spec: 2026-12-18. Owner language: Arabic.
 
 ## How to read these docs
@@ -35,6 +35,7 @@ Date of spec: 2026-12-18. Owner language: Arabic.
 | 18 | [Product data import](18-product-data-import.md) | The existing JSON and Excel files, quality issues, import mapping |
 | 19 | [Roadmap](19-roadmap.md) | Phases P1, P2 and P3 |
 | 20 | [Open questions](20-open-questions.md) | What is still undecided |
+| 21 | [Technology stack](21-tech-stack.md) | Approved stack, architecture, repo layout, hosting, AI, WhatsApp |
 | A | [Original analysis (Arabic, verbatim)](appendix-a-original-analysis-ar.md) | The original analysis and the owner's comments, word for word |
 
 ## Glossary

@@ -555,3 +555,34 @@ D:\infinite-sy-products
 - **Can 360° be made from several photos, and automatically from the admin?** A true spin needs 24 to 36+ frames around the product, and ordinary photos cannot be stitched into one. The admin "360 Studio" builds the spin automatically from a frame sequence or a turntable video, and can generate an AI 3D model from 1 to 6 photos with admin review. → [04 §4](04-product-page-and-media.md#4-360-view-and-the-360-studio).
 - **AI follow-up of leads:** yes, specified with triggers, delays, live data, caps, opt-in and a review queue. Note that anonymous clicks cannot be followed up. → [10 §6](10-whatsapp-integration.md#6-lead-follow-up-by-infy).
 - **Keeping colors in phone dark mode:** yes, the site manages its own themes and declares its color schemes so browsers do not recolor it, verified on a device test matrix. → [14 §3](14-i18n-and-theming.md#3-protect-brand-colors-from-browser-forced-dark-mode).
+
+---
+
+## Part 5: Technology round — owner comments (verbatim)
+
+The full technology analysis was presented in chat; the approved result is [21-tech-stack.md](21-tech-stack.md). The owner's comments on it:
+
+> shadcn/ui (مبني على Radix)
+
+ما رابك ان نستخدم UI SDK الجديد من vercel
+
+> Rive
+
+ليس لدي خبرة على Rivs هل يمكنك انت القيام بذلك او طريقة احترافية اخرى
+
+> Claude Sonnet للمحادثة، وClaude Haiku للمهام البسيطة والرخيصة
+
+ما رايك بنماذج ديب سيك الحديثة والجديدة اظن انها ممتازة ورخيصة وكافية
+او نماذج غوغل
+
+> تخزين متوافق مع S3، مثل Cloudflare R2 (بلا رسوم نقل بيانات)، أو MinIO على خادمنا
+
+محظور في سوريا حاليا سوف يتم الرفع على السييرفر الخاص بي كونتابو ومستقبلا نجد حل اخر
+
+> خادم VPS قوي واحد في أوروبا (ألمانيا مثلاً، الاتصال من سوريا جيد). كل الخدمات فيه بحاويات Docker، ويديرها Coolify (لوحة نشر ذاتية الاستضافة: نشر تلقائي من GitHub، شهادات SSL، نسخ احتياطي)
+
+server countable خاص به
+
+والان اعتمد ووثق كل شئ
+
+Resulting decisions: D-24 to D-30 in [02-confirmed-decisions.md](02-confirmed-decisions.md).
