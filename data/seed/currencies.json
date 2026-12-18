@@ -1,0 +1,34 @@
+[
+  {
+    "code": "USD",
+    "name": {
+      "ar": "دولار أمريكي",
+      "en": "US Dollar"
+    },
+    "symbol": "$",
+    "decimals": 0,
+    "roundingStep": "1",
+    "roundingMode": "nearest",
+    "symbolPosition": "before",
+    "isBase": true,
+    "active": true,
+    "rate": "1",
+    "needsConfirmation": false
+  },
+  {
+    "code": "SYP",
+    "name": {
+      "ar": "ليرة سورية",
+      "en": "Syrian Pound"
+    },
+    "symbol": "ل.س",
+    "decimals": 0,
+    "roundingStep": "10",
+    "roundingMode": "up",
+    "symbolPosition": "after",
+    "isBase": false,
+    "active": true,
+    "rate": "120",
+    "needsConfirmation": true
+  }
+]

@@ -1,0 +1,9 @@
+data/
+docs/
+pnpm-lock.yaml
+**/.next/
+**/dist/
+**/generated/
+**/next-env.d.ts
+*.md
+.claude/

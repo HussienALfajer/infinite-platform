@@ -1,0 +1,5239 @@
+[
+  {
+    "slug": "inverter-2500",
+    "sku": "X5",
+    "category": "inverters",
+    "brand": "Infinite",
+    "name": {
+      "ar": "انفرتر 2.5 كيلوواط",
+      "en": "2.5 kW Inverter"
+    },
+    "description": {
+      "ar": "كرت الشمسي 2.5 كيلوواط, فلاتر خارجية, شاشة ثابتة, وايفاي, مخرج واحد, يدعم بطاريات ليثيوم (BMS)",
+      "en": "2.5 kW solar charger, external filters, fixed display, Wi-Fi, one output, supports lithium batteries (BMS)"
+    },
+    "highlights": [
+      {
+        "title": {
+          "ar": "تحكم ذكي",
+          "en": "Smart control"
+        },
+        "description": {
+          "ar": "عبر التطبيق",
+          "en": "Via the app"
+        }
+      },
+      {
+        "title": {
+          "ar": "فلاتر خارجية",
+          "en": "External filters"
+        },
+        "description": {
+          "ar": "حماية إضافية",
+          "en": "Extra protection"
+        }
+      },
+      {
+        "title": {
+          "ar": "يدعم بطاريات ليثيوم",
+          "en": "Supports lithium batteries"
+        },
+        "description": {
+          "ar": "توافق مع BMS",
+          "en": "BMS compatible"
+        }
+      }
+    ],
+    "specs": [
+      {
+        "key": {
+          "ar": "اللون",
+          "en": "Color"
+        },
+        "value": {
+          "ar": "أبيض",
+          "en": "White"
+        }
+      }
+    ],
+    "energy": {
+      "inverterW": 2500
+    },
+    "priceMode": "visible",
+    "availability": "available",
+    "basePrice": "185",
+    "compareAtPrice": null,
+    "internalPrice": null,
+    "warrantyMonths": 24,
+    "warrantyTerms": null,
+    "faq": [
+      {
+        "question": {
+          "ar": "هل توفر إنفنيت أنظمة طاقة شمسية متكاملة؟",
+          "en": "Does Infinite provide complete solar energy systems?"
+        },
+        "answer": {
+          "ar": "نعم، نوفر حلولاً وأنظمة طاقة شمسية يتم اختيار مكوناتها وفق احتياجات العميل وطبيعة الأحمال.",
+          "en": "Yes. We provide solar energy solutions and systems whose components are chosen according to each customer's needs and the nature of their loads."
+        }
+      },
+      {
+        "question": {
+          "ar": "كيف أعرف حجم منظومة الطاقة الشمسية التي أحتاجها؟",
+          "en": "How do I know what size solar system I need?"
+        },
+        "answer": {
+          "ar": "يتم تحديد حجم المنظومة بناءً على الأحمال، معدل الاستهلاك، ساعات التشغيل، الطاقة المطلوبة، والمساحة المتاحة للألواح.",
+          "en": "System size is determined by the loads, consumption, operating hours, required energy and the space available for panels."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل توفرون معاينة ودراسة للموقع؟",
+          "en": "Do you offer site surveys and studies?"
+        },
+        "answer": {
+          "ar": "نعم، تتوفر المعاينة والدراسة الفنية للمشاريع والأنظمة التي تحتاج إلى تقييم ميداني.",
+          "en": "Yes. Technical site surveys and studies are available for projects and systems that need an on-site assessment."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل يمكن توسعة المنظومة الشمسية مستقبلاً؟",
+          "en": "Can the solar system be expanded later?"
+        },
+        "answer": {
+          "ar": "يمكن ذلك في بعض الأنظمة، ويعتمد على تصميم المنظومة وقدرة الإنفرتر والبطاريات والمساحة المتاحة.",
+          "en": "It is possible with some systems; it depends on the system design, the inverter and battery capacity, and the available space."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل توفرون تركيب وصيانة أنظمة الطاقة الشمسية؟",
+          "en": "Do you install and maintain solar systems?"
+        },
+        "answer": {
+          "ar": "تتوفر خدمات التركيب والدعم والصيانة بحسب نوع المشروع والمنظومة والخدمات المتفق عليها.",
+          "en": "Installation, support and maintenance are available depending on the project, the system and the agreed services."
+        }
+      }
+    ],
+    "images": [
+      "data/source-products/images/inverter-2500/01.jpg",
+      "data/source-products/images/inverter-2500/02.png",
+      "data/source-products/images/inverter-2500/03.jpg"
+    ],
+    "video": "data/source-products/videos/inverters.mp4",
+    "legacyPath": "/products/inverter-2500",
+    "reviewNotes": [
+      "Name unit fixed from \"انفرتر 2500kw\" (W, not kW)."
+    ],
+    "translationStatus": "machine"
+  },
+  {
+    "slug": "inverter-4000",
+    "sku": "X6",
+    "category": "inverters",
+    "brand": "Infinite",
+    "name": {
+      "ar": "انفرتر 4 كيلوواط",
+      "en": "4 kW Inverter"
+    },
+    "description": {
+      "ar": "كرت الشمسي 5 كيلوواط, فلاتر خارجية, شاشة متحركة, وايفاي, مخرجين, يدعم بطاريات ليثيوم (BMS)",
+      "en": "5 kW solar charger, external filters, removable display, Wi-Fi, two outputs, supports lithium batteries (BMS)"
+    },
+    "highlights": [
+      {
+        "title": {
+          "ar": "تحكم ذكي",
+          "en": "Smart control"
+        },
+        "description": {
+          "ar": "عبر التطبيق",
+          "en": "Via the app"
+        }
+      },
+      {
+        "title": {
+          "ar": "فلاتر خارجية",
+          "en": "External filters"
+        },
+        "description": {
+          "ar": "حماية إضافية",
+          "en": "Extra protection"
+        }
+      },
+      {
+        "title": {
+          "ar": "يدعم بطاريات ليثيوم",
+          "en": "Supports lithium batteries"
+        },
+        "description": {
+          "ar": "توافق مع BMS",
+          "en": "BMS compatible"
+        }
+      }
+    ],
+    "specs": [
+      {
+        "key": {
+          "ar": "اللون",
+          "en": "Color"
+        },
+        "value": {
+          "ar": "أبيض",
+          "en": "White"
+        }
+      }
+    ],
+    "energy": {
+      "inverterW": 4000
+    },
+    "priceMode": "offer",
+    "availability": "available",
+    "basePrice": "235",
+    "compareAtPrice": "240",
+    "internalPrice": null,
+    "warrantyMonths": 24,
+    "warrantyTerms": null,
+    "faq": [
+      {
+        "question": {
+          "ar": "هل توفر إنفنيت أنظمة طاقة شمسية متكاملة؟",
+          "en": "Does Infinite provide complete solar energy systems?"
+        },
+        "answer": {
+          "ar": "نعم، نوفر حلولاً وأنظمة طاقة شمسية يتم اختيار مكوناتها وفق احتياجات العميل وطبيعة الأحمال.",
+          "en": "Yes. We provide solar energy solutions and systems whose components are chosen according to each customer's needs and the nature of their loads."
+        }
+      },
+      {
+        "question": {
+          "ar": "كيف أعرف حجم منظومة الطاقة الشمسية التي أحتاجها؟",
+          "en": "How do I know what size solar system I need?"
+        },
+        "answer": {
+          "ar": "يتم تحديد حجم المنظومة بناءً على الأحمال، معدل الاستهلاك، ساعات التشغيل، الطاقة المطلوبة، والمساحة المتاحة للألواح.",
+          "en": "System size is determined by the loads, consumption, operating hours, required energy and the space available for panels."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل توفرون معاينة ودراسة للموقع؟",
+          "en": "Do you offer site surveys and studies?"
+        },
+        "answer": {
+          "ar": "نعم، تتوفر المعاينة والدراسة الفنية للمشاريع والأنظمة التي تحتاج إلى تقييم ميداني.",
+          "en": "Yes. Technical site surveys and studies are available for projects and systems that need an on-site assessment."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل يمكن توسعة المنظومة الشمسية مستقبلاً؟",
+          "en": "Can the solar system be expanded later?"
+        },
+        "answer": {
+          "ar": "يمكن ذلك في بعض الأنظمة، ويعتمد على تصميم المنظومة وقدرة الإنفرتر والبطاريات والمساحة المتاحة.",
+          "en": "It is possible with some systems; it depends on the system design, the inverter and battery capacity, and the available space."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل توفرون تركيب وصيانة أنظمة الطاقة الشمسية؟",
+          "en": "Do you install and maintain solar systems?"
+        },
+        "answer": {
+          "ar": "تتوفر خدمات التركيب والدعم والصيانة بحسب نوع المشروع والمنظومة والخدمات المتفق عليها.",
+          "en": "Installation, support and maintenance are available depending on the project, the system and the agreed services."
+        }
+      }
+    ],
+    "images": [
+      "data/source-products/images/inverter-4000/01.jpg",
+      "data/source-products/images/inverter-4000/02.png",
+      "data/source-products/images/inverter-4000/03.jpg"
+    ],
+    "video": "data/source-products/videos/inverters.mp4",
+    "legacyPath": "/products/inverter-4000",
+    "reviewNotes": [
+      "Description mentions a 5000 W solar charger while the name says 4000 W; confirm.",
+      "Name unit fixed from \"انفرتر 4000kw\" (W, not kW)."
+    ],
+    "translationStatus": "machine"
+  },
+  {
+    "slug": "inverter-6000",
+    "sku": "X7",
+    "category": "inverters",
+    "brand": "Infinite",
+    "name": {
+      "ar": "انفرتر 6 كيلوواط",
+      "en": "6 kW Inverter"
+    },
+    "description": {
+      "ar": "كرت الشمسي 6 كيلوواط, فلاتر خارجية, شاشة متحركة, وايفاي, مخرجين, يدعم بطاريات ليثيوم (BMS)",
+      "en": "6 kW solar charger, external filters, removable display, Wi-Fi, two outputs, supports lithium batteries (BMS)"
+    },
+    "highlights": [
+      {
+        "title": {
+          "ar": "تحكم ذكي",
+          "en": "Smart control"
+        },
+        "description": {
+          "ar": "عبر التطبيق",
+          "en": "Via the app"
+        }
+      },
+      {
+        "title": {
+          "ar": "فلاتر خارجية",
+          "en": "External filters"
+        },
+        "description": {
+          "ar": "حماية إضافية",
+          "en": "Extra protection"
+        }
+      },
+      {
+        "title": {
+          "ar": "يدعم بطاريات ليثيوم",
+          "en": "Supports lithium batteries"
+        },
+        "description": {
+          "ar": "توافق مع BMS",
+          "en": "BMS compatible"
+        }
+      }
+    ],
+    "specs": [
+      {
+        "key": {
+          "ar": "اللون",
+          "en": "Color"
+        },
+        "value": {
+          "ar": "أبيض",
+          "en": "White"
+        }
+      }
+    ],
+    "energy": {
+      "inverterW": 6000
+    },
+    "priceMode": "ask_price",
+    "availability": "available",
+    "basePrice": null,
+    "compareAtPrice": null,
+    "internalPrice": "315",
+    "warrantyMonths": 24,
+    "warrantyTerms": null,
+    "faq": [
+      {
+        "question": {
+          "ar": "هل توفر إنفنيت أنظمة طاقة شمسية متكاملة؟",
+          "en": "Does Infinite provide complete solar energy systems?"
+        },
+        "answer": {
+          "ar": "نعم، نوفر حلولاً وأنظمة طاقة شمسية يتم اختيار مكوناتها وفق احتياجات العميل وطبيعة الأحمال.",
+          "en": "Yes. We provide solar energy solutions and systems whose components are chosen according to each customer's needs and the nature of their loads."
+        }
+      },
+      {
+        "question": {
+          "ar": "كيف أعرف حجم منظومة الطاقة الشمسية التي أحتاجها؟",
+          "en": "How do I know what size solar system I need?"
+        },
+        "answer": {
+          "ar": "يتم تحديد حجم المنظومة بناءً على الأحمال، معدل الاستهلاك، ساعات التشغيل، الطاقة المطلوبة، والمساحة المتاحة للألواح.",
+          "en": "System size is determined by the loads, consumption, operating hours, required energy and the space available for panels."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل توفرون معاينة ودراسة للموقع؟",
+          "en": "Do you offer site surveys and studies?"
+        },
+        "answer": {
+          "ar": "نعم، تتوفر المعاينة والدراسة الفنية للمشاريع والأنظمة التي تحتاج إلى تقييم ميداني.",
+          "en": "Yes. Technical site surveys and studies are available for projects and systems that need an on-site assessment."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل يمكن توسعة المنظومة الشمسية مستقبلاً؟",
+          "en": "Can the solar system be expanded later?"
+        },
+        "answer": {
+          "ar": "يمكن ذلك في بعض الأنظمة، ويعتمد على تصميم المنظومة وقدرة الإنفرتر والبطاريات والمساحة المتاحة.",
+          "en": "It is possible with some systems; it depends on the system design, the inverter and battery capacity, and the available space."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل توفرون تركيب وصيانة أنظمة الطاقة الشمسية؟",
+          "en": "Do you install and maintain solar systems?"
+        },
+        "answer": {
+          "ar": "تتوفر خدمات التركيب والدعم والصيانة بحسب نوع المشروع والمنظومة والخدمات المتفق عليها.",
+          "en": "Installation, support and maintenance are available depending on the project, the system and the agreed services."
+        }
+      }
+    ],
+    "images": [
+      "data/source-products/images/inverter-6000/01.jpg",
+      "data/source-products/images/inverter-6000/02.png",
+      "data/source-products/images/inverter-6000/03.jpg"
+    ],
+    "video": "data/source-products/videos/inverters.mp4",
+    "legacyPath": "/products/inverter-6000",
+    "reviewNotes": [
+      "Ask-price product has a price in the source (315); kept as internal price only. Confirm whether it should be public.",
+      "Name unit fixed from \"انفرتر 6000kw\" (W, not kW)."
+    ],
+    "translationStatus": "machine"
+  },
+  {
+    "slug": "inverter-6200",
+    "sku": "X8",
+    "category": "inverters",
+    "brand": "Infinite",
+    "name": {
+      "ar": "انفرتر 6.2 كيلوواط",
+      "en": "6.2 kW Inverter"
+    },
+    "description": {
+      "ar": "كرت الشمسي 6.2 كيلوواط, مع منظّم, رافع خافض جهد, فلاتر خارجية, شاشة متحركة, وايفاي, مخرجين, يدعم بطاريات ليثيوم (BMS)",
+      "en": "6.2 kW solar charger, with regulator, buck-boost voltage converter, external filters, removable display, Wi-Fi, two outputs, supports lithium batteries (BMS)"
+    },
+    "highlights": [
+      {
+        "title": {
+          "ar": "تحكم ذكي",
+          "en": "Smart control"
+        },
+        "description": {
+          "ar": "عبر التطبيق",
+          "en": "Via the app"
+        }
+      },
+      {
+        "title": {
+          "ar": "منظّم",
+          "en": "Regulator"
+        },
+        "description": {
+          "ar": "استقرار الجهد",
+          "en": "Voltage stability"
+        }
+      },
+      {
+        "title": {
+          "ar": "رافع خافض جهد",
+          "en": "Buck-boost voltage converter"
+        },
+        "description": {
+          "ar": "حماية الأجهزة",
+          "en": "Device protection"
+        }
+      }
+    ],
+    "specs": [
+      {
+        "key": {
+          "ar": "اللون",
+          "en": "Color"
+        },
+        "value": {
+          "ar": "أبيض",
+          "en": "White"
+        }
+      }
+    ],
+    "energy": {
+      "inverterW": 6200
+    },
+    "priceMode": "offer",
+    "availability": "available",
+    "basePrice": "410",
+    "compareAtPrice": "430",
+    "internalPrice": null,
+    "warrantyMonths": 24,
+    "warrantyTerms": null,
+    "faq": [
+      {
+        "question": {
+          "ar": "هل توفر إنفنيت أنظمة طاقة شمسية متكاملة؟",
+          "en": "Does Infinite provide complete solar energy systems?"
+        },
+        "answer": {
+          "ar": "نعم، نوفر حلولاً وأنظمة طاقة شمسية يتم اختيار مكوناتها وفق احتياجات العميل وطبيعة الأحمال.",
+          "en": "Yes. We provide solar energy solutions and systems whose components are chosen according to each customer's needs and the nature of their loads."
+        }
+      },
+      {
+        "question": {
+          "ar": "كيف أعرف حجم منظومة الطاقة الشمسية التي أحتاجها؟",
+          "en": "How do I know what size solar system I need?"
+        },
+        "answer": {
+          "ar": "يتم تحديد حجم المنظومة بناءً على الأحمال، معدل الاستهلاك، ساعات التشغيل، الطاقة المطلوبة، والمساحة المتاحة للألواح.",
+          "en": "System size is determined by the loads, consumption, operating hours, required energy and the space available for panels."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل توفرون معاينة ودراسة للموقع؟",
+          "en": "Do you offer site surveys and studies?"
+        },
+        "answer": {
+          "ar": "نعم، تتوفر المعاينة والدراسة الفنية للمشاريع والأنظمة التي تحتاج إلى تقييم ميداني.",
+          "en": "Yes. Technical site surveys and studies are available for projects and systems that need an on-site assessment."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل يمكن توسعة المنظومة الشمسية مستقبلاً؟",
+          "en": "Can the solar system be expanded later?"
+        },
+        "answer": {
+          "ar": "يمكن ذلك في بعض الأنظمة، ويعتمد على تصميم المنظومة وقدرة الإنفرتر والبطاريات والمساحة المتاحة.",
+          "en": "It is possible with some systems; it depends on the system design, the inverter and battery capacity, and the available space."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل توفرون تركيب وصيانة أنظمة الطاقة الشمسية؟",
+          "en": "Do you install and maintain solar systems?"
+        },
+        "answer": {
+          "ar": "تتوفر خدمات التركيب والدعم والصيانة بحسب نوع المشروع والمنظومة والخدمات المتفق عليها.",
+          "en": "Installation, support and maintenance are available depending on the project, the system and the agreed services."
+        }
+      }
+    ],
+    "images": [
+      "data/source-products/images/inverter-6200/01.jpg",
+      "data/source-products/images/inverter-6200/02.png",
+      "data/source-products/images/inverter-6200/03.jpg"
+    ],
+    "video": "data/source-products/videos/inverters.mp4",
+    "legacyPath": "/products/inverter-6200",
+    "reviewNotes": [
+      "Name unit fixed from \"انفرتر 6200kw\" (W, not kW)."
+    ],
+    "translationStatus": "machine"
+  },
+  {
+    "slug": "inverter-11000-max",
+    "sku": "X9",
+    "category": "inverters",
+    "brand": "Infinite",
+    "name": {
+      "ar": "انفرتر 11 كيلوواط MAX",
+      "en": "11 kW MAX Inverter"
+    },
+    "description": {
+      "ar": "كرت الشمسي 11 كيلوواط, مع منظّم, رافع خافض جهد, فلاتر خارجية,مدخلين شمسيات, شاشة متحركة, وايفاي, مخرجين, يدعم بطاريات ليثيوم (BMS)",
+      "en": "11 kW solar charger, with regulator, buck-boost voltage converter, external filters, two PV inputs, removable display, Wi-Fi, two outputs, supports lithium batteries (BMS)"
+    },
+    "highlights": [
+      {
+        "title": {
+          "ar": "تحكم ذكي",
+          "en": "Smart control"
+        },
+        "description": {
+          "ar": "عبر التطبيق",
+          "en": "Via the app"
+        }
+      },
+      {
+        "title": {
+          "ar": "منظّم",
+          "en": "Regulator"
+        },
+        "description": {
+          "ar": "استقرار الجهد",
+          "en": "Voltage stability"
+        }
+      },
+      {
+        "title": {
+          "ar": "رافع خافض جهد",
+          "en": "Buck-boost voltage converter"
+        },
+        "description": {
+          "ar": "حماية الأجهزة",
+          "en": "Device protection"
+        }
+      }
+    ],
+    "specs": [
+      {
+        "key": {
+          "ar": "اللون",
+          "en": "Color"
+        },
+        "value": {
+          "ar": "أبيض",
+          "en": "White"
+        }
+      }
+    ],
+    "energy": {
+      "inverterW": 11000
+    },
+    "priceMode": "visible",
+    "availability": "coming_soon",
+    "basePrice": "600",
+    "compareAtPrice": null,
+    "internalPrice": null,
+    "warrantyMonths": 24,
+    "warrantyTerms": null,
+    "faq": [
+      {
+        "question": {
+          "ar": "هل توفر إنفنيت أنظمة طاقة شمسية متكاملة؟",
+          "en": "Does Infinite provide complete solar energy systems?"
+        },
+        "answer": {
+          "ar": "نعم، نوفر حلولاً وأنظمة طاقة شمسية يتم اختيار مكوناتها وفق احتياجات العميل وطبيعة الأحمال.",
+          "en": "Yes. We provide solar energy solutions and systems whose components are chosen according to each customer's needs and the nature of their loads."
+        }
+      },
+      {
+        "question": {
+          "ar": "كيف أعرف حجم منظومة الطاقة الشمسية التي أحتاجها؟",
+          "en": "How do I know what size solar system I need?"
+        },
+        "answer": {
+          "ar": "يتم تحديد حجم المنظومة بناءً على الأحمال، معدل الاستهلاك، ساعات التشغيل، الطاقة المطلوبة، والمساحة المتاحة للألواح.",
+          "en": "System size is determined by the loads, consumption, operating hours, required energy and the space available for panels."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل توفرون معاينة ودراسة للموقع؟",
+          "en": "Do you offer site surveys and studies?"
+        },
+        "answer": {
+          "ar": "نعم، تتوفر المعاينة والدراسة الفنية للمشاريع والأنظمة التي تحتاج إلى تقييم ميداني.",
+          "en": "Yes. Technical site surveys and studies are available for projects and systems that need an on-site assessment."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل يمكن توسعة المنظومة الشمسية مستقبلاً؟",
+          "en": "Can the solar system be expanded later?"
+        },
+        "answer": {
+          "ar": "يمكن ذلك في بعض الأنظمة، ويعتمد على تصميم المنظومة وقدرة الإنفرتر والبطاريات والمساحة المتاحة.",
+          "en": "It is possible with some systems; it depends on the system design, the inverter and battery capacity, and the available space."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل توفرون تركيب وصيانة أنظمة الطاقة الشمسية؟",
+          "en": "Do you install and maintain solar systems?"
+        },
+        "answer": {
+          "ar": "تتوفر خدمات التركيب والدعم والصيانة بحسب نوع المشروع والمنظومة والخدمات المتفق عليها.",
+          "en": "Installation, support and maintenance are available depending on the project, the system and the agreed services."
+        }
+      }
+    ],
+    "images": [
+      "data/source-products/images/inverter-11000-max/01.jpg",
+      "data/source-products/images/inverter-11000-max/02.png",
+      "data/source-products/images/inverter-11000-max/03.jpg"
+    ],
+    "video": "data/source-products/videos/inverters.mp4",
+    "legacyPath": "/products/inverter-11000-max",
+    "reviewNotes": [
+      "Coming-soon product shows a public price (600); confirm it.",
+      "Name unit fixed from \"انفرتر 11000 kw MAX\" (W, not kW)."
+    ],
+    "translationStatus": "machine"
+  },
+  {
+    "slug": "inverter-11000-ultra",
+    "sku": "X10",
+    "category": "inverters",
+    "brand": "Infinite",
+    "name": {
+      "ar": "انفرتر 11 كيلوواط ULTRA",
+      "en": "11 kW ULTRA Inverter"
+    },
+    "description": {
+      "ar": "كرت الشمسي 11 كيلوواط, مع منظّم, رافع خافض جهد, فلاتر خارجية,مدخلين شمسيات, شاشة ثابتة, وايفاي, مخرجين, يدعم بطاريات ليثيوم (BMS)",
+      "en": "11 kW solar charger, with regulator, buck-boost voltage converter, external filters, two PV inputs, fixed display, Wi-Fi, two outputs, supports lithium batteries (BMS)"
+    },
+    "highlights": [
+      {
+        "title": {
+          "ar": "تحكم ذكي",
+          "en": "Smart control"
+        },
+        "description": {
+          "ar": "عبر التطبيق",
+          "en": "Via the app"
+        }
+      },
+      {
+        "title": {
+          "ar": "منظّم",
+          "en": "Regulator"
+        },
+        "description": {
+          "ar": "استقرار الجهد",
+          "en": "Voltage stability"
+        }
+      },
+      {
+        "title": {
+          "ar": "رافع خافض جهد",
+          "en": "Buck-boost voltage converter"
+        },
+        "description": {
+          "ar": "حماية الأجهزة",
+          "en": "Device protection"
+        }
+      }
+    ],
+    "specs": [
+      {
+        "key": {
+          "ar": "اللون",
+          "en": "Color"
+        },
+        "value": {
+          "ar": "أبيض",
+          "en": "White"
+        }
+      }
+    ],
+    "energy": {
+      "inverterW": 11000
+    },
+    "priceMode": "visible",
+    "availability": "available",
+    "basePrice": "700",
+    "compareAtPrice": null,
+    "internalPrice": null,
+    "warrantyMonths": 24,
+    "warrantyTerms": null,
+    "faq": [
+      {
+        "question": {
+          "ar": "هل توفر إنفنيت أنظمة طاقة شمسية متكاملة؟",
+          "en": "Does Infinite provide complete solar energy systems?"
+        },
+        "answer": {
+          "ar": "نعم، نوفر حلولاً وأنظمة طاقة شمسية يتم اختيار مكوناتها وفق احتياجات العميل وطبيعة الأحمال.",
+          "en": "Yes. We provide solar energy solutions and systems whose components are chosen according to each customer's needs and the nature of their loads."
+        }
+      },
+      {
+        "question": {
+          "ar": "كيف أعرف حجم منظومة الطاقة الشمسية التي أحتاجها؟",
+          "en": "How do I know what size solar system I need?"
+        },
+        "answer": {
+          "ar": "يتم تحديد حجم المنظومة بناءً على الأحمال، معدل الاستهلاك، ساعات التشغيل، الطاقة المطلوبة، والمساحة المتاحة للألواح.",
+          "en": "System size is determined by the loads, consumption, operating hours, required energy and the space available for panels."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل توفرون معاينة ودراسة للموقع؟",
+          "en": "Do you offer site surveys and studies?"
+        },
+        "answer": {
+          "ar": "نعم، تتوفر المعاينة والدراسة الفنية للمشاريع والأنظمة التي تحتاج إلى تقييم ميداني.",
+          "en": "Yes. Technical site surveys and studies are available for projects and systems that need an on-site assessment."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل يمكن توسعة المنظومة الشمسية مستقبلاً؟",
+          "en": "Can the solar system be expanded later?"
+        },
+        "answer": {
+          "ar": "يمكن ذلك في بعض الأنظمة، ويعتمد على تصميم المنظومة وقدرة الإنفرتر والبطاريات والمساحة المتاحة.",
+          "en": "It is possible with some systems; it depends on the system design, the inverter and battery capacity, and the available space."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل توفرون تركيب وصيانة أنظمة الطاقة الشمسية؟",
+          "en": "Do you install and maintain solar systems?"
+        },
+        "answer": {
+          "ar": "تتوفر خدمات التركيب والدعم والصيانة بحسب نوع المشروع والمنظومة والخدمات المتفق عليها.",
+          "en": "Installation, support and maintenance are available depending on the project, the system and the agreed services."
+        }
+      }
+    ],
+    "images": [
+      "data/source-products/images/inverter-11000-ultra/01.jpg",
+      "data/source-products/images/inverter-11000-ultra/02.png",
+      "data/source-products/images/inverter-11000-ultra/03.jpg"
+    ],
+    "video": "data/source-products/videos/inverters.mp4",
+    "legacyPath": "/products/inverter-11000-ultra",
+    "reviewNotes": [
+      "Name unit fixed from \"انفرتر 11000 kw ULTRA\" (W, not kW)."
+    ],
+    "translationStatus": "machine"
+  },
+  {
+    "slug": "felicity-fla-24100",
+    "sku": "X16",
+    "category": "batteries",
+    "brand": "Felicity",
+    "name": {
+      "ar": "Felicity FLA 100A 24V بطارية",
+      "en": "Felicity FLA 100Ah 24V Battery"
+    },
+    "description": {
+      "ar": "توسع قابل للزيادة حتى 15 وحدة متصلة على التوازي.\n\nواي فاي مدمج للمراقبة عن بُعد لبيانات حزمة البطارية.\n\nتركيب مرن: إما مثبت على الحائط أو على الأرض.\n\nتقنية LiFePO4 (فوسفات الحديد الليثيوم): أداء أمان أعلى وعمر دورة أطول.\n\nحماية متعددة مع نظام إدارة بطارية (BMS) ذكي مدمج، وقاطع دارة (بريكر)، ومصهر (فيوز).\n\nتوافق مع العلامات التجارية الرائدة للعاكسات (الإنفرترات).\n\nضمان طويل يصل إلى 7 سنوات.\n\nشهادة FLA24100: UN38.3 (خاصة بنقل البطاريات بأمان).",
+      "en": "Expandable up to 15 units connected in parallel.\n\nBuilt-in Wi-Fi for remote monitoring of battery pack data.\n\nFlexible installation: wall-mounted or floor-standing.\n\nLiFePO4 (lithium iron phosphate) technology: higher safety and longer cycle life.\n\nMultiple protections with a built-in smart battery management system (BMS), a circuit breaker and a fuse.\n\nCompatible with leading inverter brands.\n\nLong warranty of up to 7 years.\n\nFLA24100 certification: UN38.3 (safe battery transport)."
+    },
+    "highlights": [
+      {
+        "title": {
+          "ar": "بطارية LiFePO4",
+          "en": "LiFePO4 battery"
+        },
+        "description": {
+          "ar": "أمان عالي وعمر طويل",
+          "en": "High safety and long life"
+        }
+      },
+      {
+        "title": {
+          "ar": "BMS ذكي",
+          "en": "Smart BMS"
+        },
+        "description": {
+          "ar": "حماية متعددة",
+          "en": "Multiple protections"
+        }
+      },
+      {
+        "title": {
+          "ar": "واي فاي مدمج",
+          "en": "Built-in Wi-Fi"
+        },
+        "description": {
+          "ar": "مراقبة عن بُعد",
+          "en": "Remote monitoring"
+        }
+      }
+    ],
+    "specs": [
+      {
+        "key": {
+          "ar": "الموديل",
+          "en": "Model"
+        },
+        "value": {
+          "ar": "FLA24100",
+          "en": "FLA24100"
+        }
+      },
+      {
+        "key": {
+          "ar": "جهد التشغيل",
+          "en": "Operating voltage"
+        },
+        "value": {
+          "ar": "22.4 - 28.8 فولت",
+          "en": "22.4 – 28.8 V"
+        }
+      },
+      {
+        "key": {
+          "ar": "الطاقة (السعة)",
+          "en": "Energy (capacity)"
+        },
+        "value": {
+          "ar": "2.56 كيلوواط/ساعة",
+          "en": "2.56 kWh"
+        }
+      },
+      {
+        "key": {
+          "ar": "قابلية التوسع",
+          "en": "Expandability"
+        },
+        "value": {
+          "ar": "حتى 15 وحدة على التوازي (38.4 كيلوواط/ساعة)",
+          "en": "Up to 15 units in parallel (38.4 kWh)"
+        }
+      },
+      {
+        "key": {
+          "ar": "عمق التفريغ (DOD)",
+          "en": "Depth of discharge (DOD)"
+        },
+        "value": {
+          "ar": "≥ 95%",
+          "en": "≥ 95%"
+        }
+      },
+      {
+        "key": {
+          "ar": "عمر الدورة",
+          "en": "Cycle life"
+        },
+        "value": {
+          "ar": "≥ 6,000 دورة",
+          "en": "≥ 6,000 cycles"
+        }
+      },
+      {
+        "key": {
+          "ar": "بروتوكول الاتصال",
+          "en": "Communication protocol"
+        },
+        "value": {
+          "ar": "RS485 / CAN",
+          "en": "RS485 / CAN"
+        }
+      },
+      {
+        "key": {
+          "ar": "مستوى الحماية",
+          "en": "Protection rating"
+        },
+        "value": {
+          "ar": "IP21",
+          "en": "IP21"
+        }
+      }
+    ],
+    "energy": {
+      "batteryWh": 2560,
+      "batteryVoltage": 24
+    },
+    "priceMode": "ask_price",
+    "availability": "available",
+    "basePrice": null,
+    "compareAtPrice": null,
+    "internalPrice": null,
+    "warrantyMonths": 84,
+    "warrantyTerms": null,
+    "faq": [
+      {
+        "question": {
+          "ar": "هل توفر إنفنيت أنظمة طاقة شمسية متكاملة؟",
+          "en": "Does Infinite provide complete solar energy systems?"
+        },
+        "answer": {
+          "ar": "نعم، نوفر حلولاً وأنظمة طاقة شمسية يتم اختيار مكوناتها وفق احتياجات العميل وطبيعة الأحمال.",
+          "en": "Yes. We provide solar energy solutions and systems whose components are chosen according to each customer's needs and the nature of their loads."
+        }
+      },
+      {
+        "question": {
+          "ar": "كيف أعرف حجم منظومة الطاقة الشمسية التي أحتاجها؟",
+          "en": "How do I know what size solar system I need?"
+        },
+        "answer": {
+          "ar": "يتم تحديد حجم المنظومة بناءً على الأحمال، معدل الاستهلاك، ساعات التشغيل، الطاقة المطلوبة، والمساحة المتاحة للألواح.",
+          "en": "System size is determined by the loads, consumption, operating hours, required energy and the space available for panels."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل توفرون معاينة ودراسة للموقع؟",
+          "en": "Do you offer site surveys and studies?"
+        },
+        "answer": {
+          "ar": "نعم، تتوفر المعاينة والدراسة الفنية للمشاريع والأنظمة التي تحتاج إلى تقييم ميداني.",
+          "en": "Yes. Technical site surveys and studies are available for projects and systems that need an on-site assessment."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل يمكن توسعة المنظومة الشمسية مستقبلاً؟",
+          "en": "Can the solar system be expanded later?"
+        },
+        "answer": {
+          "ar": "يمكن ذلك في بعض الأنظمة، ويعتمد على تصميم المنظومة وقدرة الإنفرتر والبطاريات والمساحة المتاحة.",
+          "en": "It is possible with some systems; it depends on the system design, the inverter and battery capacity, and the available space."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل توفرون تركيب وصيانة أنظمة الطاقة الشمسية؟",
+          "en": "Do you install and maintain solar systems?"
+        },
+        "answer": {
+          "ar": "تتوفر خدمات التركيب والدعم والصيانة بحسب نوع المشروع والمنظومة والخدمات المتفق عليها.",
+          "en": "Installation, support and maintenance are available depending on the project, the system and the agreed services."
+        }
+      }
+    ],
+    "images": [
+      "data/source-products/images/felicity-fla-24100/01.png",
+      "data/source-products/images/felicity-fla-24100/02.png",
+      "data/source-products/images/felicity-fla-24100/03.png",
+      "data/source-products/images/felicity-fla-24100/04.png",
+      "data/source-products/images/felicity-fla-24100/05.png",
+      "data/source-products/images/felicity-fla-24100/06.png"
+    ],
+    "video": "data/source-products/videos/felicity-batteries.mp4",
+    "legacyPath": "/products/felicity-fla-24100",
+    "reviewNotes": [
+      "Warranty was \"7 سنوات2\" in the source (typo); normalized to 7 years."
+    ],
+    "translationStatus": "machine"
+  },
+  {
+    "slug": "felicity-fla-24200",
+    "sku": "X17",
+    "category": "batteries",
+    "brand": "Felicity",
+    "name": {
+      "ar": "Felicity FLA 200A 24V بطارية",
+      "en": "Felicity FLA 200Ah 24V Battery"
+    },
+    "description": {
+      "ar": "توسع قابل للزيادة حتى 15 وحدة متصلة على التوازي.\n\nواي فاي مدمج للمراقبة عن بُعد لبيانات حزمة البطارية.\n\nتركيب مرن: إما مثبت على الحائط أو على الأرض.\n\nتقنية LiFePO4 (فوسفات الحديد الليثيوم): أداء أمان أعلى وعمر دورة أطول.\n\nحماية متعددة مع نظام إدارة بطارية (BMS) ذكي مدمج، وقاطع دارة (بريكر)، ومصهر (فيوز).\n\nتوافق مع العلامات التجارية الرائدة للعاكسات (الإنفرترات).\n\nضمان طويل يصل إلى 10 سنوات.\n\nشهادة FLA24200: UN38.3 (خاصة بنقل البطاريات بأمان).",
+      "en": "Expandable up to 15 units connected in parallel.\n\nBuilt-in Wi-Fi for remote monitoring of battery pack data.\n\nFlexible installation: wall-mounted or floor-standing.\n\nLiFePO4 (lithium iron phosphate) technology: higher safety and longer cycle life.\n\nMultiple protections with a built-in smart battery management system (BMS), a circuit breaker and a fuse.\n\nCompatible with leading inverter brands.\n\nLong warranty of up to 10 years.\n\nFLA24200 certification: UN38.3 (safe battery transport)."
+    },
+    "highlights": [
+      {
+        "title": {
+          "ar": "بطارية LiFePO4",
+          "en": "LiFePO4 battery"
+        },
+        "description": {
+          "ar": "أمان عالي وعمر طويل",
+          "en": "High safety and long life"
+        }
+      },
+      {
+        "title": {
+          "ar": "BMS ذكي",
+          "en": "Smart BMS"
+        },
+        "description": {
+          "ar": "حماية متعددة",
+          "en": "Multiple protections"
+        }
+      },
+      {
+        "title": {
+          "ar": "واي فاي مدمج",
+          "en": "Built-in Wi-Fi"
+        },
+        "description": {
+          "ar": "مراقبة عن بُعد",
+          "en": "Remote monitoring"
+        }
+      }
+    ],
+    "specs": [
+      {
+        "key": {
+          "ar": "الموديل",
+          "en": "Model"
+        },
+        "value": {
+          "ar": "FLA24200",
+          "en": "FLA24200"
+        }
+      },
+      {
+        "key": {
+          "ar": "جهد التشغيل",
+          "en": "Operating voltage"
+        },
+        "value": {
+          "ar": "22.4 - 28.8 فولت",
+          "en": "22.4 – 28.8 V"
+        }
+      },
+      {
+        "key": {
+          "ar": "الطاقة (السعة)",
+          "en": "Energy (capacity)"
+        },
+        "value": {
+          "ar": "5 كيلوواط/ساعة",
+          "en": "5 kWh"
+        }
+      },
+      {
+        "key": {
+          "ar": "قابلية التوسع",
+          "en": "Expandability"
+        },
+        "value": {
+          "ar": "حتى 15 وحدة على التوازي (75 كيلوواط/ساعة)",
+          "en": "Up to 15 units in parallel (75 kWh)"
+        }
+      },
+      {
+        "key": {
+          "ar": "عمق التفريغ (DOD)",
+          "en": "Depth of discharge (DOD)"
+        },
+        "value": {
+          "ar": "≥ 95%",
+          "en": "≥ 95%"
+        }
+      },
+      {
+        "key": {
+          "ar": "عمر الدورة",
+          "en": "Cycle life"
+        },
+        "value": {
+          "ar": "≥ 6,000 دورة",
+          "en": "≥ 6,000 cycles"
+        }
+      },
+      {
+        "key": {
+          "ar": "بروتوكول الاتصال",
+          "en": "Communication protocol"
+        },
+        "value": {
+          "ar": "RS485 / CAN",
+          "en": "RS485 / CAN"
+        }
+      },
+      {
+        "key": {
+          "ar": "مستوى الحماية",
+          "en": "Protection rating"
+        },
+        "value": {
+          "ar": "IP21",
+          "en": "IP21"
+        }
+      }
+    ],
+    "energy": {
+      "batteryWh": 5000,
+      "batteryVoltage": 24
+    },
+    "priceMode": "ask_price",
+    "availability": "available",
+    "basePrice": null,
+    "compareAtPrice": null,
+    "internalPrice": null,
+    "warrantyMonths": 120,
+    "warrantyTerms": null,
+    "faq": [
+      {
+        "question": {
+          "ar": "هل توفر إنفنيت أنظمة طاقة شمسية متكاملة؟",
+          "en": "Does Infinite provide complete solar energy systems?"
+        },
+        "answer": {
+          "ar": "نعم، نوفر حلولاً وأنظمة طاقة شمسية يتم اختيار مكوناتها وفق احتياجات العميل وطبيعة الأحمال.",
+          "en": "Yes. We provide solar energy solutions and systems whose components are chosen according to each customer's needs and the nature of their loads."
+        }
+      },
+      {
+        "question": {
+          "ar": "كيف أعرف حجم منظومة الطاقة الشمسية التي أحتاجها؟",
+          "en": "How do I know what size solar system I need?"
+        },
+        "answer": {
+          "ar": "يتم تحديد حجم المنظومة بناءً على الأحمال، معدل الاستهلاك، ساعات التشغيل، الطاقة المطلوبة، والمساحة المتاحة للألواح.",
+          "en": "System size is determined by the loads, consumption, operating hours, required energy and the space available for panels."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل توفرون معاينة ودراسة للموقع؟",
+          "en": "Do you offer site surveys and studies?"
+        },
+        "answer": {
+          "ar": "نعم، تتوفر المعاينة والدراسة الفنية للمشاريع والأنظمة التي تحتاج إلى تقييم ميداني.",
+          "en": "Yes. Technical site surveys and studies are available for projects and systems that need an on-site assessment."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل يمكن توسعة المنظومة الشمسية مستقبلاً؟",
+          "en": "Can the solar system be expanded later?"
+        },
+        "answer": {
+          "ar": "يمكن ذلك في بعض الأنظمة، ويعتمد على تصميم المنظومة وقدرة الإنفرتر والبطاريات والمساحة المتاحة.",
+          "en": "It is possible with some systems; it depends on the system design, the inverter and battery capacity, and the available space."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل توفرون تركيب وصيانة أنظمة الطاقة الشمسية؟",
+          "en": "Do you install and maintain solar systems?"
+        },
+        "answer": {
+          "ar": "تتوفر خدمات التركيب والدعم والصيانة بحسب نوع المشروع والمنظومة والخدمات المتفق عليها.",
+          "en": "Installation, support and maintenance are available depending on the project, the system and the agreed services."
+        }
+      }
+    ],
+    "images": [
+      "data/source-products/images/felicity-fla-24200/01.png",
+      "data/source-products/images/felicity-fla-24200/02.png",
+      "data/source-products/images/felicity-fla-24200/03.png",
+      "data/source-products/images/felicity-fla-24200/04.png",
+      "data/source-products/images/felicity-fla-24200/05.png",
+      "data/source-products/images/felicity-fla-24200/06.png"
+    ],
+    "video": null,
+    "legacyPath": "/products/felicity-fla-24200",
+    "reviewNotes": [
+      "Warranty is 10 years while other Felicity batteries have 7; confirm."
+    ],
+    "translationStatus": "machine"
+  },
+  {
+    "slug": "felicity-fla-48100",
+    "sku": "X18",
+    "category": "batteries",
+    "brand": "Felicity",
+    "name": {
+      "ar": "Felicity FLA 100A 48V بطارية",
+      "en": "Felicity FLA 100Ah 48V Battery"
+    },
+    "description": {
+      "ar": "نظام إطفاء حريق مدمج.\n\nتوسع قابل للزيادة حتى 15 وحدة متصلة على التوازي.\n\nواي فاي مدمج للمراقبة عن بُعد لبيانات حزمة البطارية.\n\nتقنية LiFePO4 (فوسفات الحديد الليثيوم): أداء أمان أعلى وعمر دورة أطول.\n\nحماية متعددة مع نظام إدارة بطارية (BMS) ذكي مدمج، وقاطع دارة (بريكر)، ومصهر (فيوز).\n\nتوافق مع العلامات التجارية الرائدة للعاكسات (الإنفرترات).\n\nضمان طويل يصل إلى 7 سنوات.\n\nشهادات FLA48100: UN38.3، CE-EMC، IEC 62619.",
+      "en": "Built-in fire suppression system.\n\nExpandable up to 15 units connected in parallel.\n\nBuilt-in Wi-Fi for remote monitoring of battery pack data.\n\nLiFePO4 (lithium iron phosphate) technology: higher safety and longer cycle life.\n\nMultiple protections with a built-in smart battery management system (BMS), a circuit breaker and a fuse.\n\nCompatible with leading inverter brands.\n\nLong warranty of up to 7 years.\n\nFLA48100 certifications: UN38.3, CE-EMC, IEC 62619."
+    },
+    "highlights": [
+      {
+        "title": {
+          "ar": "بطارية LiFePO4",
+          "en": "LiFePO4 battery"
+        },
+        "description": {
+          "ar": "أمان عالي وعمر طويل",
+          "en": "High safety and long life"
+        }
+      },
+      {
+        "title": {
+          "ar": "إطفاء حريق مدمج",
+          "en": "Built-in fire suppression"
+        },
+        "description": {
+          "ar": "حماية إضافية",
+          "en": "Extra protection"
+        }
+      },
+      {
+        "title": {
+          "ar": "واي فاي مدمج",
+          "en": "Built-in Wi-Fi"
+        },
+        "description": {
+          "ar": "مراقبة عن بُعد",
+          "en": "Remote monitoring"
+        }
+      }
+    ],
+    "specs": [
+      {
+        "key": {
+          "ar": "الموديل",
+          "en": "Model"
+        },
+        "value": {
+          "ar": "FLA48100",
+          "en": "FLA48100"
+        }
+      },
+      {
+        "key": {
+          "ar": "جهد التشغيل",
+          "en": "Operating voltage"
+        },
+        "value": {
+          "ar": "44.8 - 57.6 فولت",
+          "en": "44.8 – 57.6 V"
+        }
+      },
+      {
+        "key": {
+          "ar": "الطاقة (السعة)",
+          "en": "Energy (capacity)"
+        },
+        "value": {
+          "ar": "5.12 كيلوواط/ساعة",
+          "en": "5.12 kWh"
+        }
+      },
+      {
+        "key": {
+          "ar": "قابلية التوسع",
+          "en": "Expandability"
+        },
+        "value": {
+          "ar": "حتى 15 وحدة على التوازي (76.8 كيلوواط/ساعة)",
+          "en": "Up to 15 units in parallel (76.8 kWh)"
+        }
+      },
+      {
+        "key": {
+          "ar": "عمق التفريغ (DOD)",
+          "en": "Depth of discharge (DOD)"
+        },
+        "value": {
+          "ar": "≥ 95%",
+          "en": "≥ 95%"
+        }
+      },
+      {
+        "key": {
+          "ar": "عمر الدورة",
+          "en": "Cycle life"
+        },
+        "value": {
+          "ar": "≥ 6,000 دورة",
+          "en": "≥ 6,000 cycles"
+        }
+      },
+      {
+        "key": {
+          "ar": "بروتوكول الاتصال",
+          "en": "Communication protocol"
+        },
+        "value": {
+          "ar": "RS485 / CAN",
+          "en": "RS485 / CAN"
+        }
+      },
+      {
+        "key": {
+          "ar": "مستوى الحماية",
+          "en": "Protection rating"
+        },
+        "value": {
+          "ar": "IP21",
+          "en": "IP21"
+        }
+      }
+    ],
+    "energy": {
+      "batteryWh": 5120,
+      "batteryVoltage": 48
+    },
+    "priceMode": "ask_price",
+    "availability": "available",
+    "basePrice": null,
+    "compareAtPrice": null,
+    "internalPrice": null,
+    "warrantyMonths": 84,
+    "warrantyTerms": null,
+    "faq": [
+      {
+        "question": {
+          "ar": "هل توفر إنفنيت أنظمة طاقة شمسية متكاملة؟",
+          "en": "Does Infinite provide complete solar energy systems?"
+        },
+        "answer": {
+          "ar": "نعم، نوفر حلولاً وأنظمة طاقة شمسية يتم اختيار مكوناتها وفق احتياجات العميل وطبيعة الأحمال.",
+          "en": "Yes. We provide solar energy solutions and systems whose components are chosen according to each customer's needs and the nature of their loads."
+        }
+      },
+      {
+        "question": {
+          "ar": "كيف أعرف حجم منظومة الطاقة الشمسية التي أحتاجها؟",
+          "en": "How do I know what size solar system I need?"
+        },
+        "answer": {
+          "ar": "يتم تحديد حجم المنظومة بناءً على الأحمال، معدل الاستهلاك، ساعات التشغيل، الطاقة المطلوبة، والمساحة المتاحة للألواح.",
+          "en": "System size is determined by the loads, consumption, operating hours, required energy and the space available for panels."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل توفرون معاينة ودراسة للموقع؟",
+          "en": "Do you offer site surveys and studies?"
+        },
+        "answer": {
+          "ar": "نعم، تتوفر المعاينة والدراسة الفنية للمشاريع والأنظمة التي تحتاج إلى تقييم ميداني.",
+          "en": "Yes. Technical site surveys and studies are available for projects and systems that need an on-site assessment."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل يمكن توسعة المنظومة الشمسية مستقبلاً؟",
+          "en": "Can the solar system be expanded later?"
+        },
+        "answer": {
+          "ar": "يمكن ذلك في بعض الأنظمة، ويعتمد على تصميم المنظومة وقدرة الإنفرتر والبطاريات والمساحة المتاحة.",
+          "en": "It is possible with some systems; it depends on the system design, the inverter and battery capacity, and the available space."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل توفرون تركيب وصيانة أنظمة الطاقة الشمسية؟",
+          "en": "Do you install and maintain solar systems?"
+        },
+        "answer": {
+          "ar": "تتوفر خدمات التركيب والدعم والصيانة بحسب نوع المشروع والمنظومة والخدمات المتفق عليها.",
+          "en": "Installation, support and maintenance are available depending on the project, the system and the agreed services."
+        }
+      }
+    ],
+    "images": [
+      "data/source-products/images/felicity-fla-48100/01.png",
+      "data/source-products/images/felicity-fla-48100/02.png",
+      "data/source-products/images/felicity-fla-48100/03.png",
+      "data/source-products/images/felicity-fla-48100/04.png",
+      "data/source-products/images/felicity-fla-48100/05.png",
+      "data/source-products/images/felicity-fla-48100/06.png"
+    ],
+    "video": "data/source-products/videos/felicity-batteries.mp4",
+    "legacyPath": "/products/felicity-fla-48100",
+    "reviewNotes": [],
+    "translationStatus": "machine"
+  },
+  {
+    "slug": "felicity-fla-48200",
+    "sku": "X19",
+    "category": "batteries",
+    "brand": "Felicity",
+    "name": {
+      "ar": "Felicity FLA 200A 48V بطارية",
+      "en": "Felicity FLA 200Ah 48V Battery"
+    },
+    "description": {
+      "ar": "نظام إطفاء حريق مدمج.\n\nتوسع قابل للزيادة حتى 15 وحدة متصلة على التوازي.\n\nواي فاي مدمج للمراقبة عن بُعد لبيانات حزمة البطارية.\n\nتقنية LiFePO4 (فوسفات الحديد الليثيوم): أداء أمان أعلى وعمر دورة أطول.\n\nحماية متعددة مع نظام إدارة بطارية (BMS) ذكي مدمج، وقاطع دارة (بريكر)، ومصهر (فيوز).\n\nتوافق مع العلامات التجارية الرائدة للعاكسات (الإنفرترات).\n\nضمان طويل يصل إلى 7 سنوات.\n\nشهادات FLA48200: UN38.3، CE-EMC، IEC 62619، CB.",
+      "en": "Built-in fire suppression system.\n\nExpandable up to 15 units connected in parallel.\n\nBuilt-in Wi-Fi for remote monitoring of battery pack data.\n\nLiFePO4 (lithium iron phosphate) technology: higher safety and longer cycle life.\n\nMultiple protections with a built-in smart battery management system (BMS), a circuit breaker and a fuse.\n\nCompatible with leading inverter brands.\n\nLong warranty of up to 7 years.\n\nFLA48200 certifications: UN38.3, CE-EMC, IEC 62619, CB."
+    },
+    "highlights": [
+      {
+        "title": {
+          "ar": "بطارية LiFePO4",
+          "en": "LiFePO4 battery"
+        },
+        "description": {
+          "ar": "أمان عالي وعمر طويل",
+          "en": "High safety and long life"
+        }
+      },
+      {
+        "title": {
+          "ar": "إطفاء حريق مدمج",
+          "en": "Built-in fire suppression"
+        },
+        "description": {
+          "ar": "حماية إضافية",
+          "en": "Extra protection"
+        }
+      },
+      {
+        "title": {
+          "ar": "واي فاي مدمج",
+          "en": "Built-in Wi-Fi"
+        },
+        "description": {
+          "ar": "مراقبة عن بُعد",
+          "en": "Remote monitoring"
+        }
+      }
+    ],
+    "specs": [
+      {
+        "key": {
+          "ar": "الموديل",
+          "en": "Model"
+        },
+        "value": {
+          "ar": "FLA48200",
+          "en": "FLA48200"
+        }
+      },
+      {
+        "key": {
+          "ar": "جهد التشغيل",
+          "en": "Operating voltage"
+        },
+        "value": {
+          "ar": "44.8 - 57.6 فولت",
+          "en": "44.8 – 57.6 V"
+        }
+      },
+      {
+        "key": {
+          "ar": "الطاقة (السعة)",
+          "en": "Energy (capacity)"
+        },
+        "value": {
+          "ar": "10 كيلوواط/ساعة",
+          "en": "10 kWh"
+        }
+      },
+      {
+        "key": {
+          "ar": "قابلية التوسع",
+          "en": "Expandability"
+        },
+        "value": {
+          "ar": "حتى 15 وحدة على التوازي (150 كيلوواط/ساعة)",
+          "en": "Up to 15 units in parallel (150 kWh)"
+        }
+      },
+      {
+        "key": {
+          "ar": "عمق التفريغ (DOD)",
+          "en": "Depth of discharge (DOD)"
+        },
+        "value": {
+          "ar": "≥ 95%",
+          "en": "≥ 95%"
+        }
+      },
+      {
+        "key": {
+          "ar": "عمر الدورة",
+          "en": "Cycle life"
+        },
+        "value": {
+          "ar": "≥ 6,000 دورة",
+          "en": "≥ 6,000 cycles"
+        }
+      },
+      {
+        "key": {
+          "ar": "بروتوكول الاتصال",
+          "en": "Communication protocol"
+        },
+        "value": {
+          "ar": "RS485 / CAN",
+          "en": "RS485 / CAN"
+        }
+      },
+      {
+        "key": {
+          "ar": "مستوى الحماية",
+          "en": "Protection rating"
+        },
+        "value": {
+          "ar": "IP21",
+          "en": "IP21"
+        }
+      }
+    ],
+    "energy": {
+      "batteryWh": 10000,
+      "batteryVoltage": 48
+    },
+    "priceMode": "ask_price",
+    "availability": "available",
+    "basePrice": null,
+    "compareAtPrice": null,
+    "internalPrice": null,
+    "warrantyMonths": 84,
+    "warrantyTerms": null,
+    "faq": [
+      {
+        "question": {
+          "ar": "هل توفر إنفنيت أنظمة طاقة شمسية متكاملة؟",
+          "en": "Does Infinite provide complete solar energy systems?"
+        },
+        "answer": {
+          "ar": "نعم، نوفر حلولاً وأنظمة طاقة شمسية يتم اختيار مكوناتها وفق احتياجات العميل وطبيعة الأحمال.",
+          "en": "Yes. We provide solar energy solutions and systems whose components are chosen according to each customer's needs and the nature of their loads."
+        }
+      },
+      {
+        "question": {
+          "ar": "كيف أعرف حجم منظومة الطاقة الشمسية التي أحتاجها؟",
+          "en": "How do I know what size solar system I need?"
+        },
+        "answer": {
+          "ar": "يتم تحديد حجم المنظومة بناءً على الأحمال، معدل الاستهلاك، ساعات التشغيل، الطاقة المطلوبة، والمساحة المتاحة للألواح.",
+          "en": "System size is determined by the loads, consumption, operating hours, required energy and the space available for panels."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل توفرون معاينة ودراسة للموقع؟",
+          "en": "Do you offer site surveys and studies?"
+        },
+        "answer": {
+          "ar": "نعم، تتوفر المعاينة والدراسة الفنية للمشاريع والأنظمة التي تحتاج إلى تقييم ميداني.",
+          "en": "Yes. Technical site surveys and studies are available for projects and systems that need an on-site assessment."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل يمكن توسعة المنظومة الشمسية مستقبلاً؟",
+          "en": "Can the solar system be expanded later?"
+        },
+        "answer": {
+          "ar": "يمكن ذلك في بعض الأنظمة، ويعتمد على تصميم المنظومة وقدرة الإنفرتر والبطاريات والمساحة المتاحة.",
+          "en": "It is possible with some systems; it depends on the system design, the inverter and battery capacity, and the available space."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل توفرون تركيب وصيانة أنظمة الطاقة الشمسية؟",
+          "en": "Do you install and maintain solar systems?"
+        },
+        "answer": {
+          "ar": "تتوفر خدمات التركيب والدعم والصيانة بحسب نوع المشروع والمنظومة والخدمات المتفق عليها.",
+          "en": "Installation, support and maintenance are available depending on the project, the system and the agreed services."
+        }
+      }
+    ],
+    "images": [
+      "data/source-products/images/felicity-fla-48200/01.png",
+      "data/source-products/images/felicity-fla-48200/02.png",
+      "data/source-products/images/felicity-fla-48200/03.png",
+      "data/source-products/images/felicity-fla-48200/04.png",
+      "data/source-products/images/felicity-fla-48200/05.png",
+      "data/source-products/images/felicity-fla-48200/06.png"
+    ],
+    "video": null,
+    "legacyPath": "/products/felicity-fla-48200",
+    "reviewNotes": [],
+    "translationStatus": "machine"
+  },
+  {
+    "slug": "felicity-fla-48300",
+    "sku": "X20",
+    "category": "batteries",
+    "brand": "Felicity",
+    "name": {
+      "ar": "Felicity FLA 300A 48V بطارية",
+      "en": "Felicity FLA 300Ah 48V Battery"
+    },
+    "description": {
+      "ar": "تقنية LiFePO4 (فوسفات الحديد الليثيوم): أداء أمان أعلى وعمر دورة أطول.\n\nحماية متعددة مع نظام إدارة بطارية (BMS) ذكي مدمج، وقاطع دارة (بريكر)، ومصهر (فيوز).\n\nتركيب مرن: إما مثبت على الحائط أو على الأرض.\n\nتوافق مع العلامات التجارية الرائدة للعاكسات (الإنفرترات).\n\nتوسع قابل للزيادة حتى 15 وحدة متصلة على التوازي.\n\nواي فاي مدمج للمراقبة عن بُعد لبيانات حزمة البطارية.\n\nمزودة بنظام إطفاء حريق بالهباء الجوي (Aerosol).\n\nإمكانية استبدال مصهر البطارية بسهولة عند انقطاعه.\n\nشهادات FLA48300: UN38.3، CE-EMC، IEC 62619.",
+      "en": "LiFePO4 (lithium iron phosphate) technology: higher safety and longer cycle life.\n\nMultiple protections with a built-in smart battery management system (BMS), a circuit breaker and a fuse.\n\nFlexible installation: wall-mounted or floor-standing.\n\nCompatible with leading inverter brands.\n\nExpandable up to 15 units connected in parallel.\n\nBuilt-in Wi-Fi for remote monitoring of battery pack data.\n\nEquipped with an aerosol fire suppression system.\n\nThe battery fuse is easy to replace if it blows.\n\nFLA48300 certifications: UN38.3, CE-EMC, IEC 62619."
+    },
+    "highlights": [
+      {
+        "title": {
+          "ar": "بطارية LiFePO4",
+          "en": "LiFePO4 battery"
+        },
+        "description": {
+          "ar": "أمان عالي وعمر طويل",
+          "en": "High safety and long life"
+        }
+      },
+      {
+        "title": {
+          "ar": "إطفاء حريق بالهباء",
+          "en": "Aerosol fire suppression"
+        },
+        "description": {
+          "ar": "حماية إضافية",
+          "en": "Extra protection"
+        }
+      },
+      {
+        "title": {
+          "ar": "واي فاي مدمج",
+          "en": "Built-in Wi-Fi"
+        },
+        "description": {
+          "ar": "مراقبة عن بُعد",
+          "en": "Remote monitoring"
+        }
+      }
+    ],
+    "specs": [
+      {
+        "key": {
+          "ar": "الموديل",
+          "en": "Model"
+        },
+        "value": {
+          "ar": "FLA48300",
+          "en": "FLA48300"
+        }
+      },
+      {
+        "key": {
+          "ar": "جهد التشغيل",
+          "en": "Operating voltage"
+        },
+        "value": {
+          "ar": "44.8 - 57.6 فولت",
+          "en": "44.8 – 57.6 V"
+        }
+      },
+      {
+        "key": {
+          "ar": "الطاقة (السعة)",
+          "en": "Energy (capacity)"
+        },
+        "value": {
+          "ar": "15 كيلوواط/ساعة",
+          "en": "15 kWh"
+        }
+      },
+      {
+        "key": {
+          "ar": "قابلية التوسع",
+          "en": "Expandability"
+        },
+        "value": {
+          "ar": "حتى 15 وحدة على التوازي (225 كيلوواط/ساعة)",
+          "en": "Up to 15 units in parallel (225 kWh)"
+        }
+      },
+      {
+        "key": {
+          "ar": "عمق التفريغ (DOD)",
+          "en": "Depth of discharge (DOD)"
+        },
+        "value": {
+          "ar": "≥ 95%",
+          "en": "≥ 95%"
+        }
+      },
+      {
+        "key": {
+          "ar": "عمر الدورة",
+          "en": "Cycle life"
+        },
+        "value": {
+          "ar": "≥ 6,000 دورة",
+          "en": "≥ 6,000 cycles"
+        }
+      },
+      {
+        "key": {
+          "ar": "بروتوكول الاتصال",
+          "en": "Communication protocol"
+        },
+        "value": {
+          "ar": "RS485 / CAN",
+          "en": "RS485 / CAN"
+        }
+      },
+      {
+        "key": {
+          "ar": "مستوى الحماية",
+          "en": "Protection rating"
+        },
+        "value": {
+          "ar": "IP21",
+          "en": "IP21"
+        }
+      }
+    ],
+    "energy": {
+      "batteryWh": 15000,
+      "batteryVoltage": 48
+    },
+    "priceMode": "ask_price",
+    "availability": "available",
+    "basePrice": null,
+    "compareAtPrice": null,
+    "internalPrice": null,
+    "warrantyMonths": 84,
+    "warrantyTerms": null,
+    "faq": [
+      {
+        "question": {
+          "ar": "هل توفر إنفنيت أنظمة طاقة شمسية متكاملة؟",
+          "en": "Does Infinite provide complete solar energy systems?"
+        },
+        "answer": {
+          "ar": "نعم، نوفر حلولاً وأنظمة طاقة شمسية يتم اختيار مكوناتها وفق احتياجات العميل وطبيعة الأحمال.",
+          "en": "Yes. We provide solar energy solutions and systems whose components are chosen according to each customer's needs and the nature of their loads."
+        }
+      },
+      {
+        "question": {
+          "ar": "كيف أعرف حجم منظومة الطاقة الشمسية التي أحتاجها؟",
+          "en": "How do I know what size solar system I need?"
+        },
+        "answer": {
+          "ar": "يتم تحديد حجم المنظومة بناءً على الأحمال، معدل الاستهلاك، ساعات التشغيل، الطاقة المطلوبة، والمساحة المتاحة للألواح.",
+          "en": "System size is determined by the loads, consumption, operating hours, required energy and the space available for panels."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل توفرون معاينة ودراسة للموقع؟",
+          "en": "Do you offer site surveys and studies?"
+        },
+        "answer": {
+          "ar": "نعم، تتوفر المعاينة والدراسة الفنية للمشاريع والأنظمة التي تحتاج إلى تقييم ميداني.",
+          "en": "Yes. Technical site surveys and studies are available for projects and systems that need an on-site assessment."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل يمكن توسعة المنظومة الشمسية مستقبلاً؟",
+          "en": "Can the solar system be expanded later?"
+        },
+        "answer": {
+          "ar": "يمكن ذلك في بعض الأنظمة، ويعتمد على تصميم المنظومة وقدرة الإنفرتر والبطاريات والمساحة المتاحة.",
+          "en": "It is possible with some systems; it depends on the system design, the inverter and battery capacity, and the available space."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل توفرون تركيب وصيانة أنظمة الطاقة الشمسية؟",
+          "en": "Do you install and maintain solar systems?"
+        },
+        "answer": {
+          "ar": "تتوفر خدمات التركيب والدعم والصيانة بحسب نوع المشروع والمنظومة والخدمات المتفق عليها.",
+          "en": "Installation, support and maintenance are available depending on the project, the system and the agreed services."
+        }
+      }
+    ],
+    "images": [
+      "data/source-products/images/felicity-fla-48300/01.png",
+      "data/source-products/images/felicity-fla-48300/02.png",
+      "data/source-products/images/felicity-fla-48300/03.png",
+      "data/source-products/images/felicity-fla-48300/04.png",
+      "data/source-products/images/felicity-fla-48300/05.png",
+      "data/source-products/images/felicity-fla-48300/06.png"
+    ],
+    "video": null,
+    "legacyPath": "/products/felicity-fla-48300",
+    "reviewNotes": [],
+    "translationStatus": "machine"
+  },
+  {
+    "slug": "felicity-fla-48300tg",
+    "sku": "X21",
+    "category": "batteries",
+    "brand": "Felicity",
+    "name": {
+      "ar": "Felicity FLA TG2 300A 48V بطارية",
+      "en": "Felicity FLA TG2 300Ah 48V Battery"
+    },
+    "description": {
+      "ar": "LiFePO4 + 6,000 دورة + 160 أمبير\nكيمياء فوسفات الحديد الليثيوم مع عمر دورة يصل إلى ≥6,000 دورة وتيار مستمر للشحن/التفريغ يصل إلى 160 أمبير.\n\n160 أمبير\nأقصى تيار مستمر للشحن والتفريغ.\n\n15 كيلوواط/ساعة\nالسعة الاسمية للطاقة.\n\nتركيب على الحائط أو الأرض\nتركيب مرن يناسب أي مساحة.\n\nتوافق واسع مع العاكسات\nيعمل مع العلامات التجارية الرائدة للإنفرترات.\n\nنظام BMS ذكي + مراقبة عن بُعد\nواي فاي وبلوتوث مدمجان لعرض بيانات البطارية في الوقت الفعلي عبر تطبيق Fsolar Smart Cloud.\n\nإطفاء حريق بالهباء الجوي (Aerosol)\nنظام إطفاء حريق مدمج يعمل بالهباء الجوي.\n\n≥95% DOD (عمق التفريغ)\nسعة قابلة للاستخدام بعمق تفريغ رائد في الصناعة.\n\nحماية متعددة الطبقات\nBMS · قاطع دارة (بريكر) · مصهر (فيوز).",
+      "en": "LiFePO4 + 6,000 cycles + 160 A\nLithium iron phosphate chemistry with a cycle life of ≥6,000 cycles and continuous charge/discharge current of up to 160 A.\n\n160 A\nMax continuous charge and discharge current.\n\n15 kWh\nNominal energy capacity.\n\nWall or floor installation\nFlexible installation for any space.\n\nWide inverter compatibility\nWorks with leading inverter brands.\n\nSmart BMS + remote monitoring\nBuilt-in Wi-Fi and Bluetooth show battery data in real time in the Fsolar Smart Cloud app.\n\nAerosol fire suppression\nBuilt-in aerosol fire suppression system.\n\n≥95% DOD (depth of discharge)\nIndustry-leading usable capacity.\n\nMulti-layer protection\nBMS · circuit breaker · fuse."
+    },
+    "highlights": [
+      {
+        "title": {
+          "ar": "بطارية LiFePO4",
+          "en": "LiFePO4 battery"
+        },
+        "description": {
+          "ar": "أمان عالي وعمر طويل",
+          "en": "High safety and long life"
+        }
+      },
+      {
+        "title": {
+          "ar": "BMS ذكي",
+          "en": "Smart BMS"
+        },
+        "description": {
+          "ar": "مراقبة عبر WiFi/Bluetooth",
+          "en": "Monitoring over Wi-Fi/Bluetooth"
+        }
+      },
+      {
+        "title": {
+          "ar": "إطفاء حريق مدمج",
+          "en": "Built-in fire suppression"
+        },
+        "description": {
+          "ar": "نظام Aerosol",
+          "en": "Aerosol system"
+        }
+      }
+    ],
+    "specs": [
+      {
+        "key": {
+          "ar": "الموديل",
+          "en": "Model"
+        },
+        "value": {
+          "ar": "FLA48300TG2",
+          "en": "FLA48300TG2"
+        }
+      },
+      {
+        "key": {
+          "ar": "الطاقة الاسمية (السعة)",
+          "en": "Nominal energy (capacity)"
+        },
+        "value": {
+          "ar": "15 كيلوواط/ساعة",
+          "en": "15 kWh"
+        }
+      },
+      {
+        "key": {
+          "ar": "الجهد الاسمي",
+          "en": "Nominal voltage"
+        },
+        "value": {
+          "ar": "51.2 فولت",
+          "en": "51.2 V"
+        }
+      },
+      {
+        "key": {
+          "ar": "أقصى تيار مستمر للشحن / التفريغ",
+          "en": "Max continuous charge / discharge current"
+        },
+        "value": {
+          "ar": "160 أمبير",
+          "en": "160 A"
+        }
+      },
+      {
+        "key": {
+          "ar": "أقصى تيار ذروة (لمدة 15 ثانية)",
+          "en": "Max peak current (15 seconds)"
+        },
+        "value": {
+          "ar": "230 أمبير",
+          "en": "230 A"
+        }
+      },
+      {
+        "key": {
+          "ar": "أقصى قدرة للشحن / التفريغ",
+          "en": "Max charge / discharge power"
+        },
+        "value": {
+          "ar": "8,000 واط",
+          "en": "8,000 W"
+        }
+      },
+      {
+        "key": {
+          "ar": "عمق التفريغ (DOD)",
+          "en": "Depth of discharge (DOD)"
+        },
+        "value": {
+          "ar": "≥ 95%",
+          "en": "≥ 95%"
+        }
+      },
+      {
+        "key": {
+          "ar": "عمر الدورة",
+          "en": "Cycle life"
+        },
+        "value": {
+          "ar": "≥ 6,000 دورة (عند 0.5C، 25°C، 90% DOD، نهاية العمر عند 70% من السعة)",
+          "en": "≥ 6,000 cycles (at 0.5C, 25°C, 90% DOD, end of life at 70% capacity)"
+        }
+      },
+      {
+        "key": {
+          "ar": "بروتوكولات الاتصال",
+          "en": "Communication protocols"
+        },
+        "value": {
+          "ar": "RS485 · CAN · WiFi · Bluetooth",
+          "en": "RS485 · CAN · WiFi · Bluetooth"
+        }
+      }
+    ],
+    "energy": {
+      "batteryWh": 15000,
+      "batteryVoltage": 48
+    },
+    "priceMode": "ask_price",
+    "availability": "available",
+    "basePrice": null,
+    "compareAtPrice": null,
+    "internalPrice": null,
+    "warrantyMonths": 84,
+    "warrantyTerms": null,
+    "faq": [
+      {
+        "question": {
+          "ar": "هل توفر إنفنيت أنظمة طاقة شمسية متكاملة؟",
+          "en": "Does Infinite provide complete solar energy systems?"
+        },
+        "answer": {
+          "ar": "نعم، نوفر حلولاً وأنظمة طاقة شمسية يتم اختيار مكوناتها وفق احتياجات العميل وطبيعة الأحمال.",
+          "en": "Yes. We provide solar energy solutions and systems whose components are chosen according to each customer's needs and the nature of their loads."
+        }
+      },
+      {
+        "question": {
+          "ar": "كيف أعرف حجم منظومة الطاقة الشمسية التي أحتاجها؟",
+          "en": "How do I know what size solar system I need?"
+        },
+        "answer": {
+          "ar": "يتم تحديد حجم المنظومة بناءً على الأحمال، معدل الاستهلاك، ساعات التشغيل، الطاقة المطلوبة، والمساحة المتاحة للألواح.",
+          "en": "System size is determined by the loads, consumption, operating hours, required energy and the space available for panels."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل توفرون معاينة ودراسة للموقع؟",
+          "en": "Do you offer site surveys and studies?"
+        },
+        "answer": {
+          "ar": "نعم، تتوفر المعاينة والدراسة الفنية للمشاريع والأنظمة التي تحتاج إلى تقييم ميداني.",
+          "en": "Yes. Technical site surveys and studies are available for projects and systems that need an on-site assessment."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل يمكن توسعة المنظومة الشمسية مستقبلاً؟",
+          "en": "Can the solar system be expanded later?"
+        },
+        "answer": {
+          "ar": "يمكن ذلك في بعض الأنظمة، ويعتمد على تصميم المنظومة وقدرة الإنفرتر والبطاريات والمساحة المتاحة.",
+          "en": "It is possible with some systems; it depends on the system design, the inverter and battery capacity, and the available space."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل توفرون تركيب وصيانة أنظمة الطاقة الشمسية؟",
+          "en": "Do you install and maintain solar systems?"
+        },
+        "answer": {
+          "ar": "تتوفر خدمات التركيب والدعم والصيانة بحسب نوع المشروع والمنظومة والخدمات المتفق عليها.",
+          "en": "Installation, support and maintenance are available depending on the project, the system and the agreed services."
+        }
+      }
+    ],
+    "images": [
+      "data/source-products/images/felicity-fla-48300tg/01.png",
+      "data/source-products/images/felicity-fla-48300tg/02.png",
+      "data/source-products/images/felicity-fla-48300tg/03.png",
+      "data/source-products/images/felicity-fla-48300tg/04.png",
+      "data/source-products/images/felicity-fla-48300tg/05.png",
+      "data/source-products/images/felicity-fla-48300tg/06.png"
+    ],
+    "video": null,
+    "legacyPath": "/products/felicity-fla-48300tg",
+    "reviewNotes": [],
+    "translationStatus": "machine"
+  },
+  {
+    "slug": "felicity-fla-48500",
+    "sku": "X22",
+    "category": "batteries",
+    "brand": "Felicity",
+    "name": {
+      "ar": "Felicity FLA 500A 48V بطارية",
+      "en": "Felicity FLA 500Ah 48V Battery"
+    },
+    "description": {
+      "ar": "توسع قابل للزيادة حتى 375 كيلوواط/ساعة عند التوصيل على التوازي.\n\nتركيب مرن: إما مثبت على الحائط أو على الأرض.\n\nتقنية LiFePO4 (فوسفات الحديد الليثيوم): أداء أمان أعلى وعمر دورة أطول.\n\nحماية متعددة مع نظام إدارة بطارية (BMS) ذكي مدمج، وقاطع دارة (بريكر)، ومصهر (فيوز).\n\nتوافق مع العلامات التجارية الرائدة للعاكسات (الإنفرترات).\n\nضمان طويل يصل إلى 7 سنوات.\n\nالشهادات: UN38.3، CE-EMC، IEC 62619.",
+      "en": "Expandable up to 375 kWh when connected in parallel.\n\nFlexible installation: wall-mounted or floor-standing.\n\nLiFePO4 (lithium iron phosphate) technology: higher safety and longer cycle life.\n\nMultiple protections with a built-in smart battery management system (BMS), a circuit breaker and a fuse.\n\nCompatible with leading inverter brands.\n\nLong warranty of up to 7 years.\n\nCertifications: UN38.3, CE-EMC, IEC 62619."
+    },
+    "highlights": [
+      {
+        "title": {
+          "ar": "بطارية LiFePO4",
+          "en": "LiFePO4 battery"
+        },
+        "description": {
+          "ar": "أمان عالي وعمر طويل",
+          "en": "High safety and long life"
+        }
+      },
+      {
+        "title": {
+          "ar": "سعة كبيرة",
+          "en": "Large capacity"
+        },
+        "description": {
+          "ar": "25 كيلوواط/ساعة",
+          "en": "25 kWh"
+        }
+      },
+      {
+        "title": {
+          "ar": "قابلية توسع",
+          "en": "Expandable"
+        },
+        "description": {
+          "ar": "حتى 375 كيلوواط/ساعة",
+          "en": "Up to 375 kWh"
+        }
+      }
+    ],
+    "specs": [
+      {
+        "key": {
+          "ar": "الموديل",
+          "en": "Model"
+        },
+        "value": {
+          "ar": "FLA48500",
+          "en": "FLA48500"
+        }
+      },
+      {
+        "key": {
+          "ar": "جهد التشغيل",
+          "en": "Operating voltage"
+        },
+        "value": {
+          "ar": "44.8 - 57.6 فولت",
+          "en": "44.8 – 57.6 V"
+        }
+      },
+      {
+        "key": {
+          "ar": "الطاقة (السعة)",
+          "en": "Energy (capacity)"
+        },
+        "value": {
+          "ar": "25 كيلوواط/ساعة",
+          "en": "25 kWh"
+        }
+      },
+      {
+        "key": {
+          "ar": "قابلية التوسع",
+          "en": "Expandability"
+        },
+        "value": {
+          "ar": "حتى 15 وحدة على التوازي (375 كيلوواط/ساعة)",
+          "en": "Up to 15 units in parallel (375 kWh)"
+        }
+      },
+      {
+        "key": {
+          "ar": "عمق التفريغ (DOD)",
+          "en": "Depth of discharge (DOD)"
+        },
+        "value": {
+          "ar": "≥ 95%",
+          "en": "≥ 95%"
+        }
+      },
+      {
+        "key": {
+          "ar": "عمر الدورة",
+          "en": "Cycle life"
+        },
+        "value": {
+          "ar": "≥ 6,000 دورة",
+          "en": "≥ 6,000 cycles"
+        }
+      },
+      {
+        "key": {
+          "ar": "بروتوكول الاتصال",
+          "en": "Communication protocol"
+        },
+        "value": {
+          "ar": "RS485 / CAN",
+          "en": "RS485 / CAN"
+        }
+      },
+      {
+        "key": {
+          "ar": "مستوى الحماية",
+          "en": "Protection rating"
+        },
+        "value": {
+          "ar": "IP21",
+          "en": "IP21"
+        }
+      }
+    ],
+    "energy": {
+      "batteryWh": 25000,
+      "batteryVoltage": 48
+    },
+    "priceMode": "ask_price",
+    "availability": "available",
+    "basePrice": null,
+    "compareAtPrice": null,
+    "internalPrice": null,
+    "warrantyMonths": 84,
+    "warrantyTerms": null,
+    "faq": [
+      {
+        "question": {
+          "ar": "هل توفر إنفنيت أنظمة طاقة شمسية متكاملة؟",
+          "en": "Does Infinite provide complete solar energy systems?"
+        },
+        "answer": {
+          "ar": "نعم، نوفر حلولاً وأنظمة طاقة شمسية يتم اختيار مكوناتها وفق احتياجات العميل وطبيعة الأحمال.",
+          "en": "Yes. We provide solar energy solutions and systems whose components are chosen according to each customer's needs and the nature of their loads."
+        }
+      },
+      {
+        "question": {
+          "ar": "كيف أعرف حجم منظومة الطاقة الشمسية التي أحتاجها؟",
+          "en": "How do I know what size solar system I need?"
+        },
+        "answer": {
+          "ar": "يتم تحديد حجم المنظومة بناءً على الأحمال، معدل الاستهلاك، ساعات التشغيل، الطاقة المطلوبة، والمساحة المتاحة للألواح.",
+          "en": "System size is determined by the loads, consumption, operating hours, required energy and the space available for panels."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل توفرون معاينة ودراسة للموقع؟",
+          "en": "Do you offer site surveys and studies?"
+        },
+        "answer": {
+          "ar": "نعم، تتوفر المعاينة والدراسة الفنية للمشاريع والأنظمة التي تحتاج إلى تقييم ميداني.",
+          "en": "Yes. Technical site surveys and studies are available for projects and systems that need an on-site assessment."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل يمكن توسعة المنظومة الشمسية مستقبلاً؟",
+          "en": "Can the solar system be expanded later?"
+        },
+        "answer": {
+          "ar": "يمكن ذلك في بعض الأنظمة، ويعتمد على تصميم المنظومة وقدرة الإنفرتر والبطاريات والمساحة المتاحة.",
+          "en": "It is possible with some systems; it depends on the system design, the inverter and battery capacity, and the available space."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل توفرون تركيب وصيانة أنظمة الطاقة الشمسية؟",
+          "en": "Do you install and maintain solar systems?"
+        },
+        "answer": {
+          "ar": "تتوفر خدمات التركيب والدعم والصيانة بحسب نوع المشروع والمنظومة والخدمات المتفق عليها.",
+          "en": "Installation, support and maintenance are available depending on the project, the system and the agreed services."
+        }
+      }
+    ],
+    "images": [
+      "data/source-products/images/felicity-fla-48500/01.png",
+      "data/source-products/images/felicity-fla-48500/02.png",
+      "data/source-products/images/felicity-fla-48500/03.png",
+      "data/source-products/images/felicity-fla-48500/04.png",
+      "data/source-products/images/felicity-fla-48500/05.png",
+      "data/source-products/images/felicity-fla-48500/06.png"
+    ],
+    "video": null,
+    "legacyPath": "/products/felicity-fla-48500",
+    "reviewNotes": [],
+    "translationStatus": "machine"
+  },
+  {
+    "slug": "must-200-24",
+    "sku": "X23",
+    "category": "batteries",
+    "brand": "Must",
+    "name": {
+      "ar": "Must 200A 24V بطارية",
+      "en": "Must 200Ah 24V Battery"
+    },
+    "description": {
+      "ar": "مرن، مدمج، وسهل التركيب — صُمم هذا الإصدار LP1600 بثلاثة خيارات تركيب قابلة للتكيف: تثبيت على الحائط، أو تكديس (حتى 5 وحدات)، أو تركيب على رف (Rack). مثالي للمنازل، تجهيزات الاتصالات، وتخزين الطاقة التجاري الخفيف، مما يتيح للمستخدمين تحسين المساحة دون التأثير على الأداء.\n\nتصميم شامل 3 في 1: تركيب على الحائط، أو تكديس، أو على رف.\n\nنمطي (Modular): حتى 40 وحدة على التوازي.\n\nأقصى قدرة خرج: من 2.5 كيلوواط إلى 5 كيلوواط.\n\nنظام BMS ذكي مع WiFi وشاشة LCD مدمجة.\n\nعمر طويل: أكثر من 6000 دورة عند 80% عمق تفريغ (DOD)، ودرجة حرارة 25°C.\n\nتوافق في الاتصال: CAN و RS485.\n\nهيكل أنيق ومتين يناسب أنظمة الطاقة الحديثة.\n\nمثالي لأنظمة الطاقة الشمسية السكنية، المحطات المتنقلة، واحتياجات الطاقة الاحتياطية.\n\nالاستخدامات المثالية:\n\nأنظمة تخزين الطاقة الشمسية السكنية (ESS).\n\nأنظمة الاحتياطي التجارية.\n\nمحطات طاقة خارج الشبكة (Off-grid).\n\nأنظمة الرفوف النمطية وإعدادات العاكسات الهجينة.",
+      "en": "Flexible, compact and easy to install: this LP1600 version offers three adaptable installation options: wall-mounted, stacked (up to 5 units) or rack-mounted. Ideal for homes, telecom setups and light commercial energy storage, it lets users optimize space without compromising performance.\n\n3-in-1 design: wall, stack or rack mounting.\n\nModular: up to 40 units in parallel.\n\nMax output power: from 2.5 kW to 5 kW.\n\nSmart BMS with Wi-Fi and a built-in LCD screen.\n\nLong life: more than 6000 cycles at 80% depth of discharge (DOD) and 25°C.\n\nCommunication compatibility: CAN and RS485.\n\nSleek, durable enclosure suited to modern energy systems.\n\nIdeal for residential solar systems, mobile stations and backup power needs.\n\nIdeal uses:\n\nResidential solar energy storage systems (ESS).\n\nCommercial backup systems.\n\nOff-grid power stations.\n\nModular rack systems and hybrid inverter setups."
+    },
+    "highlights": [
+      {
+        "title": {
+          "ar": "بطارية ليثيوم",
+          "en": "Lithium battery"
+        },
+        "description": {
+          "ar": "كفاءة عالية",
+          "en": "High efficiency"
+        }
+      },
+      {
+        "title": {
+          "ar": "BMS ذكي",
+          "en": "Smart BMS"
+        },
+        "description": {
+          "ar": "مراقبة عبر WiFi",
+          "en": "Wi-Fi monitoring"
+        }
+      },
+      {
+        "title": {
+          "ar": "عمر طويل",
+          "en": "Long life"
+        },
+        "description": {
+          "ar": "6000 دورة",
+          "en": "6000 cycles"
+        }
+      }
+    ],
+    "specs": [
+      {
+        "key": {
+          "ar": "التصميم",
+          "en": "Design"
+        },
+        "value": {
+          "ar": "3 في 1: تركيب على الحائط، تكديس، رف",
+          "en": "3-in-1: wall, stack, rack"
+        }
+      },
+      {
+        "key": {
+          "ar": "النمطية",
+          "en": "Modularity"
+        },
+        "value": {
+          "ar": "حتى 40 وحدة على التوازي",
+          "en": "Up to 40 units in parallel"
+        }
+      },
+      {
+        "key": {
+          "ar": "قدرة الخرج",
+          "en": "Output power"
+        },
+        "value": {
+          "ar": "من 2.5 كيلوواط إلى 5 كيلوواط",
+          "en": "From 2.5 kW to 5 kW"
+        }
+      },
+      {
+        "key": {
+          "ar": "نظام BMS",
+          "en": "BMS"
+        },
+        "value": {
+          "ar": "ذكي مع WiFi وشاشة LCD",
+          "en": "Smart, with Wi-Fi and LCD screen"
+        }
+      },
+      {
+        "key": {
+          "ar": "العمر الافتراضي",
+          "en": "Service life"
+        },
+        "value": {
+          "ar": "أكثر من 6000 دورة (80% DOD)",
+          "en": "More than 6000 cycles (80% DOD)"
+        }
+      },
+      {
+        "key": {
+          "ar": "توافق الاتصال",
+          "en": "Communication compatibility"
+        },
+        "value": {
+          "ar": "CAN و RS485",
+          "en": "CAN and RS485"
+        }
+      }
+    ],
+    "energy": {
+      "batteryVoltage": 24
+    },
+    "priceMode": "ask_price",
+    "availability": "available",
+    "basePrice": null,
+    "compareAtPrice": null,
+    "internalPrice": null,
+    "warrantyMonths": 60,
+    "warrantyTerms": null,
+    "faq": [
+      {
+        "question": {
+          "ar": "هل توفر إنفنيت أنظمة طاقة شمسية متكاملة؟",
+          "en": "Does Infinite provide complete solar energy systems?"
+        },
+        "answer": {
+          "ar": "نعم، نوفر حلولاً وأنظمة طاقة شمسية يتم اختيار مكوناتها وفق احتياجات العميل وطبيعة الأحمال.",
+          "en": "Yes. We provide solar energy solutions and systems whose components are chosen according to each customer's needs and the nature of their loads."
+        }
+      },
+      {
+        "question": {
+          "ar": "كيف أعرف حجم منظومة الطاقة الشمسية التي أحتاجها؟",
+          "en": "How do I know what size solar system I need?"
+        },
+        "answer": {
+          "ar": "يتم تحديد حجم المنظومة بناءً على الأحمال، معدل الاستهلاك، ساعات التشغيل، الطاقة المطلوبة، والمساحة المتاحة للألواح.",
+          "en": "System size is determined by the loads, consumption, operating hours, required energy and the space available for panels."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل توفرون معاينة ودراسة للموقع؟",
+          "en": "Do you offer site surveys and studies?"
+        },
+        "answer": {
+          "ar": "نعم، تتوفر المعاينة والدراسة الفنية للمشاريع والأنظمة التي تحتاج إلى تقييم ميداني.",
+          "en": "Yes. Technical site surveys and studies are available for projects and systems that need an on-site assessment."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل يمكن توسعة المنظومة الشمسية مستقبلاً؟",
+          "en": "Can the solar system be expanded later?"
+        },
+        "answer": {
+          "ar": "يمكن ذلك في بعض الأنظمة، ويعتمد على تصميم المنظومة وقدرة الإنفرتر والبطاريات والمساحة المتاحة.",
+          "en": "It is possible with some systems; it depends on the system design, the inverter and battery capacity, and the available space."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل توفرون تركيب وصيانة أنظمة الطاقة الشمسية؟",
+          "en": "Do you install and maintain solar systems?"
+        },
+        "answer": {
+          "ar": "تتوفر خدمات التركيب والدعم والصيانة بحسب نوع المشروع والمنظومة والخدمات المتفق عليها.",
+          "en": "Installation, support and maintenance are available depending on the project, the system and the agreed services."
+        }
+      }
+    ],
+    "images": [
+      "data/source-products/images/must-200-24/01.jpg"
+    ],
+    "video": null,
+    "legacyPath": "/products/must-200-24",
+    "reviewNotes": [],
+    "translationStatus": "machine"
+  },
+  {
+    "slug": "must-300-24",
+    "sku": "X24",
+    "category": "batteries",
+    "brand": "Must",
+    "name": {
+      "ar": "Must 300A 24V بطارية",
+      "en": "Must 300Ah 24V Battery"
+    },
+    "description": {
+      "ar": "مرن، مدمج، وسهل التركيب — صُمم هذا الإصدار LP1600 بثلاثة خيارات تركيب قابلة للتكيف: تثبيت على الحائط، أو تكديس (حتى 5 وحدات)، أو تركيب على رف (Rack). مثالي للمنازل، تجهيزات الاتصالات، وتخزين الطاقة التجاري الخفيف، مما يتيح للمستخدمين تحسين المساحة دون التأثير على الأداء.\n\nتصميم شامل 3 في 1: تركيب على الحائط، أو تكديس، أو على رف.\n\nنمطي (Modular): حتى 40 وحدة على التوازي.\n\nأقصى قدرة خرج: من 2.5 كيلوواط إلى 5 كيلوواط.\n\nنظام BMS ذكي مع WiFi وشاشة LCD مدمجة.\n\nعمر طويل: أكثر من 6000 دورة عند 80% عمق تفريغ (DOD)، ودرجة حرارة 25°C.\n\nتوافق في الاتصال: CAN و RS485.\n\nهيكل أنيق ومتين يناسب أنظمة الطاقة الحديثة.\n\nمثالي لأنظمة الطاقة الشمسية السكنية، المحطات المتنقلة، واحتياجات الطاقة الاحتياطية.\n\nالاستخدامات المثالية:\n\nأنظمة تخزين الطاقة الشمسية السكنية (ESS).\n\nأنظمة الاحتياطي التجارية.\n\nمحطات طاقة خارج الشبكة (Off-grid).\n\nأنظمة الرفوف النمطية وإعدادات العاكسات الهجينة.",
+      "en": "Flexible, compact and easy to install: this LP1600 version offers three adaptable installation options: wall-mounted, stacked (up to 5 units) or rack-mounted. Ideal for homes, telecom setups and light commercial energy storage, it lets users optimize space without compromising performance.\n\n3-in-1 design: wall, stack or rack mounting.\n\nModular: up to 40 units in parallel.\n\nMax output power: from 2.5 kW to 5 kW.\n\nSmart BMS with Wi-Fi and a built-in LCD screen.\n\nLong life: more than 6000 cycles at 80% depth of discharge (DOD) and 25°C.\n\nCommunication compatibility: CAN and RS485.\n\nSleek, durable enclosure suited to modern energy systems.\n\nIdeal for residential solar systems, mobile stations and backup power needs.\n\nIdeal uses:\n\nResidential solar energy storage systems (ESS).\n\nCommercial backup systems.\n\nOff-grid power stations.\n\nModular rack systems and hybrid inverter setups."
+    },
+    "highlights": [
+      {
+        "title": {
+          "ar": "بطارية ليثيوم",
+          "en": "Lithium battery"
+        },
+        "description": {
+          "ar": "كفاءة عالية",
+          "en": "High efficiency"
+        }
+      },
+      {
+        "title": {
+          "ar": "BMS ذكي",
+          "en": "Smart BMS"
+        },
+        "description": {
+          "ar": "مراقبة عبر WiFi",
+          "en": "Wi-Fi monitoring"
+        }
+      },
+      {
+        "title": {
+          "ar": "عمر طويل",
+          "en": "Long life"
+        },
+        "description": {
+          "ar": "6000 دورة",
+          "en": "6000 cycles"
+        }
+      }
+    ],
+    "specs": [
+      {
+        "key": {
+          "ar": "التصميم",
+          "en": "Design"
+        },
+        "value": {
+          "ar": "3 في 1: تركيب على الحائط، تكديس، رف",
+          "en": "3-in-1: wall, stack, rack"
+        }
+      },
+      {
+        "key": {
+          "ar": "النمطية",
+          "en": "Modularity"
+        },
+        "value": {
+          "ar": "حتى 40 وحدة على التوازي",
+          "en": "Up to 40 units in parallel"
+        }
+      },
+      {
+        "key": {
+          "ar": "قدرة الخرج",
+          "en": "Output power"
+        },
+        "value": {
+          "ar": "من 2.5 كيلوواط إلى 5 كيلوواط",
+          "en": "From 2.5 kW to 5 kW"
+        }
+      },
+      {
+        "key": {
+          "ar": "نظام BMS",
+          "en": "BMS"
+        },
+        "value": {
+          "ar": "ذكي مع WiFi وشاشة LCD",
+          "en": "Smart, with Wi-Fi and LCD screen"
+        }
+      },
+      {
+        "key": {
+          "ar": "العمر الافتراضي",
+          "en": "Service life"
+        },
+        "value": {
+          "ar": "أكثر من 6000 دورة (80% DOD)",
+          "en": "More than 6000 cycles (80% DOD)"
+        }
+      },
+      {
+        "key": {
+          "ar": "توافق الاتصال",
+          "en": "Communication compatibility"
+        },
+        "value": {
+          "ar": "CAN و RS485",
+          "en": "CAN and RS485"
+        }
+      }
+    ],
+    "energy": {
+      "batteryVoltage": 24
+    },
+    "priceMode": "ask_price",
+    "availability": "available",
+    "basePrice": null,
+    "compareAtPrice": null,
+    "internalPrice": null,
+    "warrantyMonths": 60,
+    "warrantyTerms": null,
+    "faq": [
+      {
+        "question": {
+          "ar": "هل توفر إنفنيت أنظمة طاقة شمسية متكاملة؟",
+          "en": "Does Infinite provide complete solar energy systems?"
+        },
+        "answer": {
+          "ar": "نعم، نوفر حلولاً وأنظمة طاقة شمسية يتم اختيار مكوناتها وفق احتياجات العميل وطبيعة الأحمال.",
+          "en": "Yes. We provide solar energy solutions and systems whose components are chosen according to each customer's needs and the nature of their loads."
+        }
+      },
+      {
+        "question": {
+          "ar": "كيف أعرف حجم منظومة الطاقة الشمسية التي أحتاجها؟",
+          "en": "How do I know what size solar system I need?"
+        },
+        "answer": {
+          "ar": "يتم تحديد حجم المنظومة بناءً على الأحمال، معدل الاستهلاك، ساعات التشغيل، الطاقة المطلوبة، والمساحة المتاحة للألواح.",
+          "en": "System size is determined by the loads, consumption, operating hours, required energy and the space available for panels."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل توفرون معاينة ودراسة للموقع؟",
+          "en": "Do you offer site surveys and studies?"
+        },
+        "answer": {
+          "ar": "نعم، تتوفر المعاينة والدراسة الفنية للمشاريع والأنظمة التي تحتاج إلى تقييم ميداني.",
+          "en": "Yes. Technical site surveys and studies are available for projects and systems that need an on-site assessment."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل يمكن توسعة المنظومة الشمسية مستقبلاً؟",
+          "en": "Can the solar system be expanded later?"
+        },
+        "answer": {
+          "ar": "يمكن ذلك في بعض الأنظمة، ويعتمد على تصميم المنظومة وقدرة الإنفرتر والبطاريات والمساحة المتاحة.",
+          "en": "It is possible with some systems; it depends on the system design, the inverter and battery capacity, and the available space."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل توفرون تركيب وصيانة أنظمة الطاقة الشمسية؟",
+          "en": "Do you install and maintain solar systems?"
+        },
+        "answer": {
+          "ar": "تتوفر خدمات التركيب والدعم والصيانة بحسب نوع المشروع والمنظومة والخدمات المتفق عليها.",
+          "en": "Installation, support and maintenance are available depending on the project, the system and the agreed services."
+        }
+      }
+    ],
+    "images": [
+      "data/source-products/images/must-300-24/01.jpg"
+    ],
+    "video": null,
+    "legacyPath": "/products/must-300-24",
+    "reviewNotes": [],
+    "translationStatus": "machine"
+  },
+  {
+    "slug": "must-300-48",
+    "sku": "X25",
+    "category": "batteries",
+    "brand": "Must",
+    "name": {
+      "ar": "Must 300A 48V بطارية",
+      "en": "Must 300Ah 48V Battery"
+    },
+    "description": {
+      "ar": "مرن، مدمج، وسهل التركيب — صُمم هذا الإصدار LP1600 بثلاثة خيارات تركيب قابلة للتكيف: تثبيت على الحائط، أو تكديس (حتى 5 وحدات)، أو تركيب على رف (Rack). مثالي للمنازل، تجهيزات الاتصالات، وتخزين الطاقة التجاري الخفيف، مما يتيح للمستخدمين تحسين المساحة دون التأثير على الأداء.\n\nتصميم شامل 3 في 1: تركيب على الحائط، أو تكديس، أو على رف.\n\nنمطي (Modular): حتى 40 وحدة على التوازي.\n\nأقصى قدرة خرج: من 2.5 كيلوواط إلى 5 كيلوواط.\n\nنظام BMS ذكي مع WiFi وشاشة LCD مدمجة.\n\nعمر طويل: أكثر من 6000 دورة عند 80% عمق تفريغ (DOD)، ودرجة حرارة 25°C.\n\nتوافق في الاتصال: CAN و RS485.\n\nهيكل أنيق ومتين يناسب أنظمة الطاقة الحديثة.\n\nمثالي لأنظمة الطاقة الشمسية السكنية، المحطات المتنقلة، واحتياجات الطاقة الاحتياطية.\n\nالاستخدامات المثالية:\n\nأنظمة تخزين الطاقة الشمسية السكنية (ESS).\n\nأنظمة الاحتياطي التجارية.\n\nمحطات طاقة خارج الشبكة (Off-grid).\n\nأنظمة الرفوف النمطية وإعدادات العاكسات الهجينة.",
+      "en": "Flexible, compact and easy to install: this LP1600 version offers three adaptable installation options: wall-mounted, stacked (up to 5 units) or rack-mounted. Ideal for homes, telecom setups and light commercial energy storage, it lets users optimize space without compromising performance.\n\n3-in-1 design: wall, stack or rack mounting.\n\nModular: up to 40 units in parallel.\n\nMax output power: from 2.5 kW to 5 kW.\n\nSmart BMS with Wi-Fi and a built-in LCD screen.\n\nLong life: more than 6000 cycles at 80% depth of discharge (DOD) and 25°C.\n\nCommunication compatibility: CAN and RS485.\n\nSleek, durable enclosure suited to modern energy systems.\n\nIdeal for residential solar systems, mobile stations and backup power needs.\n\nIdeal uses:\n\nResidential solar energy storage systems (ESS).\n\nCommercial backup systems.\n\nOff-grid power stations.\n\nModular rack systems and hybrid inverter setups."
+    },
+    "highlights": [
+      {
+        "title": {
+          "ar": "بطارية ليثيوم",
+          "en": "Lithium battery"
+        },
+        "description": {
+          "ar": "كفاءة عالية",
+          "en": "High efficiency"
+        }
+      },
+      {
+        "title": {
+          "ar": "BMS ذكي",
+          "en": "Smart BMS"
+        },
+        "description": {
+          "ar": "مراقبة عبر WiFi",
+          "en": "Wi-Fi monitoring"
+        }
+      },
+      {
+        "title": {
+          "ar": "عمر طويل",
+          "en": "Long life"
+        },
+        "description": {
+          "ar": "6000 دورة",
+          "en": "6000 cycles"
+        }
+      }
+    ],
+    "specs": [
+      {
+        "key": {
+          "ar": "التصميم",
+          "en": "Design"
+        },
+        "value": {
+          "ar": "3 في 1: تركيب على الحائط، تكديس، رف",
+          "en": "3-in-1: wall, stack, rack"
+        }
+      },
+      {
+        "key": {
+          "ar": "النمطية",
+          "en": "Modularity"
+        },
+        "value": {
+          "ar": "حتى 40 وحدة على التوازي",
+          "en": "Up to 40 units in parallel"
+        }
+      },
+      {
+        "key": {
+          "ar": "قدرة الخرج",
+          "en": "Output power"
+        },
+        "value": {
+          "ar": "من 2.5 كيلوواط إلى 5 كيلوواط",
+          "en": "From 2.5 kW to 5 kW"
+        }
+      },
+      {
+        "key": {
+          "ar": "نظام BMS",
+          "en": "BMS"
+        },
+        "value": {
+          "ar": "ذكي مع WiFi وشاشة LCD",
+          "en": "Smart, with Wi-Fi and LCD screen"
+        }
+      },
+      {
+        "key": {
+          "ar": "العمر الافتراضي",
+          "en": "Service life"
+        },
+        "value": {
+          "ar": "أكثر من 6000 دورة (80% DOD)",
+          "en": "More than 6000 cycles (80% DOD)"
+        }
+      },
+      {
+        "key": {
+          "ar": "توافق الاتصال",
+          "en": "Communication compatibility"
+        },
+        "value": {
+          "ar": "CAN و RS485",
+          "en": "CAN and RS485"
+        }
+      }
+    ],
+    "energy": {
+      "batteryVoltage": 48
+    },
+    "priceMode": "ask_price",
+    "availability": "available",
+    "basePrice": null,
+    "compareAtPrice": null,
+    "internalPrice": null,
+    "warrantyMonths": 60,
+    "warrantyTerms": null,
+    "faq": [
+      {
+        "question": {
+          "ar": "هل توفر إنفنيت أنظمة طاقة شمسية متكاملة؟",
+          "en": "Does Infinite provide complete solar energy systems?"
+        },
+        "answer": {
+          "ar": "نعم، نوفر حلولاً وأنظمة طاقة شمسية يتم اختيار مكوناتها وفق احتياجات العميل وطبيعة الأحمال.",
+          "en": "Yes. We provide solar energy solutions and systems whose components are chosen according to each customer's needs and the nature of their loads."
+        }
+      },
+      {
+        "question": {
+          "ar": "كيف أعرف حجم منظومة الطاقة الشمسية التي أحتاجها؟",
+          "en": "How do I know what size solar system I need?"
+        },
+        "answer": {
+          "ar": "يتم تحديد حجم المنظومة بناءً على الأحمال، معدل الاستهلاك، ساعات التشغيل، الطاقة المطلوبة، والمساحة المتاحة للألواح.",
+          "en": "System size is determined by the loads, consumption, operating hours, required energy and the space available for panels."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل توفرون معاينة ودراسة للموقع؟",
+          "en": "Do you offer site surveys and studies?"
+        },
+        "answer": {
+          "ar": "نعم، تتوفر المعاينة والدراسة الفنية للمشاريع والأنظمة التي تحتاج إلى تقييم ميداني.",
+          "en": "Yes. Technical site surveys and studies are available for projects and systems that need an on-site assessment."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل يمكن توسعة المنظومة الشمسية مستقبلاً؟",
+          "en": "Can the solar system be expanded later?"
+        },
+        "answer": {
+          "ar": "يمكن ذلك في بعض الأنظمة، ويعتمد على تصميم المنظومة وقدرة الإنفرتر والبطاريات والمساحة المتاحة.",
+          "en": "It is possible with some systems; it depends on the system design, the inverter and battery capacity, and the available space."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل توفرون تركيب وصيانة أنظمة الطاقة الشمسية؟",
+          "en": "Do you install and maintain solar systems?"
+        },
+        "answer": {
+          "ar": "تتوفر خدمات التركيب والدعم والصيانة بحسب نوع المشروع والمنظومة والخدمات المتفق عليها.",
+          "en": "Installation, support and maintenance are available depending on the project, the system and the agreed services."
+        }
+      }
+    ],
+    "images": [
+      "data/source-products/images/must-300-48/01.jpg"
+    ],
+    "video": null,
+    "legacyPath": "/products/must-300-48",
+    "reviewNotes": [],
+    "translationStatus": "machine"
+  },
+  {
+    "slug": "jinko-725",
+    "sku": "X26",
+    "category": "panels",
+    "brand": "Jinko",
+    "name": {
+      "ar": "لوح طاقة شمسية Jinko 725W",
+      "en": "Jinko 725W Solar Panel"
+    },
+    "description": {
+      "ar": "القدرة الاسمية: 725 واط\nنوع الخلية: TOPCon من النوع n\nعدد الخلايا: 132 خلية\nكفاءة الوحدة: عالية جداً (23.34%)\nتفاوت القدرة: من 0 إلى 3%\nمعامل درجة الحرارة: -0.29%/°C\nجهد النظام: 1500 فولت\nثنائي الوجه: نعم\nهيكل الوحدة: زجاج/زجاج\nحمولة الثلج: 5400 باسكال\nحمولة الرياح: 2400 باسكال",
+      "en": "Rated power: 725 W\nCell type: n-type TOPCon\nNumber of cells: 132\nModule efficiency: very high (23.34%)\nPower tolerance: 0 to 3%\nTemperature coefficient: -0.29%/°C\nSystem voltage: 1500 V\nBifacial: yes\nModule construction: glass/glass\nSnow load: 5400 Pa\nWind load: 2400 Pa"
+    },
+    "highlights": [
+      {
+        "title": {
+          "ar": "قدرة عالية",
+          "en": "High power"
+        },
+        "description": {
+          "ar": "725 واط",
+          "en": "725 W"
+        }
+      },
+      {
+        "title": {
+          "ar": "كفاءة عالية",
+          "en": "High efficiency"
+        },
+        "description": {
+          "ar": "23.34%",
+          "en": "23.34%"
+        }
+      },
+      {
+        "title": {
+          "ar": "ثنائي الوجه",
+          "en": "Bifacial"
+        },
+        "description": {
+          "ar": "إنتاجية أكبر",
+          "en": "Higher yield"
+        }
+      }
+    ],
+    "specs": [
+      {
+        "key": {
+          "ar": "القدرة الاسمية",
+          "en": "Rated power"
+        },
+        "value": {
+          "ar": "725 واط",
+          "en": "725 W"
+        }
+      },
+      {
+        "key": {
+          "ar": "نوع الخلية",
+          "en": "Cell type"
+        },
+        "value": {
+          "ar": "TOPCon من النوع n",
+          "en": "n-type TOPCon"
+        }
+      },
+      {
+        "key": {
+          "ar": "عدد الخلايا",
+          "en": "Number of cells"
+        },
+        "value": {
+          "ar": "132 خلية",
+          "en": "132 cells"
+        }
+      },
+      {
+        "key": {
+          "ar": "نسبة الكفاءة",
+          "en": "Efficiency"
+        },
+        "value": {
+          "ar": "23.34%",
+          "en": "23.34%"
+        }
+      },
+      {
+        "key": {
+          "ar": "جهد النظام",
+          "en": "System voltage"
+        },
+        "value": {
+          "ar": "1500 فولت",
+          "en": "1500 V"
+        }
+      },
+      {
+        "key": {
+          "ar": "الطول",
+          "en": "Length"
+        },
+        "value": {
+          "ar": "2384 مم",
+          "en": "2384 mm"
+        }
+      },
+      {
+        "key": {
+          "ar": "العرض",
+          "en": "Width"
+        },
+        "value": {
+          "ar": "1303 مم",
+          "en": "1303 mm"
+        }
+      },
+      {
+        "key": {
+          "ar": "سماكة الإطار",
+          "en": "Frame thickness"
+        },
+        "value": {
+          "ar": "33 مم",
+          "en": "33 mm"
+        }
+      },
+      {
+        "key": {
+          "ar": "الوزن",
+          "en": "Weight"
+        },
+        "value": {
+          "ar": "37.5 كجم",
+          "en": "37.5 kg"
+        }
+      },
+      {
+        "key": {
+          "ar": "ثنائي الوجه",
+          "en": "Bifacial"
+        },
+        "value": {
+          "ar": "نعم",
+          "en": "Yes"
+        }
+      }
+    ],
+    "energy": {
+      "panelW": 725
+    },
+    "priceMode": "ask_price",
+    "availability": "available",
+    "basePrice": null,
+    "compareAtPrice": null,
+    "internalPrice": null,
+    "warrantyMonths": null,
+    "warrantyTerms": null,
+    "faq": [
+      {
+        "question": {
+          "ar": "هل توفر إنفنيت أنظمة طاقة شمسية متكاملة؟",
+          "en": "Does Infinite provide complete solar energy systems?"
+        },
+        "answer": {
+          "ar": "نعم، نوفر حلولاً وأنظمة طاقة شمسية يتم اختيار مكوناتها وفق احتياجات العميل وطبيعة الأحمال.",
+          "en": "Yes. We provide solar energy solutions and systems whose components are chosen according to each customer's needs and the nature of their loads."
+        }
+      },
+      {
+        "question": {
+          "ar": "كيف أعرف حجم منظومة الطاقة الشمسية التي أحتاجها؟",
+          "en": "How do I know what size solar system I need?"
+        },
+        "answer": {
+          "ar": "يتم تحديد حجم المنظومة بناءً على الأحمال، معدل الاستهلاك، ساعات التشغيل، الطاقة المطلوبة، والمساحة المتاحة للألواح.",
+          "en": "System size is determined by the loads, consumption, operating hours, required energy and the space available for panels."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل توفرون معاينة ودراسة للموقع؟",
+          "en": "Do you offer site surveys and studies?"
+        },
+        "answer": {
+          "ar": "نعم، تتوفر المعاينة والدراسة الفنية للمشاريع والأنظمة التي تحتاج إلى تقييم ميداني.",
+          "en": "Yes. Technical site surveys and studies are available for projects and systems that need an on-site assessment."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل يمكن توسعة المنظومة الشمسية مستقبلاً؟",
+          "en": "Can the solar system be expanded later?"
+        },
+        "answer": {
+          "ar": "يمكن ذلك في بعض الأنظمة، ويعتمد على تصميم المنظومة وقدرة الإنفرتر والبطاريات والمساحة المتاحة.",
+          "en": "It is possible with some systems; it depends on the system design, the inverter and battery capacity, and the available space."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل توفرون تركيب وصيانة أنظمة الطاقة الشمسية؟",
+          "en": "Do you install and maintain solar systems?"
+        },
+        "answer": {
+          "ar": "تتوفر خدمات التركيب والدعم والصيانة بحسب نوع المشروع والمنظومة والخدمات المتفق عليها.",
+          "en": "Installation, support and maintenance are available depending on the project, the system and the agreed services."
+        }
+      }
+    ],
+    "images": [
+      "data/source-products/images/jinko-725/01.webp",
+      "data/source-products/images/jinko-725/02.webp"
+    ],
+    "video": null,
+    "legacyPath": "/products/jinko-725",
+    "reviewNotes": [
+      "Warranty \"غير محدد\" has no duration; owner must set it."
+    ],
+    "translationStatus": "machine"
+  },
+  {
+    "slug": "longi-himo-x10-650",
+    "sku": "X27",
+    "category": "panels",
+    "brand": "Longi",
+    "name": {
+      "ar": "لوح طاقة شمسية Longi Himo X10 650W",
+      "en": "Longi Hi-MO X10 650W Solar Panel"
+    },
+    "description": {
+      "ar": "تُعدّ وحدة LONGi Hi-MO X10 منتجاً راقياً يعتمد على تقنية الخلايا الثورية HPBC 2.0، وتتفوق في أداء توليد الطاقة، والموثوقية، والعوائد التي تعود على العميل.\n\nما هي تقنية HPBC 2.0؟\nHPBC 2.0 هي اختصار للجيل الثاني من تقنية خلايا Hybrid Passivation Back Contact، التي طورتها LONGi.\nتتميز بغياب الخطوط الشبكية على الوجه الأمامي للخلية، وتحسين شامل في الرقائق والطبقات العازلة وتقنيات التصنيع.\n\nالإنجازات التقنية:\n- كفاءة إنتاج ضخم تجاوزت 26.6%\n- رقائق سيليكون عالية الجودة (TaiRay)\n- تخميل هجين ثنائي القطب\n- هيكل 0BB (بدون مجاميع) يقلل مسافة نقل التيار ويرفع قدرة الوحدة",
+      "en": "The LONGi Hi-MO X10 is a premium module based on the revolutionary HPBC 2.0 cell technology, excelling in power generation, reliability and customer returns.\n\nWhat is HPBC 2.0?\nHPBC 2.0 is the second generation of LONGi's Hybrid Passivation Back Contact cell technology.\nIt has no grid lines on the front of the cell, with comprehensive improvements to wafers, passivation layers and manufacturing processes.\n\nTechnical achievements:\n- Mass-production efficiency above 26.6%\n- High-quality silicon wafers (TaiRay)\n- Bipolar hybrid passivation\n- 0BB (zero busbar) structure that shortens the current path and raises module power"
+    },
+    "highlights": [
+      {
+        "title": {
+          "ar": "تقنية HPBC 2.0",
+          "en": "HPBC 2.0 technology"
+        },
+        "description": {
+          "ar": "كفاءة فائقة",
+          "en": "Superior efficiency"
+        }
+      },
+      {
+        "title": {
+          "ar": "بدون خطوط شبكية",
+          "en": "No grid lines"
+        },
+        "description": {
+          "ar": "امتصاص أفضل للضوء",
+          "en": "Better light absorption"
+        }
+      },
+      {
+        "title": {
+          "ar": "موثوقية عالية",
+          "en": "High reliability"
+        },
+        "description": {
+          "ar": "عمر طويل",
+          "en": "Long life"
+        }
+      }
+    ],
+    "specs": [
+      {
+        "key": {
+          "ar": "التقنية",
+          "en": "Technology"
+        },
+        "value": {
+          "ar": "HPBC 2.0",
+          "en": "HPBC 2.0"
+        }
+      },
+      {
+        "key": {
+          "ar": "نوع الخلية",
+          "en": "Cell type"
+        },
+        "value": {
+          "ar": "BC ثنائية الوجه",
+          "en": "Bifacial BC"
+        }
+      },
+      {
+        "key": {
+          "ar": "كفاءة الخلية",
+          "en": "Cell efficiency"
+        },
+        "value": {
+          "ar": "أعلى من 26.6%",
+          "en": "Above 26.6%"
+        }
+      },
+      {
+        "key": {
+          "ar": "القدرة",
+          "en": "Power"
+        },
+        "value": {
+          "ar": "650 واط (تقديرية)",
+          "en": "650 W (estimated)"
+        }
+      },
+      {
+        "key": {
+          "ar": "الهيكل",
+          "en": "Frame"
+        },
+        "value": {
+          "ar": "0BB",
+          "en": "0BB"
+        }
+      }
+    ],
+    "energy": {
+      "panelW": 650
+    },
+    "priceMode": "ask_price",
+    "availability": "available",
+    "basePrice": null,
+    "compareAtPrice": null,
+    "internalPrice": null,
+    "warrantyMonths": null,
+    "warrantyTerms": null,
+    "faq": [
+      {
+        "question": {
+          "ar": "هل توفر إنفنيت أنظمة طاقة شمسية متكاملة؟",
+          "en": "Does Infinite provide complete solar energy systems?"
+        },
+        "answer": {
+          "ar": "نعم، نوفر حلولاً وأنظمة طاقة شمسية يتم اختيار مكوناتها وفق احتياجات العميل وطبيعة الأحمال.",
+          "en": "Yes. We provide solar energy solutions and systems whose components are chosen according to each customer's needs and the nature of their loads."
+        }
+      },
+      {
+        "question": {
+          "ar": "كيف أعرف حجم منظومة الطاقة الشمسية التي أحتاجها؟",
+          "en": "How do I know what size solar system I need?"
+        },
+        "answer": {
+          "ar": "يتم تحديد حجم المنظومة بناءً على الأحمال، معدل الاستهلاك، ساعات التشغيل، الطاقة المطلوبة، والمساحة المتاحة للألواح.",
+          "en": "System size is determined by the loads, consumption, operating hours, required energy and the space available for panels."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل توفرون معاينة ودراسة للموقع؟",
+          "en": "Do you offer site surveys and studies?"
+        },
+        "answer": {
+          "ar": "نعم، تتوفر المعاينة والدراسة الفنية للمشاريع والأنظمة التي تحتاج إلى تقييم ميداني.",
+          "en": "Yes. Technical site surveys and studies are available for projects and systems that need an on-site assessment."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل يمكن توسعة المنظومة الشمسية مستقبلاً؟",
+          "en": "Can the solar system be expanded later?"
+        },
+        "answer": {
+          "ar": "يمكن ذلك في بعض الأنظمة، ويعتمد على تصميم المنظومة وقدرة الإنفرتر والبطاريات والمساحة المتاحة.",
+          "en": "It is possible with some systems; it depends on the system design, the inverter and battery capacity, and the available space."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل توفرون تركيب وصيانة أنظمة الطاقة الشمسية؟",
+          "en": "Do you install and maintain solar systems?"
+        },
+        "answer": {
+          "ar": "تتوفر خدمات التركيب والدعم والصيانة بحسب نوع المشروع والمنظومة والخدمات المتفق عليها.",
+          "en": "Installation, support and maintenance are available depending on the project, the system and the agreed services."
+        }
+      }
+    ],
+    "images": [
+      "data/source-products/images/longi-himo-x10-650/01.webp",
+      "data/source-products/images/longi-himo-x10-650/02.webp"
+    ],
+    "video": null,
+    "legacyPath": "/products/longi-himo-x10-650",
+    "reviewNotes": [
+      "Warranty \"غير محدد\" has no duration; owner must set it."
+    ],
+    "translationStatus": "machine"
+  },
+  {
+    "slug": "trina-710",
+    "sku": "X28",
+    "category": "panels",
+    "brand": "Trina",
+    "name": {
+      "ar": "لوح طاقة شمسية Trina 710W",
+      "en": "Trina 710W Solar Panel"
+    },
+    "description": {
+      "ar": "القدرة الاسمية: 710 واط\nنوع الخلية: TOPCon من النوع n\nعدد الخلايا: 132 خلية\nنسبة الكفاءة: 22.86%\nتفاوت القدرة: 0 - 5 واط\nمعامل درجة الحرارة: -0.29%/°C\nجهد النظام: 1500 فولت\nثنائي الوجه: نعم\nهيكل الوحدة: زجاج/زجاج\nحمولة الثلج: 5400 باسكال\nحمولة الرياح: 2400 باسكال",
+      "en": "Rated power: 710 W\nCell type: n-type TOPCon\nNumber of cells: 132\nEfficiency: 22.86%\nPower tolerance: 0 to 5 W\nTemperature coefficient: -0.29%/°C\nSystem voltage: 1500 V\nBifacial: yes\nModule construction: glass/glass\nSnow load: 5400 Pa\nWind load: 2400 Pa"
+    },
+    "highlights": [
+      {
+        "title": {
+          "ar": "قدرة عالية",
+          "en": "High power"
+        },
+        "description": {
+          "ar": "710 واط",
+          "en": "710 W"
+        }
+      },
+      {
+        "title": {
+          "ar": "كفاءة عالية",
+          "en": "High efficiency"
+        },
+        "description": {
+          "ar": "22.86%",
+          "en": "22.86%"
+        }
+      },
+      {
+        "title": {
+          "ar": "ثنائي الوجه",
+          "en": "Bifacial"
+        },
+        "description": {
+          "ar": "إنتاجية أكبر",
+          "en": "Higher yield"
+        }
+      }
+    ],
+    "specs": [
+      {
+        "key": {
+          "ar": "القدرة الاسمية",
+          "en": "Rated power"
+        },
+        "value": {
+          "ar": "710 واط",
+          "en": "710 W"
+        }
+      },
+      {
+        "key": {
+          "ar": "نوع الخلية",
+          "en": "Cell type"
+        },
+        "value": {
+          "ar": "TOPCon من النوع n",
+          "en": "n-type TOPCon"
+        }
+      },
+      {
+        "key": {
+          "ar": "عدد الخلايا",
+          "en": "Number of cells"
+        },
+        "value": {
+          "ar": "132 خلية",
+          "en": "132 cells"
+        }
+      },
+      {
+        "key": {
+          "ar": "نسبة الكفاءة",
+          "en": "Efficiency"
+        },
+        "value": {
+          "ar": "22.86%",
+          "en": "22.86%"
+        }
+      },
+      {
+        "key": {
+          "ar": "جهد النظام",
+          "en": "System voltage"
+        },
+        "value": {
+          "ar": "1500 فولت",
+          "en": "1500 V"
+        }
+      },
+      {
+        "key": {
+          "ar": "الطول",
+          "en": "Length"
+        },
+        "value": {
+          "ar": "2384 مم",
+          "en": "2384 mm"
+        }
+      },
+      {
+        "key": {
+          "ar": "العرض",
+          "en": "Width"
+        },
+        "value": {
+          "ar": "1303 مم",
+          "en": "1303 mm"
+        }
+      },
+      {
+        "key": {
+          "ar": "سماكة الإطار",
+          "en": "Frame thickness"
+        },
+        "value": {
+          "ar": "33 مم",
+          "en": "33 mm"
+        }
+      },
+      {
+        "key": {
+          "ar": "الوزن",
+          "en": "Weight"
+        },
+        "value": {
+          "ar": "38.3 كجم",
+          "en": "38.3 kg"
+        }
+      },
+      {
+        "key": {
+          "ar": "ثنائي الوجه",
+          "en": "Bifacial"
+        },
+        "value": {
+          "ar": "نعم",
+          "en": "Yes"
+        }
+      }
+    ],
+    "energy": {
+      "panelW": 710
+    },
+    "priceMode": "ask_price",
+    "availability": "available",
+    "basePrice": null,
+    "compareAtPrice": null,
+    "internalPrice": null,
+    "warrantyMonths": null,
+    "warrantyTerms": null,
+    "faq": [
+      {
+        "question": {
+          "ar": "هل توفر إنفنيت أنظمة طاقة شمسية متكاملة؟",
+          "en": "Does Infinite provide complete solar energy systems?"
+        },
+        "answer": {
+          "ar": "نعم، نوفر حلولاً وأنظمة طاقة شمسية يتم اختيار مكوناتها وفق احتياجات العميل وطبيعة الأحمال.",
+          "en": "Yes. We provide solar energy solutions and systems whose components are chosen according to each customer's needs and the nature of their loads."
+        }
+      },
+      {
+        "question": {
+          "ar": "كيف أعرف حجم منظومة الطاقة الشمسية التي أحتاجها؟",
+          "en": "How do I know what size solar system I need?"
+        },
+        "answer": {
+          "ar": "يتم تحديد حجم المنظومة بناءً على الأحمال، معدل الاستهلاك، ساعات التشغيل، الطاقة المطلوبة، والمساحة المتاحة للألواح.",
+          "en": "System size is determined by the loads, consumption, operating hours, required energy and the space available for panels."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل توفرون معاينة ودراسة للموقع؟",
+          "en": "Do you offer site surveys and studies?"
+        },
+        "answer": {
+          "ar": "نعم، تتوفر المعاينة والدراسة الفنية للمشاريع والأنظمة التي تحتاج إلى تقييم ميداني.",
+          "en": "Yes. Technical site surveys and studies are available for projects and systems that need an on-site assessment."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل يمكن توسعة المنظومة الشمسية مستقبلاً؟",
+          "en": "Can the solar system be expanded later?"
+        },
+        "answer": {
+          "ar": "يمكن ذلك في بعض الأنظمة، ويعتمد على تصميم المنظومة وقدرة الإنفرتر والبطاريات والمساحة المتاحة.",
+          "en": "It is possible with some systems; it depends on the system design, the inverter and battery capacity, and the available space."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل توفرون تركيب وصيانة أنظمة الطاقة الشمسية؟",
+          "en": "Do you install and maintain solar systems?"
+        },
+        "answer": {
+          "ar": "تتوفر خدمات التركيب والدعم والصيانة بحسب نوع المشروع والمنظومة والخدمات المتفق عليها.",
+          "en": "Installation, support and maintenance are available depending on the project, the system and the agreed services."
+        }
+      }
+    ],
+    "images": [
+      "data/source-products/images/trina-710/01.webp",
+      "data/source-products/images/trina-710/02.webp"
+    ],
+    "video": null,
+    "legacyPath": "/products/trina-710",
+    "reviewNotes": [
+      "Warranty \"غير محدد\" has no duration; owner must set it."
+    ],
+    "translationStatus": "machine"
+  },
+  {
+    "slug": "risen-700",
+    "sku": "X29",
+    "category": "panels",
+    "brand": "Risen",
+    "name": {
+      "ar": "لوح طاقة شمسية Risen 700W",
+      "en": "Risen 700W Solar Panel"
+    },
+    "description": {
+      "ar": "تُعد شركة Risen Energy مورداً عالمياً رائداً في مجال توفير الوحدات الكهروضوئية عالية الجودة، وتتميز بتقنياتها المبتكرة وأدائها المتميز.\nتقدم وحدات متطورة من نوع مونو-PERC وخلايا ثنائية الوجه (Bifacial)، صُممت لتحقيق أعلى إنتاجية ممكنة في التطبيقات السكنية والتجارية والصناعية.\nتلتزم الشركة بعمليات إنتاج مستدامة وبحث مستمر، وتقدم تشكيلة واسعة من الوحدات المعترف بها عالمياً لأدائها العالي وفعاليتها من حيث التكلفة.",
+      "en": "Risen Energy is a leading global supplier of high-quality photovoltaic modules, known for innovative technology and outstanding performance.\nIt offers advanced mono-PERC modules and bifacial cells designed for the highest possible yield in residential, commercial and industrial applications.\nThe company is committed to sustainable production and continuous research, and offers a wide range of modules recognized worldwide for high performance and cost-effectiveness."
+    },
+    "highlights": [
+      {
+        "title": {
+          "ar": "جودة عالية",
+          "en": "High quality"
+        },
+        "description": {
+          "ar": "أداء متميز",
+          "en": "Outstanding performance"
+        }
+      },
+      {
+        "title": {
+          "ar": "ثنائي الوجه",
+          "en": "Bifacial"
+        },
+        "description": {
+          "ar": "إنتاجية أكبر",
+          "en": "Higher yield"
+        }
+      },
+      {
+        "title": {
+          "ar": "كفاءة عالية",
+          "en": "High efficiency"
+        },
+        "description": {
+          "ar": "فعالية من حيث التكلفة",
+          "en": "Cost-effective"
+        }
+      }
+    ],
+    "specs": [
+      {
+        "key": {
+          "ar": "النوع",
+          "en": "Type"
+        },
+        "value": {
+          "ar": "مونو-PERC ثنائي الوجه",
+          "en": "Bifacial mono-PERC"
+        }
+      },
+      {
+        "key": {
+          "ar": "القدرة",
+          "en": "Power"
+        },
+        "value": {
+          "ar": "700 واط",
+          "en": "700 W"
+        }
+      },
+      {
+        "key": {
+          "ar": "التطبيقات",
+          "en": "Applications"
+        },
+        "value": {
+          "ar": "سكني، تجاري، صناعي",
+          "en": "Residential, commercial, industrial"
+        }
+      }
+    ],
+    "energy": {
+      "panelW": 700
+    },
+    "priceMode": "ask_price",
+    "availability": "available",
+    "basePrice": null,
+    "compareAtPrice": null,
+    "internalPrice": null,
+    "warrantyMonths": null,
+    "warrantyTerms": null,
+    "faq": [
+      {
+        "question": {
+          "ar": "هل توفر إنفنيت أنظمة طاقة شمسية متكاملة؟",
+          "en": "Does Infinite provide complete solar energy systems?"
+        },
+        "answer": {
+          "ar": "نعم، نوفر حلولاً وأنظمة طاقة شمسية يتم اختيار مكوناتها وفق احتياجات العميل وطبيعة الأحمال.",
+          "en": "Yes. We provide solar energy solutions and systems whose components are chosen according to each customer's needs and the nature of their loads."
+        }
+      },
+      {
+        "question": {
+          "ar": "كيف أعرف حجم منظومة الطاقة الشمسية التي أحتاجها؟",
+          "en": "How do I know what size solar system I need?"
+        },
+        "answer": {
+          "ar": "يتم تحديد حجم المنظومة بناءً على الأحمال، معدل الاستهلاك، ساعات التشغيل، الطاقة المطلوبة، والمساحة المتاحة للألواح.",
+          "en": "System size is determined by the loads, consumption, operating hours, required energy and the space available for panels."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل توفرون معاينة ودراسة للموقع؟",
+          "en": "Do you offer site surveys and studies?"
+        },
+        "answer": {
+          "ar": "نعم، تتوفر المعاينة والدراسة الفنية للمشاريع والأنظمة التي تحتاج إلى تقييم ميداني.",
+          "en": "Yes. Technical site surveys and studies are available for projects and systems that need an on-site assessment."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل يمكن توسعة المنظومة الشمسية مستقبلاً؟",
+          "en": "Can the solar system be expanded later?"
+        },
+        "answer": {
+          "ar": "يمكن ذلك في بعض الأنظمة، ويعتمد على تصميم المنظومة وقدرة الإنفرتر والبطاريات والمساحة المتاحة.",
+          "en": "It is possible with some systems; it depends on the system design, the inverter and battery capacity, and the available space."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل توفرون تركيب وصيانة أنظمة الطاقة الشمسية؟",
+          "en": "Do you install and maintain solar systems?"
+        },
+        "answer": {
+          "ar": "تتوفر خدمات التركيب والدعم والصيانة بحسب نوع المشروع والمنظومة والخدمات المتفق عليها.",
+          "en": "Installation, support and maintenance are available depending on the project, the system and the agreed services."
+        }
+      }
+    ],
+    "images": [
+      "data/source-products/images/risen-700/01.webp",
+      "data/source-products/images/risen-700/02.webp"
+    ],
+    "video": null,
+    "legacyPath": "/products/risen-700",
+    "reviewNotes": [
+      "Warranty \"غير محدد\" has no duration; owner must set it."
+    ],
+    "translationStatus": "machine"
+  },
+  {
+    "slug": "ac-2",
+    "sku": "X2",
+    "category": "ac",
+    "brand": "Infinite",
+    "name": {
+      "ar": "مكيف طن ونصف",
+      "en": "1.5-Ton Air Conditioner"
+    },
+    "description": {
+      "ar": "18000 BTU, بواري نحاس, رادياتور نحاس, شاشة ديجيتال, تحكم وايفاي, 4 مراحل تحكم أمبير, توزيع هواء 360 درجة, ضاغط T1, غاز 410",
+      "en": "18000 BTU, copper pipes, copper radiator, digital display, Wi-Fi control, 4-step amp control, 360° air distribution, T1 compressor, R410 refrigerant"
+    },
+    "highlights": [
+      {
+        "title": {
+          "ar": "تحكم ذكي",
+          "en": "Smart control"
+        },
+        "description": {
+          "ar": "عبر التطبيق",
+          "en": "Via the app"
+        }
+      },
+      {
+        "title": {
+          "ar": "تبريد سريع",
+          "en": "Fast cooling"
+        },
+        "description": {
+          "ar": "توزيع مثالي للهواء",
+          "en": "Ideal air distribution"
+        }
+      },
+      {
+        "title": {
+          "ar": "تشغيل هادئ",
+          "en": "Quiet operation"
+        },
+        "description": {
+          "ar": "راحة أكبر",
+          "en": "More comfort"
+        }
+      }
+    ],
+    "specs": [
+      {
+        "key": {
+          "ar": "اللون",
+          "en": "Color"
+        },
+        "value": {
+          "ar": "أبيض",
+          "en": "White"
+        }
+      },
+      {
+        "key": {
+          "ar": "استهلاك الطاقة",
+          "en": "Power consumption"
+        },
+        "value": {
+          "ar": "موفر للطاقة",
+          "en": "Energy saving"
+        }
+      }
+    ],
+    "energy": {},
+    "priceMode": "visible",
+    "availability": "available",
+    "basePrice": "450",
+    "compareAtPrice": null,
+    "internalPrice": null,
+    "warrantyMonths": 24,
+    "warrantyTerms": null,
+    "faq": [
+      {
+        "question": {
+          "ar": "كيف أختار قدرة المكيف المناسبة لغرفتي؟",
+          "en": "How do I choose the right AC capacity for my room?"
+        },
+        "answer": {
+          "ar": "تعتمد القدرة المناسبة للمكيف بشكل أساسي على مساحة الغرفة وارتفاعها، مستوى العزل، مدى تعرضها لأشعة الشمس المباشرة، بالإضافة إلى عدد الأشخاص والأجهزة الموجودة فيها.",
+          "en": "The right AC capacity depends mainly on the room's area and height, its insulation, its exposure to direct sunlight, and the number of people and devices in it."
+        }
+      },
+      {
+        "question": {
+          "ar": "ما هو الفرق بين المكيف الذي يعمل بتقنية \"الانفرتر\" (Inverter) والمكيف التقليدي؟",
+          "en": "What is the difference between an inverter AC and a conventional AC?"
+        },
+        "answer": {
+          "ar": "المكيف التقليدي: يفصل ويعمل بشكل متكرر للوصول إلى درجة الحرارة المطلوبة، مما يستهلك طاقة أكبر ويسبب تفاوتاً في برودة الغرفة. مكيف الانفرتر: يتيح للكمبريسور ضبط سرعته باستمرار دون الحاجة للإيقاف التام، مما يؤدي إلى توفير استهلاك الكهرباء، تقليل الضجيج، والحفاظ على درجة حرارة ثابتة ومستقرة طوال الوقت.",
+          "en": "Conventional AC: it switches off and on repeatedly to reach the set temperature, which uses more power and makes the room temperature uneven. Inverter AC: the compressor adjusts its speed continuously without stopping, which saves electricity, reduces noise and keeps the temperature steady all the time."
+        }
+      },
+      {
+        "question": {
+          "ar": "كيف تعمل خاصية التحكم بالأمبير (التحكم بقدرة استهلاك الطاقة) في المكيف؟",
+          "en": "How does the AC's amp control (power draw control) work?"
+        },
+        "answer": {
+          "ar": "تتيح لك هذه الميزة التحكم بقدرة استهلاك التيار الكهربائي (الأمبير) على أربع مراحل مختلفة، مما يمنحك مرونة عالية في إدارة استهلاك الطاقة وتقليل الأحمال الكهربائية بحسب حاجتك.",
+          "en": "This feature lets you limit the AC's current draw (amps) in four steps, giving you flexibility in managing power use and reducing electrical load as needed."
+        }
+      },
+      {
+        "question": {
+          "ar": "كيف أتأكد من كفاءة استهلاك الطاقة للمكيف قبل الشراء؟",
+          "en": "How can I check an AC's energy efficiency before buying?"
+        },
+        "answer": {
+          "ar": "يجب مراجعة بطاقة كفاءة الطاقة الملصقة على المكيف؛ فكلما زاد عدد النجوم أو اقترب التقييم من الفئات العليا (مثل الفئة A)، كان المكيف أكثر توفيراً للكهرباء وأقل تكلفة في الفواتير الشهرية.",
+          "en": "Check the energy label on the AC: the more stars, or the closer the rating is to the top classes (such as A), the less electricity it uses and the lower your monthly bills."
+        }
+      },
+      {
+        "question": {
+          "ar": "ما هي تفاصيل الكفالة، وهل تتوفر قطع التبديل للمكيفات؟",
+          "en": "What does the AC warranty cover, and are spare parts available?"
+        },
+        "answer": {
+          "ar": "يأتي المكيف مع كفالة شاملة وموثوقة تغطي القطع الرئيسية وعيوب التصنيع، مع توفر جميع قطع التبديل الأصلية وضمان خدمات الصيانة لضمان استمرارية عمل الجهاز بأعلى كفاءة.",
+          "en": "The AC comes with a reliable comprehensive warranty covering the main parts and manufacturing defects, with all original spare parts and maintenance services available to keep it running at top efficiency."
+        }
+      }
+    ],
+    "images": [
+      "data/source-products/images/ac-2/01.jpg",
+      "data/source-products/images/ac-2/02.png",
+      "data/source-products/images/ac-2/03.jpg",
+      "data/source-products/images/ac-2/04.jpg",
+      "data/source-products/images/ac-2/05.jpg"
+    ],
+    "video": "data/source-products/videos/ac.mp4",
+    "legacyPath": "/products/ac-2",
+    "reviewNotes": [],
+    "translationStatus": "machine"
+  },
+  {
+    "slug": "ac-1",
+    "sku": "X3",
+    "category": "ac",
+    "brand": "Infinite",
+    "name": {
+      "ar": "مكيف طن",
+      "en": "1-Ton Air Conditioner"
+    },
+    "description": {
+      "ar": "12000 BTU, بواري نحاس, رادياتور نحاس, شاشة ديجيتال, تحكم وايفاي, 4 مراحل تحكم أمبير, توزيع هواء 360 درجة, ضاغط T1, غاز 410",
+      "en": "12000 BTU, copper pipes, copper radiator, digital display, Wi-Fi control, 4-step amp control, 360° air distribution, T1 compressor, R410 refrigerant"
+    },
+    "highlights": [
+      {
+        "title": {
+          "ar": "تحكم ذكي",
+          "en": "Smart control"
+        },
+        "description": {
+          "ar": "عبر التطبيق",
+          "en": "Via the app"
+        }
+      },
+      {
+        "title": {
+          "ar": "تبريد سريع",
+          "en": "Fast cooling"
+        },
+        "description": {
+          "ar": "توزيع مثالي للهواء",
+          "en": "Ideal air distribution"
+        }
+      },
+      {
+        "title": {
+          "ar": "تشغيل هادئ",
+          "en": "Quiet operation"
+        },
+        "description": {
+          "ar": "راحة أكبر",
+          "en": "More comfort"
+        }
+      }
+    ],
+    "specs": [
+      {
+        "key": {
+          "ar": "اللون",
+          "en": "Color"
+        },
+        "value": {
+          "ar": "أبيض",
+          "en": "White"
+        }
+      },
+      {
+        "key": {
+          "ar": "استهلاك الطاقة",
+          "en": "Power consumption"
+        },
+        "value": {
+          "ar": "موفر للطاقة",
+          "en": "Energy saving"
+        }
+      }
+    ],
+    "energy": {},
+    "priceMode": "visible",
+    "availability": "available",
+    "basePrice": "350",
+    "compareAtPrice": null,
+    "internalPrice": null,
+    "warrantyMonths": 24,
+    "warrantyTerms": null,
+    "faq": [
+      {
+        "question": {
+          "ar": "كيف أختار قدرة المكيف المناسبة لغرفتي؟",
+          "en": "How do I choose the right AC capacity for my room?"
+        },
+        "answer": {
+          "ar": "تعتمد القدرة المناسبة للمكيف بشكل أساسي على مساحة الغرفة وارتفاعها، مستوى العزل، مدى تعرضها لأشعة الشمس المباشرة، بالإضافة إلى عدد الأشخاص والأجهزة الموجودة فيها.",
+          "en": "The right AC capacity depends mainly on the room's area and height, its insulation, its exposure to direct sunlight, and the number of people and devices in it."
+        }
+      },
+      {
+        "question": {
+          "ar": "ما هو الفرق بين المكيف الذي يعمل بتقنية \"الانفرتر\" (Inverter) والمكيف التقليدي؟",
+          "en": "What is the difference between an inverter AC and a conventional AC?"
+        },
+        "answer": {
+          "ar": "المكيف التقليدي: يفصل ويعمل بشكل متكرر للوصول إلى درجة الحرارة المطلوبة، مما يستهلك طاقة أكبر ويسبب تفاوتاً في برودة الغرفة. مكيف الانفرتر: يتيح للكمبريسور ضبط سرعته باستمرار دون الحاجة للإيقاف التام، مما يؤدي إلى توفير استهلاك الكهرباء، تقليل الضجيج، والحفاظ على درجة حرارة ثابتة ومستقرة طوال الوقت.",
+          "en": "Conventional AC: it switches off and on repeatedly to reach the set temperature, which uses more power and makes the room temperature uneven. Inverter AC: the compressor adjusts its speed continuously without stopping, which saves electricity, reduces noise and keeps the temperature steady all the time."
+        }
+      },
+      {
+        "question": {
+          "ar": "كيف تعمل خاصية التحكم بالأمبير (التحكم بقدرة استهلاك الطاقة) في المكيف؟",
+          "en": "How does the AC's amp control (power draw control) work?"
+        },
+        "answer": {
+          "ar": "تتيح لك هذه الميزة التحكم بقدرة استهلاك التيار الكهربائي (الأمبير) على أربع مراحل مختلفة، مما يمنحك مرونة عالية في إدارة استهلاك الطاقة وتقليل الأحمال الكهربائية بحسب حاجتك.",
+          "en": "This feature lets you limit the AC's current draw (amps) in four steps, giving you flexibility in managing power use and reducing electrical load as needed."
+        }
+      },
+      {
+        "question": {
+          "ar": "كيف أتأكد من كفاءة استهلاك الطاقة للمكيف قبل الشراء؟",
+          "en": "How can I check an AC's energy efficiency before buying?"
+        },
+        "answer": {
+          "ar": "يجب مراجعة بطاقة كفاءة الطاقة الملصقة على المكيف؛ فكلما زاد عدد النجوم أو اقترب التقييم من الفئات العليا (مثل الفئة A)، كان المكيف أكثر توفيراً للكهرباء وأقل تكلفة في الفواتير الشهرية.",
+          "en": "Check the energy label on the AC: the more stars, or the closer the rating is to the top classes (such as A), the less electricity it uses and the lower your monthly bills."
+        }
+      },
+      {
+        "question": {
+          "ar": "ما هي تفاصيل الكفالة، وهل تتوفر قطع التبديل للمكيفات؟",
+          "en": "What does the AC warranty cover, and are spare parts available?"
+        },
+        "answer": {
+          "ar": "يأتي المكيف مع كفالة شاملة وموثوقة تغطي القطع الرئيسية وعيوب التصنيع، مع توفر جميع قطع التبديل الأصلية وضمان خدمات الصيانة لضمان استمرارية عمل الجهاز بأعلى كفاءة.",
+          "en": "The AC comes with a reliable comprehensive warranty covering the main parts and manufacturing defects, with all original spare parts and maintenance services available to keep it running at top efficiency."
+        }
+      }
+    ],
+    "images": [
+      "data/source-products/images/ac-1/01.jpg",
+      "data/source-products/images/ac-1/02.png",
+      "data/source-products/images/ac-1/03.jpg",
+      "data/source-products/images/ac-1/04.jpg",
+      "data/source-products/images/ac-1/05.jpg"
+    ],
+    "video": "data/source-products/videos/ac.mp4",
+    "legacyPath": "/products/ac-1",
+    "reviewNotes": [],
+    "translationStatus": "machine"
+  },
+  {
+    "slug": "fridge",
+    "sku": "X1",
+    "category": "kitchen",
+    "brand": "Infinite",
+    "name": {
+      "ar": "براد انفنيت",
+      "en": "Infinite Refrigerator"
+    },
+    "description": {
+      "ar": "براد 24 قدم, تبريد ثلاثي الأبعاد, توزيع هواء مثالي, مزود بشاشة لفصل البراد عن الفريزر, 4 مراحل, مرحلة تجميد, مرحلة تبريد, مرحلة العطلة الاسبوعية, مرحلة الذكي, رفوف زجاجية بالكامل, درج مخصص لفك التجميد, درج مخصص للخضروات للحفاظ عليها طازجة, محرك بغاز 600, يعمل على نصف أمبير, ضمان شامل لمدة 3 سنوات, القياسات: ارتفاع 180 سم, عرض 75 سم, عمق 70 سم",
+      "en": "24 ft fridge, 3D cooling, ideal air distribution, display to separate fridge and freezer control, 4 modes (freeze, cool, weekend holiday, smart), all-glass shelves, defrost drawer, vegetable drawer to keep produce fresh, R600 refrigerant, runs on half an amp, 3-year comprehensive warranty, dimensions: height 180 cm, width 75 cm, depth 70 cm"
+    },
+    "highlights": [
+      {
+        "title": {
+          "ar": "تصنيف الطاقة",
+          "en": "Energy rating"
+        },
+        "description": {
+          "ar": "A+++",
+          "en": "A+++"
+        }
+      },
+      {
+        "title": {
+          "ar": "تبريد سريع",
+          "en": "Fast cooling"
+        },
+        "description": {
+          "ar": "توزيع مثالي للهواء",
+          "en": "Ideal air distribution"
+        }
+      },
+      {
+        "title": {
+          "ar": "تشغيل هادئ",
+          "en": "Quiet operation"
+        },
+        "description": {
+          "ar": "راحة أكبر",
+          "en": "More comfort"
+        }
+      }
+    ],
+    "specs": [
+      {
+        "key": {
+          "ar": "الارتفاع",
+          "en": "Height"
+        },
+        "value": {
+          "ar": "180 سم",
+          "en": "180 cm"
+        }
+      },
+      {
+        "key": {
+          "ar": "العرض",
+          "en": "Width"
+        },
+        "value": {
+          "ar": "75 سم",
+          "en": "75 cm"
+        }
+      },
+      {
+        "key": {
+          "ar": "العمق",
+          "en": "Depth"
+        },
+        "value": {
+          "ar": "70 سم",
+          "en": "70 cm"
+        }
+      },
+      {
+        "key": {
+          "ar": "السعة",
+          "en": "Capacity"
+        },
+        "value": {
+          "ar": "24 قدم",
+          "en": "24 ft"
+        }
+      },
+      {
+        "key": {
+          "ar": "اللون",
+          "en": "Color"
+        },
+        "value": {
+          "ar": "فضي",
+          "en": "Silver"
+        }
+      },
+      {
+        "key": {
+          "ar": "استهلاك الطاقة",
+          "en": "Power consumption"
+        },
+        "value": {
+          "ar": "A+++",
+          "en": "A+++"
+        }
+      },
+      {
+        "key": {
+          "ar": "الضمان",
+          "en": "Warranty"
+        },
+        "value": {
+          "ar": "3 سنوات",
+          "en": "3 years"
+        }
+      },
+      {
+        "key": {
+          "ar": "غاز محرك",
+          "en": "Motor refrigerant"
+        },
+        "value": {
+          "ar": "600",
+          "en": "600"
+        }
+      },
+      {
+        "key": {
+          "ar": "الهيكل",
+          "en": "Frame"
+        },
+        "value": {
+          "ar": "كرومي",
+          "en": "Chrome"
+        }
+      }
+    ],
+    "energy": {},
+    "priceMode": "offer",
+    "availability": "available",
+    "basePrice": "575",
+    "compareAtPrice": "600",
+    "internalPrice": null,
+    "warrantyMonths": 36,
+    "warrantyTerms": {
+      "ar": "ضمان شامل",
+      "en": "Comprehensive warranty"
+    },
+    "faq": [
+      {
+        "question": {
+          "ar": "ما هي السعة المناسبة للبراد؟",
+          "en": "What is the right fridge capacity?"
+        },
+        "answer": {
+          "ar": "يعتمد اختيار السعة المناسبة بشكل أساسي على احتياجات العائلة، عدد أفرادها، وطبيعة تخزينهم للأطعمة والمشروبات.",
+          "en": "The right capacity depends mainly on the family's needs, its size, and how much food and drink it stores."
+        }
+      },
+      {
+        "question": {
+          "ar": "ما الفرق بين التبريد العادي (الذي يكوّن ثلجاً) وتبريد الهواء (No Frost)؟",
+          "en": "What is the difference between regular cooling (which builds ice) and No Frost air cooling?"
+        },
+        "answer": {
+          "ar": "التبريد العادي: مشكلته الأساسية أنه يتسبب في تراكم الثلوج بشكل مستمر، مما يؤدي إلى تلف الأطعمة وعدم الحفاظ على الخضار طازجة لفترة طويلة. تبريد الهواء (No Frost): يمنع تراكم الثلج نهائياً، ويحافظ على الأطعمة والخضار طازجة وبحالة ممتازة دون عناء تراكم الثلوج وتنظيفها اليدوي.",
+          "en": "Regular cooling: its main problem is constant ice build-up, which spoils food and does not keep vegetables fresh for long. No Frost air cooling: it prevents ice build-up completely and keeps food and vegetables fresh and in excellent condition, with no ice to clear by hand."
+        }
+      },
+      {
+        "question": {
+          "ar": "ما أهمية تقنية \"الانفرتر\" (Inverter) في البرادات؟",
+          "en": "Why does inverter technology matter in fridges?"
+        },
+        "answer": {
+          "ar": "تقنية الانفرتر تتيح للضاغط (الكمبريسور) العمل بسرعة متغيرة باستمرار بدلاً من التشغيل والإيقاف التام، مما يؤدي إلى توفير استهلاك الكهرباء، تقليل الضجيج، وإطالة عمر الجهاز من خلال الحفاظ على درجة حرارة مستقرة.",
+          "en": "Inverter technology lets the compressor run continuously at variable speed instead of switching fully on and off, which saves electricity, reduces noise and extends the appliance's life by keeping a steady temperature."
+        }
+      },
+      {
+        "question": {
+          "ar": "ما هو الفرق بين البراد العادي ونظام التبريد المزدوج (Dual Cooling)؟",
+          "en": "What is the difference between a regular fridge and Dual Cooling?"
+        },
+        "answer": {
+          "ar": "نظام التبريد المزدوج يعتمد على مبردين منفصلين تماماً للثلاجة والفريزر، مما يمنع اختلاط الروائح بين الأطعمة ويحافظ على رطوبة الخضروات والفواكه لفترة أطول مقارنة بالنظام التقليدي.",
+          "en": "Dual Cooling uses two completely separate coolers for the fridge and the freezer, which stops odors mixing between foods and keeps fruit and vegetables moist for longer than a conventional system."
+        }
+      },
+      {
+        "question": {
+          "ar": "كيف أتأكد من كفاءة استهلاك الطاقة للبراد قبل الشراء؟",
+          "en": "How can I check a fridge's energy efficiency before buying?"
+        },
+        "answer": {
+          "ar": "يجب مراجعة بطاقة كفاءة الطاقة الملصقة على الجهاز؛ فكلما زاد عدد النجوم أو اقترب التقييم من حرف (A)، كان الجهاز أكثر توفيراً للطاقة وأقل تكلُّفَة على المدى الطويل.",
+          "en": "Check the energy label on the appliance: the more stars, or the closer the rating is to A, the more energy it saves and the lower its long-term cost."
+        }
+      },
+      {
+        "question": {
+          "ar": "ما هي تفاصيل الكفالة، وهل تتوفر قطع التبديل؟",
+          "en": "What does the warranty cover, and are spare parts available?"
+        },
+        "answer": {
+          "ar": "يأتي البراد مع كفالة شاملة وموثوقة تغطي عيوب التصنيع، مع توفر جميع قطع التبديل الأصلية لضمان صيانة الجهاز واستمرارية عمله بكفاءة عالية على المدى الطويل.",
+          "en": "The fridge comes with a reliable comprehensive warranty covering manufacturing defects, with all original spare parts available to keep it running efficiently for the long term."
+        }
+      }
+    ],
+    "images": [
+      "data/source-products/images/fridge/01.png",
+      "data/source-products/images/fridge/02.jpg",
+      "data/source-products/images/fridge/03.jpg",
+      "data/source-products/images/fridge/04.jpg",
+      "data/source-products/images/fridge/05.jpg",
+      "data/source-products/images/fridge/06.jpg"
+    ],
+    "video": "data/source-products/videos/fridge.mp4",
+    "legacyPath": "/products/fridge",
+    "reviewNotes": [],
+    "translationStatus": "machine"
+  },
+  {
+    "slug": "heater-2",
+    "sku": "X32",
+    "category": "kitchen",
+    "brand": "Infinite",
+    "name": {
+      "ar": "ليزرية تحريضية 2",
+      "en": "Induction Cooker 2"
+    },
+    "description": {
+      "ar": "اكتشف قمة تكنولوجيا الطهي مع السخانة التحريضية من إنفنت. صُممت هذه السخانة لتوفر لك مرونة لا مثيل لها في استهلاك الطاقة، حيث يمكن تعديل قدرتها من 220 واط (1 أمبير) وحتى 2200 واط (10 أمبير)، مما يمنحك تحكماً كاملاً في الفاتورة الكهربائية بما يتناسب مع احتياجاتك.\n\nتأتي السخانة مزودة بمجموعة شاملة من برامج الطهي الذكية (مثل الشوربة، البخار، غلي الماء، القلي وغيرها) لتلبي جميع وصفاتك اليومية بضغطة زر واحدة. يوفر لك التحكم الرقمي باللمس وشاشة العرض الواضحة تجربة استخدام سلسة، بينما تساعدك خاصية المؤقت الزمني على ضبط مدة الطهي بدقة. لمزيد من الأمان، تحتوي على زر خاص لمراقبة الجهد الكهربائي لضمان تشغيل مستقر وآمن دائماً، مع كفالة شاملة لدعم المنتج.",
+      "en": "Discover the best of cooking technology with the Infinite induction cooker. It offers unmatched flexibility in power use: its power can be set from 220 W (1 A) up to 2200 W (10 A), giving you full control over your electricity bill.\n\nIt comes with a full set of smart cooking programs (such as soup, steam, boiling water, frying and more) for all your daily recipes at the touch of a button. Digital touch controls and a clear display make it easy to use, and the timer lets you set cooking time precisely. For extra safety, a dedicated button monitors the voltage for stable, safe operation, and the product is backed by a comprehensive warranty."
+    },
+    "highlights": [
+      {
+        "title": {
+          "ar": "تحكم مرن بالطاقة",
+          "en": "Flexible power control"
+        },
+        "description": {
+          "ar": "من 1 إلى 10 أمبير",
+          "en": "From 1 to 10 A"
+        }
+      },
+      {
+        "title": {
+          "ar": "شاشة رقمية",
+          "en": "Digital display"
+        },
+        "description": {
+          "ar": "تحكم باللمس",
+          "en": "Touch control"
+        }
+      },
+      {
+        "title": {
+          "ar": "مراقبة الجهد",
+          "en": "Voltage monitoring"
+        },
+        "description": {
+          "ar": "حماية كهربائية",
+          "en": "Electrical protection"
+        }
+      }
+    ],
+    "specs": [
+      {
+        "key": {
+          "ar": "اللون",
+          "en": "Color"
+        },
+        "value": {
+          "ar": "أسود",
+          "en": "Black"
+        }
+      }
+    ],
+    "energy": {},
+    "priceMode": "visible",
+    "availability": "available",
+    "basePrice": "25",
+    "compareAtPrice": null,
+    "internalPrice": null,
+    "warrantyMonths": null,
+    "warrantyTerms": {
+      "ar": "كفالة شاملة",
+      "en": "Comprehensive warranty"
+    },
+    "faq": [
+      {
+        "question": {
+          "ar": "ما هو نطاق عمل السخانة وقدرتها الكهربائية؟",
+          "en": "What is the cooker's operating range and power?"
+        },
+        "answer": {
+          "ar": "تعمل السخانة بمرونة عالية تبدأ من 220 واط (أي ما يعادل 1 أمبير) وصولاً إلى 2200 واط (10 أمبير)، مما يتيح لك التحكم الكامل بمستوى استهلاك الطاقة والأمبير بحسب الحاجة.",
+          "en": "The cooker works flexibly from 220 W (about 1 A) up to 2200 W (10 A), giving you full control over power and current draw as needed."
+        }
+      },
+      {
+        "question": {
+          "ar": "ما هي البرامج والوظائف المتوفرة في السخانة التحريضية؟",
+          "en": "What programs and functions does the induction cooker have?"
+        },
+        "answer": {
+          "ar": "تحتوي السخانة على مجموعة واسعة من وظائف الطهي الذكية والمتنوعة (مثل الشوربة، البخار، غلي الماء، التسخين الهادئ، القلي، والقدر الساخن) لتلبي كافة احتياجات الطبخ اليومية بكفاءة عالية.",
+          "en": "The cooker has a wide range of smart cooking functions (such as soup, steam, boiling water, gentle heating, frying and hot pot) to meet all your daily cooking needs."
+        }
+      },
+      {
+        "question": {
+          "ar": "كيف يتم التحكم في درجة الحرارة أو الطاقة؟",
+          "en": "How are temperature and power controlled?"
+        },
+        "answer": {
+          "ar": "تضم السخانة شاشة رقمية واضحة مع أزرار تحكم باللمس (زيادة ونقصان - Up/Down) للتحكم السهل والدقيق بمستويات الطاقة والحرارة.",
+          "en": "The cooker has a clear digital display with touch controls (Up/Down) for easy, precise control of power and heat levels."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل تحتوي السخانة على مؤقت زمني (Timer)؟",
+          "en": "Does the cooker have a timer?"
+        },
+        "answer": {
+          "ar": "نعم، تتوفر خاصية المؤقت الزمني لضبط مدة الطهي المطلوبة بدقة وتجنب احتراق الطعام أو الإشراف المستمر.",
+          "en": "Yes. A timer lets you set the exact cooking time to avoid burning food or constant supervision."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل توفر السخانة خاصية مراقبة الجهد الكهربائي؟",
+          "en": "Can the cooker monitor the voltage?"
+        },
+        "answer": {
+          "ar": "نعم، تحتوي على زر مخصص (Elec/Volt) لمراقبة وقراءة الفولتية والجهد الكهربائي لضمان التشغيل الآمن والمستقر.",
+          "en": "Yes. It has a dedicated button (Elec/Volt) to monitor and read the voltage, for safe and stable operation."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل تتوفر كفالة وقطع تبديل للسخانة التحريضية؟",
+          "en": "Are a warranty and spare parts available for the induction cooker?"
+        },
+        "answer": {
+          "ar": "نعم، تأتي السخانة مع كفالة شاملة تغطي عيوب التصنيع، مع توفر جميع قطع التبديل الأصلية وضمان خدمات الصيانة لراحة بالك.",
+          "en": "Yes. The cooker comes with a comprehensive warranty covering manufacturing defects, with all original spare parts and maintenance services available for your peace of mind."
+        }
+      }
+    ],
+    "images": [
+      "data/source-products/images/heater-2/01.png"
+    ],
+    "video": null,
+    "legacyPath": "/products/heater-2",
+    "reviewNotes": [
+      "Warranty \"كفالة شاملة\" has no duration; owner must set it."
+    ],
+    "translationStatus": "machine"
+  },
+  {
+    "slug": "heater-all",
+    "sku": "X33",
+    "category": "kitchen",
+    "brand": "Infinite",
+    "name": {
+      "ar": "ليزرية شاملة",
+      "en": "Universal Induction Cooker"
+    },
+    "description": {
+      "ar": "وداعاً لقيود أواني الطهي المخصصة! السخانة الشاملة من إنفنت تقبل جميع أنواع أواني الطهي مهما كانت خامتها، مما يجعلها الخيار الأمثل والأسهل لمطبخك. سواء كنت ترغب في القلي، الشواء، أو طهي الشوربة، فإن برامج الطهي الذكية المدمجة تضمن لك نتائج مثالية في كل مرة.\n\nتم تصميم السخانة مع شريط تحكم تفاعلي باللمس يتيح لك ضبط درجات الحرارة والطاقة بسلاسة ودقة متناهية. كما أن المقابض الجانبية المصنوعة من الستيل العازل للحرارة تجعل نقلها من مكان لآخر سهلاً وآمناً تماماً. مع خاصية المؤقت الزمني، يمكنك ضبط وقت الطهي والانشغال بأعمالك الأخرى بكل راحة. هذا بالإضافة إلى كفالة شاملة وضمان توفر خدمات الصيانة وقطع التبديل الأصلية.",
+      "en": "Say goodbye to special-cookware limits! The Infinite universal cooker accepts all types of cookware, whatever the material, making it the easiest choice for your kitchen. Whether you want to fry, grill or make soup, the built-in smart cooking programs give perfect results every time.\n\nIt has an interactive touch slider to adjust heat and power smoothly and precisely. Heat-insulated steel side handles make it easy and safe to move, and the timer lets you set the cooking time and get on with other things. It is backed by a comprehensive warranty, with maintenance services and original spare parts available."
+    },
+    "highlights": [
+      {
+        "title": {
+          "ar": "تقبل جميع الأواني",
+          "en": "Accepts all cookware"
+        },
+        "description": {
+          "ar": "مرونة كاملة",
+          "en": "Full flexibility"
+        }
+      },
+      {
+        "title": {
+          "ar": "شريط تحكم لمسي",
+          "en": "Touch control slider"
+        },
+        "description": {
+          "ar": "دقة وسهولة",
+          "en": "Precise and easy"
+        }
+      },
+      {
+        "title": {
+          "ar": "مقابض عازلة للحرارة",
+          "en": "Heat-insulated handles"
+        },
+        "description": {
+          "ar": "أمان أثناء الحمل",
+          "en": "Safe to carry"
+        }
+      }
+    ],
+    "specs": [
+      {
+        "key": {
+          "ar": "اللون",
+          "en": "Color"
+        },
+        "value": {
+          "ar": "أسود",
+          "en": "Black"
+        }
+      }
+    ],
+    "energy": {},
+    "priceMode": "visible",
+    "availability": "available",
+    "basePrice": "30",
+    "compareAtPrice": null,
+    "internalPrice": null,
+    "warrantyMonths": null,
+    "warrantyTerms": {
+      "ar": "كفالة شاملة",
+      "en": "Comprehensive warranty"
+    },
+    "faq": [
+      {
+        "question": {
+          "ar": "هل تقبل السخانة كافة أواني الطهي؟",
+          "en": "Does the cooker accept all cookware?"
+        },
+        "answer": {
+          "ar": "نعم، تقبل كافة أواني الطهي بمختلف أنواعها وخاماتها دون الحاجة لنوعية أواني مخصصة.",
+          "en": "Yes. It accepts all types of cookware of any material, with no need for special pots."
+        }
+      },
+      {
+        "question": {
+          "ar": "ما هي أنواع الطهي والوظائف المتوفرة في السخانة الشاملة؟",
+          "en": "What cooking modes and functions does the universal cooker offer?"
+        },
+        "answer": {
+          "ar": "تحتوي السخانة على برامج طهي ذكية ومتنوعة تشمل القلي (Fried)، الشواء (BBQ)، والشوربة (Soup)، لتلبي مختلف احتياجات الطبخ اليومية بكفاءة عالية.",
+          "en": "The cooker has smart cooking programs including frying (Fried), barbecue (BBQ) and soup (Soup) to meet your daily cooking needs."
+        }
+      },
+      {
+        "question": {
+          "ar": "كيف يتم التحكم في درجات الحرارة والطاقة؟",
+          "en": "How are temperature and power controlled?"
+        },
+        "answer": {
+          "ar": "تضم السخانة شريط تحكم تفاعلي باللمس (+ و -) في الأسفل يتيح لك تعديل وزيادة أو خفض مستوى الطاقة والحرارة بسلاسة ودقة تامة بحسب رغبتك.",
+          "en": "The cooker has an interactive touch slider (+ and −) at the bottom that lets you raise or lower power and heat smoothly and precisely."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل تحتوي السخانة على مقابض جانبية لتسهيل الحمل؟",
+          "en": "Does the cooker have side handles for carrying?"
+        },
+        "answer": {
+          "ar": "نعم، تتوفر السخانة مزودة بـ مقابض جانبية ستانلس ستيل متينة وعازلة للحرارة لتسهيل حملها ونقلها بكل أمان وراحة من مكان لآخر.",
+          "en": "Yes. The cooker has sturdy, heat-insulated stainless-steel side handles so you can carry it safely and comfortably."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل تحتوي السخانة على مؤقت زمني (Timer)؟",
+          "en": "Does the cooker have a timer?"
+        },
+        "answer": {
+          "ar": "نعم، تتوفر خاصية المؤقت الزمني لضبط مدة الطهي المطلوبة بدقة وتجنب الإشراف المستمر أو احتراق الطعام.",
+          "en": "Yes. A timer lets you set the exact cooking time so you don't need to watch it constantly or risk burning food."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل تتوفر كفالة وقطع تبديل للسخانة الشاملة؟",
+          "en": "Are a warranty and spare parts available for the universal cooker?"
+        },
+        "answer": {
+          "ar": "نعم، تأتي السخانة مع كفالة شاملة تغطي عيوب التصنيع، مع توفر جميع قطع التبديل الأصلية وضمان خدمات الصيانة لراحة بالك.",
+          "en": "Yes. The cooker comes with a comprehensive warranty covering manufacturing defects, with all original spare parts and maintenance services available for your peace of mind."
+        }
+      }
+    ],
+    "images": [
+      "data/source-products/images/heater-all/01.png"
+    ],
+    "video": null,
+    "legacyPath": "/products/heater-all",
+    "reviewNotes": [
+      "Warranty \"كفالة شاملة\" has no duration; owner must set it."
+    ],
+    "translationStatus": "machine"
+  },
+  {
+    "slug": "water-heater",
+    "sku": "X4",
+    "category": "heating",
+    "brand": "Infinite",
+    "name": {
+      "ar": "سخان مياه غاز",
+      "en": "Gas Water Heater"
+    },
+    "description": {
+      "ar": "12 لتر, بواري نحاس, حساسين أمان, مانع اختناق, يعمل ع ضغط مياه 0",
+      "en": "12 liters, copper pipes, two safety sensors, anti-suffocation protection, works at zero water pressure"
+    },
+    "highlights": [
+      {
+        "title": {
+          "ar": "أمان",
+          "en": "Safety"
+        },
+        "description": {
+          "ar": "مانع اختناق",
+          "en": "Anti-suffocation protection"
+        }
+      },
+      {
+        "title": {
+          "ar": "بواري نحاس",
+          "en": "Copper pipes"
+        },
+        "description": {
+          "ar": "متانة عالية",
+          "en": "High durability"
+        }
+      },
+      {
+        "title": {
+          "ar": "أمان",
+          "en": "Safety"
+        },
+        "description": {
+          "ar": "حساسين أمان",
+          "en": "Two safety sensors"
+        }
+      }
+    ],
+    "specs": [
+      {
+        "key": {
+          "ar": "اللون",
+          "en": "Color"
+        },
+        "value": {
+          "ar": "أبيض",
+          "en": "White"
+        }
+      }
+    ],
+    "energy": {},
+    "priceMode": "visible",
+    "availability": "available",
+    "basePrice": "100",
+    "compareAtPrice": null,
+    "internalPrice": null,
+    "warrantyMonths": 12,
+    "warrantyTerms": null,
+    "faq": [
+      {
+        "question": {
+          "ar": "هل يحتوي السخان على خزان لتخزين المياه؟",
+          "en": "Does the heater have a water storage tank?"
+        },
+        "answer": {
+          "ar": "لا، هذا السخان لا يخزن الماء نهائياً، فهو نظام تسخين ماء فوري يعمل على تسخين المياه تدفقياً وآنياً فور فتح الصنبور دون الحاجة لتخزينها.",
+          "en": "No. This heater does not store water at all; it is an instant (tankless) system that heats the water as it flows, as soon as you open the tap."
+        }
+      },
+      {
+        "question": {
+          "ar": "ما هو معدل استهلاك السخان للغاز (جرة الغاز)؟",
+          "en": "How much gas does the heater use?"
+        },
+        "answer": {
+          "ar": "يُعتبر السخان موفراً للغاز، وتكفي جرة الغاز عادة لمدة تتراوح بين 15 إلى 20 يوماً بحسب معدل الاستخدام اليومي.",
+          "en": "The heater is gas-efficient; a gas cylinder usually lasts 15 to 20 days depending on daily use."
+        }
+      },
+      {
+        "question": {
+          "ar": "ما هي السعة المناسبة لسخان المياه الغاز؟",
+          "en": "What is the right capacity for a gas water heater?"
+        },
+        "answer": {
+          "ar": "يأتي هذا السخان بسعة 12 لتر، وهي السعة المثالية والعملية لتلبية احتياجات الاستخدام اليومي المعتاد في المنازل وتوفير المياه الساخنة بكفاءة عالية.",
+          "en": "This heater has a 12-liter capacity, the ideal practical size for normal daily household use, providing hot water efficiently."
+        }
+      },
+      {
+        "question": {
+          "ar": "كيف يتم التحكم في حرارة المياه وتشغيل السخان؟",
+          "en": "How are the water temperature and the heater controlled?"
+        },
+        "answer": {
+          "ar": "يحتوي السخان على مفاتيح تحكم عملية ودقيقة تشمل صمام الغاز وصمام المياه للتحكم الكامل بدرجة الحرارة وقوة التدفق، بالإضافة إلى شاشة رقمية واضحة تعرض درجة الحرارة الحالية للمياه بشكل مباشر.",
+          "en": "The heater has practical, precise controls, including a gas valve and a water valve for full control of temperature and flow, plus a clear digital display showing the current water temperature."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل يعمل السخان فور فتح صنبور المياه وبشكل آمن؟",
+          "en": "Does the heater start as soon as the tap opens, and is it safe?"
+        },
+        "answer": {
+          "ar": "نعم، يعمل السخان بنظام الاشتعال التلقائي بمجرد فتح صنبور المياه الساخنة، ويتوقف تلقائياً عند إغلاقه، مع توفر أنظمة حماية متقدمة لقطع الغاز في حال انطفاء اللهب.",
+          "en": "Yes. The heater ignites automatically as soon as you open the hot-water tap and stops when you close it, with advanced protection that cuts the gas if the flame goes out."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل تتوفر خدمة تركيب السخان؟",
+          "en": "Is heater installation available?"
+        },
+        "answer": {
+          "ar": "نعم، توفر الشركة خدمة التركيب للسخان لضمان تشغيله بشكل سليم وآمن في منزلك.",
+          "en": "Yes. The company installs the heater to make sure it runs correctly and safely in your home."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل تتوفر قطع التبديل والكفالة للسخان؟",
+          "en": "Are spare parts and a warranty available for the heater?"
+        },
+        "answer": {
+          "ar": "نعم، يأتي السخان مع كفالة شاملة تغطي عيوب التصنيع، مع توفر جميع قطع التبديل الأصلية وضمان خدمات الصيانة لراحة بالك واستمرارية عمل الجهاز بأفضل كفاءة.",
+          "en": "Yes. The heater comes with a comprehensive warranty covering manufacturing defects, with all original spare parts and maintenance services available for your peace of mind and reliable operation."
+        }
+      }
+    ],
+    "images": [
+      "data/source-products/images/water-heater/01.png",
+      "data/source-products/images/water-heater/02.jpg",
+      "data/source-products/images/water-heater/03.jpg"
+    ],
+    "video": "data/source-products/videos/heaters.mp4",
+    "legacyPath": "/products/water-heater",
+    "reviewNotes": [],
+    "translationStatus": "machine"
+  },
+  {
+    "slug": "gas-heater",
+    "sku": "X31",
+    "category": "heating",
+    "brand": "Infinite",
+    "name": {
+      "ar": "صوبة غاز إنفنت",
+      "en": "Infinite Gas Heater"
+    },
+    "description": {
+      "ar": "صُممت مدفأة الغاز إنفنت لتمنحك دفئاً أسرع وأشمل في جميع أنحاء الغرفة، وذلك بفضل نظامها المزدوج الفريد الذي يجمع بين قوة شعلات الغاز السيراميكية في الوسط وعناصر التسخين الكهربائية في الأعلى. توفر لك هذه التقنية تدفئة مثالية حتى في أقسى أيام البرد.\n\nتمتاز المدفأة بمرونة عالية في استهلاك الطاقة، حيث يمكن تحويل نظام التسخين الكهربائي ليعمل على نظام 1 أمبير فقط بما يتناسب مع قدرة منزلك الكهربائية. كما تم تصميمها بعناية لتوفير مساحة خلفية أنيقة لإخفاء جرة الغاز بالكامل، مما يحافظ على جمالية ديكور منزلك. لا داعي للقلق بشأن السلامة، فهي مزودة بشبكة حماية أمامية وأنظمة أمان متقدمة، بالإضافة إلى كفالة شاملة وتوفر قطع الغيار الأصلية.",
+      "en": "The Infinite gas heater is designed to warm the whole room faster and more evenly, thanks to its unique dual system that combines ceramic gas burners in the middle with electric heating elements at the top. It keeps you warm even on the coldest days.\n\nIt is flexible on power: the electric heating can be switched to run on just 1 A to suit your home's supply. It also has an elegant rear compartment that hides the gas cylinder completely, keeping your decor tidy. Safety is covered too, with a front protective grille and advanced safety systems, plus a comprehensive warranty and original spare parts."
+    },
+    "highlights": [
+      {
+        "title": {
+          "ar": "تدفئة مزدوجة",
+          "en": "Dual heating"
+        },
+        "description": {
+          "ar": "غاز + كهرباء",
+          "en": "Gas + electric"
+        }
+      },
+      {
+        "title": {
+          "ar": "مرونة الأمبير",
+          "en": "Amp flexibility"
+        },
+        "description": {
+          "ar": "يعمل على 1 أمبير",
+          "en": "Runs on 1 A"
+        }
+      },
+      {
+        "title": {
+          "ar": "شبكة حماية",
+          "en": "Protective grille"
+        },
+        "description": {
+          "ar": "أمان عالي",
+          "en": "High safety"
+        }
+      }
+    ],
+    "specs": [
+      {
+        "key": {
+          "ar": "اللون",
+          "en": "Color"
+        },
+        "value": {
+          "ar": "أسود",
+          "en": "Black"
+        }
+      }
+    ],
+    "energy": {},
+    "priceMode": "visible",
+    "availability": "available",
+    "basePrice": "80",
+    "compareAtPrice": null,
+    "internalPrice": null,
+    "warrantyMonths": null,
+    "warrantyTerms": {
+      "ar": "كفالة شاملة",
+      "en": "Comprehensive warranty"
+    },
+    "faq": [
+      {
+        "question": {
+          "ar": "ما هي طرق التدفئة التي تدمجها المدفأة؟",
+          "en": "Which heating methods does the heater combine?"
+        },
+        "answer": {
+          "ar": "تعمل المدفأة بنظام مزدوج يجمع بين التدفئة بالغاز (عبر شعلات سيراميكية قوية في الجزء الأوسط) والتدفئة الكهربائية (عبر عناصر تسخين/شمعات في الجزء العلوي)، لتمنحك دفئاً أسرع وأشمل.",
+          "en": "The heater works with a dual system that combines gas heating (powerful ceramic burners in the middle) and electric heating (heating elements at the top), for faster, wider warmth."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل تعمل الكهرباء في المدفأة على نظام الأمبير؟",
+          "en": "Does the heater's electric part work with an amp setting?"
+        },
+        "answer": {
+          "ar": "نعم، يمكن تبديل أسلاك التدفئة الكهربائية لتصبح على نظام 1 أمبير بما يتناسب مع أحمال الطاقة المتاحة لديك.",
+          "en": "Yes. The electric heating wiring can be switched to a 1 A setting to match the power available to you."
+        }
+      },
+      {
+        "question": {
+          "ar": "كيف يتم تركيب جرة الغاز داخل المدفأة؟",
+          "en": "How is the gas cylinder fitted inside the heater?"
+        },
+        "answer": {
+          "ar": "توفر المدفأة مساحة خلفية مصممة خصيصاً وبشكل آمن لتثبيت وإخفاء جرة الغاز بداخلها بشكل مرتب وأنيق لا يؤثر على مظهر الديكور.",
+          "en": "The heater has a specially designed, safe rear compartment that holds and hides the gas cylinder neatly, so it does not spoil your decor."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل تتوفر أنظمة الأمان والحماية في مدفأة الغاز؟",
+          "en": "Does the gas heater have safety and protection systems?"
+        },
+        "answer": {
+          "ar": "نعم، صُممت مدفأة الغاز مع معايير أمان عالية تتضمن حماية متقدمة، بالإضافة إلى شبكة حماية خارجية أمامية لشعلات الغاز لضمان الاستخدام الآمن في المنزل.",
+          "en": "Yes. The gas heater is built to high safety standards with advanced protection, plus a front protective grille over the gas burners for safe home use."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل تتوفر كفالة وقطع تبديل للمدفأة؟",
+          "en": "Are a warranty and spare parts available for the heater?"
+        },
+        "answer": {
+          "ar": "نعم، تأتي المدفأة مع كفالة شاملة تغطي عيوب التصنيع، مع توفر جميع قطع التبديل الأصلية وضمان خدمات الصيانة لراحة بالك.",
+          "en": "Yes. The heater comes with a comprehensive warranty covering manufacturing defects, with all original spare parts and maintenance services available for your peace of mind."
+        }
+      }
+    ],
+    "images": [
+      "data/source-products/images/gas-heater/01.png"
+    ],
+    "video": "data/source-products/videos/heaters.mp4",
+    "legacyPath": "/products/gas-heater",
+    "reviewNotes": [
+      "Warranty \"كفالة شاملة\" has no duration; owner must set it."
+    ],
+    "translationStatus": "machine"
+  },
+  {
+    "slug": "robot-v8",
+    "sku": "X12",
+    "category": "cleaning",
+    "brand": "Infinite",
+    "name": {
+      "ar": "روبوت V8",
+      "en": "Robot V8"
+    },
+    "description": {
+      "ar": "مزود برادار لحفظ خريطة البيت على الذاكرة الداخلية, تحكم وايفاي عن طريق الجوّال, 600 مل خزان ماء للمسح, 400 مل خزان غبار, 3 بـ 1, يكنس, يمسح, يشفط الغبار, بطارية تعمل 120 دقيقة, عند فراغ البطارية, يعود لقاعدة الشحن تلقائياً, قوة الشفط 3500 بار",
+      "en": "Radar that saves the home map to internal memory, Wi-Fi control from your phone, 600 ml mopping water tank, 400 ml dust bin, 3-in-1: sweeps, mops and vacuums, 120-minute battery, returns to its charging base automatically when the battery runs low, 3500 Pa suction"
+    },
+    "highlights": [
+      {
+        "title": {
+          "ar": "تحكم ذكي",
+          "en": "Smart control"
+        },
+        "description": {
+          "ar": "عبر التطبيق",
+          "en": "Via the app"
+        }
+      },
+      {
+        "title": {
+          "ar": "رادار",
+          "en": "Radar"
+        },
+        "description": {
+          "ar": "حفظ خريطة البيت",
+          "en": "Saves the home map"
+        }
+      },
+      {
+        "title": {
+          "ar": "شحن تلقائي",
+          "en": "Auto charging"
+        },
+        "description": {
+          "ar": "يعود للقاعدة",
+          "en": "Returns to base"
+        }
+      }
+    ],
+    "specs": [
+      {
+        "key": {
+          "ar": "اللون",
+          "en": "Color"
+        },
+        "value": {
+          "ar": "أسود",
+          "en": "Black"
+        }
+      }
+    ],
+    "energy": {},
+    "priceMode": "visible",
+    "availability": "available",
+    "basePrice": "225",
+    "compareAtPrice": null,
+    "internalPrice": null,
+    "warrantyMonths": 12,
+    "warrantyTerms": null,
+    "faq": [
+      {
+        "question": {
+          "ar": "هل يعود الروبوت إلى قاعدة الشحن تلقائياً؟",
+          "en": "Does the robot return to its charging base automatically?"
+        },
+        "answer": {
+          "ar": "نعم، يعود الروبوت إلى قاعدة الشحن بنفسه تلقائياً فور انخفاض مستوى البطارية أو عند الانتهاء من مهمة التنظيف.",
+          "en": "Yes. The robot returns to its charging base by itself when the battery runs low or when it finishes cleaning."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل يقوم الروبوت بالكنس والمسح معاً؟",
+          "en": "Does the robot sweep and mop at the same time?"
+        },
+        "answer": {
+          "ar": "نعم، يدعم الروبوت وظيفتي الكنس والمسح في نفس الوقت لتنظيف الأرضيات بكفاءة عالية.",
+          "en": "Yes. The robot sweeps and mops at the same time to clean floors efficiently."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل يمكنني تشغيل والتحكم بالروبوت من خارج المنزل عبر الموبايل؟",
+          "en": "Can I start and control the robot from outside the house with my phone?"
+        },
+        "answer": {
+          "ar": "نعم، يعمل الروبوت بنظام الواي فاي (Wi-Fi)، مما يتيح لك التحكم به، تشغيله، ومتابعة عمليات التنظيف من هاتفك المحمول وأنت في أي مكان خارج المنزل بكل سهولة.",
+          "en": "Yes. The robot works over Wi-Fi, so you can control it, start it and follow its cleaning from your phone wherever you are."
+        }
+      },
+      {
+        "question": {
+          "ar": "ماذا عن عمر البطارية ووقت التشغيل؟",
+          "en": "What about battery life and run time?"
+        },
+        "answer": {
+          "ar": "صُممت بطارية الروبوت لتمنحك وقتاً طويلاً ومناسباً لتنظيف مساحات واسعة، وفي حال نفادها أثناء العمل، يعود ليشحن نفسه ثم يتابع من حيث انتهى.",
+          "en": "The robot's battery is designed to clean large areas, and if it runs out mid-job it returns to recharge and then resumes where it stopped."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل يقوم الروبوت برسم خريطة للبيت؟",
+          "en": "Does the robot map the house?"
+        },
+        "answer": {
+          "ar": "نعم، يعتمد على أنظمة الملاحة الذكية لرسم خريطة دقيقة للمنزل بالكامل، مما يتيح له التحرك بذكاء وتحديد مناطق التنظيف بدقة عبر التطبيق.",
+          "en": "Yes. It uses smart navigation to map the whole house accurately, so it moves intelligently and you can set cleaning zones precisely in the app."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل تتوفر قطع التبديل والصيانة؟",
+          "en": "Are spare parts and maintenance available?"
+        },
+        "answer": {
+          "ar": "نعم، توفر ماركة إنفنت جميع قطع التبديل الأصلية والكفالة الشاملة لضمان استمرارية عمل الروبوت بأفضل كفاءة.",
+          "en": "Yes. Infinite provides all original spare parts and a comprehensive warranty to keep the robot working at its best."
+        }
+      }
+    ],
+    "images": [
+      "data/source-products/images/robot-v8/01.jpg",
+      "data/source-products/images/robot-v8/02.png",
+      "data/source-products/images/robot-v8/03.jpg",
+      "data/source-products/images/robot-v8/04.jpg"
+    ],
+    "video": "data/source-products/videos/robot-v8.mp4",
+    "legacyPath": "/products/robot-v8",
+    "reviewNotes": [],
+    "translationStatus": "machine"
+  },
+  {
+    "slug": "robot-v6",
+    "sku": "X13",
+    "category": "cleaning",
+    "brand": "Infinite",
+    "name": {
+      "ar": "روبوت V6",
+      "en": "Robot V6"
+    },
+    "description": {
+      "ar": "تحكم وايفاي عن طريق الجوّال, مزود بجهاز تحكم, 600 مل خزان ماء للمسح, 400 مل خزان غبار, 3 بـ 1, يكنس, يمسح, يشفط الغبار, بطارية تعمل 120 دقيقة, عند فراغ البطارية, يعود لقاعدة الشحن تلقائياً, قوة الشفط 3500 بار",
+      "en": "Wi-Fi control from your phone, remote control included, 600 ml mopping water tank, 400 ml dust bin, 3-in-1: sweeps, mops and vacuums, 120-minute battery, returns to its charging base automatically when the battery runs low, 3500 Pa suction"
+    },
+    "highlights": [
+      {
+        "title": {
+          "ar": "تحكم ذكي",
+          "en": "Smart control"
+        },
+        "description": {
+          "ar": "عبر التطبيق",
+          "en": "Via the app"
+        }
+      },
+      {
+        "title": {
+          "ar": "3 في 1",
+          "en": "3-in-1"
+        },
+        "description": {
+          "ar": "يكنس، يمسح، يشفط",
+          "en": "Sweeps, mops, vacuums"
+        }
+      },
+      {
+        "title": {
+          "ar": "شحن تلقائي",
+          "en": "Auto charging"
+        },
+        "description": {
+          "ar": "يعود للقاعدة",
+          "en": "Returns to base"
+        }
+      }
+    ],
+    "specs": [
+      {
+        "key": {
+          "ar": "اللون",
+          "en": "Color"
+        },
+        "value": {
+          "ar": "أسود",
+          "en": "Black"
+        }
+      }
+    ],
+    "energy": {},
+    "priceMode": "visible",
+    "availability": "available",
+    "basePrice": "190",
+    "compareAtPrice": null,
+    "internalPrice": null,
+    "warrantyMonths": 12,
+    "warrantyTerms": null,
+    "faq": [
+      {
+        "question": {
+          "ar": "هل يعود الروبوت إلى قاعدة الشحن تلقائياً؟",
+          "en": "Does the robot return to its charging base automatically?"
+        },
+        "answer": {
+          "ar": "نعم، يعود الروبوت إلى قاعدة الشحن بنفسه تلقائياً فور انخفاض مستوى البطارية أو عند الانتهاء من مهمة التنظيف.",
+          "en": "Yes. The robot returns to its charging base by itself when the battery runs low or when it finishes cleaning."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل يقوم الروبوت بالكنس والمسح معاً؟",
+          "en": "Does the robot sweep and mop at the same time?"
+        },
+        "answer": {
+          "ar": "نعم، يدعم الروبوت وظيفتي الكنس والمسح في نفس الوقت لتنظيف الأرضيات بكفاءة عالية.",
+          "en": "Yes. The robot sweeps and mops at the same time to clean floors efficiently."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل يمكنني تشغيل والتحكم بالروبوت من خارج المنزل عبر الموبايل؟",
+          "en": "Can I start and control the robot from outside the house with my phone?"
+        },
+        "answer": {
+          "ar": "نعم، يعمل الروبوت بنظام الواي فاي (Wi-Fi)، مما يتيح لك التحكم به، تشغيله، ومتابعة عمليات التنظيف من هاتفك المحمول وأنت في أي مكان خارج المنزل بكل سهولة.",
+          "en": "Yes. The robot works over Wi-Fi, so you can control it, start it and follow its cleaning from your phone wherever you are."
+        }
+      },
+      {
+        "question": {
+          "ar": "ماذا عن عمر البطارية ووقت التشغيل؟",
+          "en": "What about battery life and run time?"
+        },
+        "answer": {
+          "ar": "صُممت بطارية الروبوت لتمنحك وقتاً طويلاً ومناسباً لتنظيف مساحات واسعة، وفي حال نفادها أثناء العمل، يعود ليشحن نفسه ثم يتابع من حيث انتهى.",
+          "en": "The robot's battery is designed to clean large areas, and if it runs out mid-job it returns to recharge and then resumes where it stopped."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل تتوفر قطع التبديل والصيانة؟",
+          "en": "Are spare parts and maintenance available?"
+        },
+        "answer": {
+          "ar": "نعم، توفر ماركة إنفنت جميع قطع التبديل الأصلية والكفالة الشاملة لضمان استمرارية عمل الروبوت بأفضل كفاءة.",
+          "en": "Yes. Infinite provides all original spare parts and a comprehensive warranty to keep the robot working at its best."
+        }
+      }
+    ],
+    "images": [
+      "data/source-products/images/robot-v6/01.jpg",
+      "data/source-products/images/robot-v6/02.png",
+      "data/source-products/images/robot-v6/03.jpg",
+      "data/source-products/images/robot-v6/04.jpg",
+      "data/source-products/images/robot-v6/05.jpg"
+    ],
+    "video": "data/source-products/videos/robot-v6.mp4",
+    "legacyPath": "/products/robot-v6",
+    "reviewNotes": [],
+    "translationStatus": "machine"
+  },
+  {
+    "slug": "robot-d2",
+    "sku": "X14",
+    "category": "cleaning",
+    "brand": "Infinite",
+    "name": {
+      "ar": "روبوت D2 لون الأبيض فقط",
+      "en": "Robot D2 (white only)"
+    },
+    "description": {
+      "ar": "تحكم وايفاي عن طريق الجوّال, مزود بجهاز تحكم, 200 مل خزان ماء للمسح, 300 مل خزان غبار, 3 بـ 1, يكنس, يمسح, يشفط الغبار, بطارية تعمل 120 دقيقة, عند فراغ البطارية, يعود لقاعدة الشحن تلقائياً, قوة الشفط 2500 بار",
+      "en": "Wi-Fi control from your phone, remote control included, 200 ml mopping water tank, 300 ml dust bin, 3-in-1: sweeps, mops and vacuums, 120-minute battery, returns to its charging base automatically when the battery runs low, 2500 Pa suction"
+    },
+    "highlights": [
+      {
+        "title": {
+          "ar": "تحكم ذكي",
+          "en": "Smart control"
+        },
+        "description": {
+          "ar": "عبر التطبيق",
+          "en": "Via the app"
+        }
+      },
+      {
+        "title": {
+          "ar": "3 في 1",
+          "en": "3-in-1"
+        },
+        "description": {
+          "ar": "يكنس، يمسح، يشفط",
+          "en": "Sweeps, mops, vacuums"
+        }
+      },
+      {
+        "title": {
+          "ar": "شحن تلقائي",
+          "en": "Auto charging"
+        },
+        "description": {
+          "ar": "يعود للقاعدة",
+          "en": "Returns to base"
+        }
+      }
+    ],
+    "specs": [
+      {
+        "key": {
+          "ar": "اللون",
+          "en": "Color"
+        },
+        "value": {
+          "ar": "ابيض",
+          "en": "White"
+        }
+      }
+    ],
+    "energy": {},
+    "priceMode": "offer",
+    "availability": "available",
+    "basePrice": "110",
+    "compareAtPrice": "125",
+    "internalPrice": null,
+    "warrantyMonths": 12,
+    "warrantyTerms": null,
+    "faq": [
+      {
+        "question": {
+          "ar": "هل يعود الروبوت إلى قاعدة الشحن تلقائياً؟",
+          "en": "Does the robot return to its charging base automatically?"
+        },
+        "answer": {
+          "ar": "نعم، يعود الروبوت إلى قاعدة الشحن بنفسه تلقائياً فور انخفاض مستوى البطارية أو عند الانتهاء من مهمة التنظيف.",
+          "en": "Yes. The robot returns to its charging base by itself when the battery runs low or when it finishes cleaning."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل يقوم الروبوت بالكنس والمسح معاً؟",
+          "en": "Does the robot sweep and mop at the same time?"
+        },
+        "answer": {
+          "ar": "نعم، يدعم الروبوت وظيفتي الكنس والمسح في نفس الوقت لتنظيف الأرضيات بكفاءة عالية.",
+          "en": "Yes. The robot sweeps and mops at the same time to clean floors efficiently."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل يمكنني تشغيل والتحكم بالروبوت من خارج المنزل عبر الموبايل؟",
+          "en": "Can I start and control the robot from outside the house with my phone?"
+        },
+        "answer": {
+          "ar": "نعم، يعمل الروبوت بنظام الواي فاي (Wi-Fi)، مما يتيح لك التحكم به، تشغيله، ومتابعة عمليات التنظيف من هاتفك المحمول وأنت في أي مكان خارج المنزل بكل سهولة.",
+          "en": "Yes. The robot works over Wi-Fi, so you can control it, start it and follow its cleaning from your phone wherever you are."
+        }
+      },
+      {
+        "question": {
+          "ar": "ماذا عن عمر البطارية ووقت التشغيل؟",
+          "en": "What about battery life and run time?"
+        },
+        "answer": {
+          "ar": "صُممت بطارية الروبوت لتمنحك وقتاً طويلاً ومناسباً لتنظيف مساحات واسعة، وفي حال نفادها أثناء العمل، يعود ليشحن نفسه ثم يتابع من حيث انتهى.",
+          "en": "The robot's battery is designed to clean large areas, and if it runs out mid-job it returns to recharge and then resumes where it stopped."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل تتوفر قطع التبديل والصيانة؟",
+          "en": "Are spare parts and maintenance available?"
+        },
+        "answer": {
+          "ar": "نعم، توفر ماركة إنفنت جميع قطع التبديل الأصلية والكفالة الشاملة لضمان استمرارية عمل الروبوت بأفضل كفاءة.",
+          "en": "Yes. Infinite provides all original spare parts and a comprehensive warranty to keep the robot working at its best."
+        }
+      }
+    ],
+    "images": [
+      "data/source-products/images/robot-d2/01.png",
+      "data/source-products/images/robot-d2/02.jpg",
+      "data/source-products/images/robot-d2/03.jpg",
+      "data/source-products/images/robot-d2/04.jpg"
+    ],
+    "video": "data/source-products/videos/robot-d2.mp4",
+    "legacyPath": "/products/robot-d2",
+    "reviewNotes": [],
+    "translationStatus": "machine"
+  },
+  {
+    "slug": "vacuum",
+    "sku": "X15",
+    "category": "cleaning",
+    "brand": "Infinite",
+    "name": {
+      "ar": "مكنسة كهربائية لاسلكية",
+      "en": "Cordless Vacuum Cleaner"
+    },
+    "description": {
+      "ar": "3 بـ 1, تكنس, تمسح, تشفط الغبار, تكنيس سجاد, بطارية 3000 مللي أمبير, تدوم لـ 120 دقيقة, ميزة تنظيف ذاتي للرول + تجفيف ذاتي للرول, القاعدة مزودة بمراوح لتجفيف الرول, مزود بزر للرذاذ للبقع العنيدة, قوتين للشفط, ماكس واقتصادي, قوة الشفط 11000 بار",
+      "en": "3-in-1: sweeps, mops and vacuums, carpet cleaning, 3000 mAh battery lasting 120 minutes, self-cleaning and self-drying roller, base with fans to dry the roller, spray button for stubborn stains, two suction modes (max and eco), 11000 Pa suction"
+    },
+    "highlights": [
+      {
+        "title": {
+          "ar": "قوة شفط",
+          "en": "Suction power"
+        },
+        "description": {
+          "ar": "11000 بار",
+          "en": "11000 Pa"
+        }
+      },
+      {
+        "title": {
+          "ar": "3 في 1",
+          "en": "3-in-1"
+        },
+        "description": {
+          "ar": "تكنس، تمسح، تشفط",
+          "en": "Sweeps, mops, vacuums"
+        }
+      },
+      {
+        "title": {
+          "ar": "تنظيف ذاتي",
+          "en": "Self-cleaning"
+        },
+        "description": {
+          "ar": "تجفيف تلقائي للرول",
+          "en": "Automatic roller drying"
+        }
+      }
+    ],
+    "specs": [
+      {
+        "key": {
+          "ar": "اللون",
+          "en": "Color"
+        },
+        "value": {
+          "ar": "أبيض",
+          "en": "White"
+        }
+      }
+    ],
+    "energy": {},
+    "priceMode": "visible",
+    "availability": "available",
+    "basePrice": "200",
+    "compareAtPrice": null,
+    "internalPrice": null,
+    "warrantyMonths": 12,
+    "warrantyTerms": null,
+    "faq": [
+      {
+        "question": {
+          "ar": "هل تقوم المكنسة بالكنس والمسح وتجفيف الأرضيات الصلبة وكنس السجاد؟",
+          "en": "Does the vacuum sweep, mop and dry hard floors and clean carpets?"
+        },
+        "answer": {
+          "ar": "نعم، صُممت المكنسة لتؤدي مهام متعددة تشمل الكنس، ومسح وتجفيف الأرضيات الصلبة، بالإضافة إلى كنس السجاد بكفاءة عالية بخطوة واحدة.",
+          "en": "Yes. The vacuum handles several tasks in one pass: sweeping, mopping and drying hard floors, and cleaning carpets efficiently."
+        }
+      },
+      {
+        "question": {
+          "ar": "كيف تعمل بطارية المكنسة اللاسلكية؟",
+          "en": "How does the cordless vacuum's battery work?"
+        },
+        "answer": {
+          "ar": "تعمل المكنسة بواسطة بطارية ليثيوم خارجية قابلة للتبديل بسعة 3000 مللي أمبير، والتي توفر طاقة قوية ووقت تشغيل مناسباً لتنظيف مساحات واسعة بكل سهولة.",
+          "en": "The vacuum runs on a removable 3000 mAh lithium battery that delivers strong power and enough run time to clean large areas easily."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل تدعم المكنسة نظام التنظيف الذاتي والتجفيف؟",
+          "en": "Does the vacuum support self-cleaning and drying?"
+        },
+        "answer": {
+          "ar": "نعم، تحتوي المكنسة على نظام تنظيف ذاتي، وتضم قاعدة الشحن مراوح مخصصة لتنشيف الرول وتجفيفه بعد الاستخدام، مما يحافظ عليه نظيفاً وخالياً من الروائح تماماً.",
+          "en": "Yes. The vacuum has a self-cleaning system, and its charging base has fans that dry the roller after use, keeping it clean and odor-free."
+        }
+      },
+      {
+        "question": {
+          "ar": "كيف يتم التعامل مع المياه النظيفة والمياه المتسخة؟",
+          "en": "How are clean and dirty water handled?"
+        },
+        "answer": {
+          "ar": "تحتوي المكنسة على خزانين منفصلين تماماً؛ خزان للمياه النظيفة مع محلول التنظيف، وخزان آخر مستقل لجمع المياه والأوساخ المتسخة لضمان نظافة دائمة وأداء صحي.",
+          "en": "The vacuum has two completely separate tanks: one for clean water with cleaning solution, and another for collecting dirty water and debris, for consistently hygienic cleaning."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل تنظف المكنسة البقع العنيدة؟",
+          "en": "Does the vacuum clean stubborn stains?"
+        },
+        "answer": {
+          "ar": "نعم، تحتوي المكنسة على زر تحكم أسفل القبضة يتيح ضخ كمية إضافية من محلول التنظيف عند الحاجة للتعامل مع البقع الصعبة والعنيدة وإزالتها بكفاءة.",
+          "en": "Yes. A button under the handle sprays extra cleaning solution when needed, to tackle tough, stubborn stains effectively."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل تتوفر قطع التبديل والكفالة لهذه المكنسة؟",
+          "en": "Are spare parts and a warranty available for this vacuum?"
+        },
+        "answer": {
+          "ar": "نعم، تأتي مع كفالة شاملة تغطي عيوب التصنيع، مع توفر جميع قطع التبديل الأصلية وملحقاتها لضمان استمرارية عمل الجهاز بكفاءة عالية.",
+          "en": "Yes. It comes with a comprehensive warranty covering manufacturing defects, with all original spare parts and accessories available to keep it working efficiently."
+        }
+      }
+    ],
+    "images": [
+      "data/source-products/images/vacuum/01.jpg",
+      "data/source-products/images/vacuum/02.png",
+      "data/source-products/images/vacuum/03.jpg",
+      "data/source-products/images/vacuum/04.jpg"
+    ],
+    "video": "data/source-products/videos/vacuum.mp4",
+    "legacyPath": "/products/vacuum",
+    "reviewNotes": [],
+    "translationStatus": "machine"
+  },
+  {
+    "slug": "laundry-machine",
+    "sku": "X30",
+    "category": "cleaning",
+    "brand": "Infinite",
+    "name": {
+      "ar": "غسالة إنفنت 10 كجم",
+      "en": "Infinite 10 kg Washing Machine"
+    },
+    "description": {
+      "ar": "استمتع بتجربة غسيل استثنائية مع غسالة إنفنت سعة 10 كجم، المصممة لتوفر لك أعلى مستويات النظافة والعناية الفائقة بأقمشتك. بفضل سرعة العصر العالية التي تصل إلى 1400 دورة في الدقيقة، ستحصل على ملابس شبه جافة في وقت قياسي، مما يقلل من وقت التجفيف بشكل ملحوظ.\n\nتتميز الغسالة بمحرك الدفع المباشر (Direct Drive) الذي يعمل بهدوء وكفاءة عالية ليمنحك أداءً قوياً يدوم طويلاً. كما يضمن الحوض المصنوع بالكامل من الستيل المقاوم للصدأ حماية ملابسك من التلف والحفاظ على لمعانها. مع مجموعة واسعة من البرامج المصممة خصيصاً للقطن والأقمشة الحساسة والملابس الرياضية، يمكنك الوثوق بأن ملابسك في أيدٍ أمينة. يأتي المنتج مع خدمة تركيب وكفالة شاملة مع توفر جميع قطع الغيار الأصلية لراحة بالك.",
+      "en": "Enjoy an exceptional washing experience with the Infinite 10 kg washing machine, designed to deliver the highest level of cleanliness and care for your fabrics. Thanks to a high spin speed of up to 1400 rpm, your clothes come out almost dry in record time, noticeably reducing drying time.\n\nThe machine features a Direct Drive motor that runs quietly and efficiently for strong, long-lasting performance. Its fully stainless-steel drum resists rust and protects your clothes and their shine. With a wide range of programs designed for cotton, delicates and sportswear, your clothes are in safe hands. The product comes with installation service and a comprehensive warranty, with all original spare parts available for your peace of mind."
+    },
+    "highlights": [
+      {
+        "title": {
+          "ar": "سرعة عصر عالية",
+          "en": "High spin speed"
+        },
+        "description": {
+          "ar": "1400 دورة/دقيقة",
+          "en": "1400 rpm"
+        }
+      },
+      {
+        "title": {
+          "ar": "محرك Direct Drive",
+          "en": "Direct Drive motor"
+        },
+        "description": {
+          "ar": "هدوء وكفاءة",
+          "en": "Quiet and efficient"
+        }
+      },
+      {
+        "title": {
+          "ar": "حوض ستيل بالكامل",
+          "en": "Fully stainless-steel drum"
+        },
+        "description": {
+          "ar": "متانة وحماية",
+          "en": "Durability and protection"
+        }
+      }
+    ],
+    "specs": [
+      {
+        "key": {
+          "ar": "اللون",
+          "en": "Color"
+        },
+        "value": {
+          "ar": "أسود",
+          "en": "Black"
+        }
+      }
+    ],
+    "energy": {},
+    "priceMode": "ask_price",
+    "availability": "coming_soon",
+    "basePrice": null,
+    "compareAtPrice": null,
+    "internalPrice": null,
+    "warrantyMonths": null,
+    "warrantyTerms": {
+      "ar": "كفالة شاملة",
+      "en": "Comprehensive warranty"
+    },
+    "faq": [
+      {
+        "question": {
+          "ar": "كم تبلغ سرعة العصر في هذه الغسالة؟",
+          "en": "What is the spin speed of this washing machine?"
+        },
+        "answer": {
+          "ar": "تأتي الغسالة بسرعات دوران عالية تصل إلى 1400 دورة في الدقيقة، مما يضمن تجفيفاً فعالاً وسريعاً للملابس.",
+          "en": "The washing machine spins at up to 1400 rpm, for fast and effective drying of your clothes."
+        }
+      },
+      {
+        "question": {
+          "ar": "كيف أختار البرنامج المناسب لأنواع الملابس المختلفة؟",
+          "en": "How do I choose the right program for different clothes?"
+        },
+        "answer": {
+          "ar": "تحتوي الغسالة على مجموعة واسعة من البرامج المتنوعة المصممة خصيصاً لتتناسب مع مختلف أنواع الأقمشة (مثل القطن، الأقمشة الحساسة، الملابس الرياضية، والغسيل السريع) للحفاظ على جودة الملابس ونظافتها القصوى.",
+          "en": "The washing machine has a wide range of programs designed for different fabrics (such as cotton, delicates, sportswear and quick wash) to keep clothes in top condition and perfectly clean."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل محرك الغسالة يعمل بنظام الدفع المباشر (Direct Drive)؟",
+          "en": "Does the washing machine use a Direct Drive motor?"
+        },
+        "answer": {
+          "ar": "نعم، تعتمد الغسالة على محرك بنظام الدفع المباشر (Direct Drive) المرتبط مباشرة بالحوض، مما يوفر أداءً أقوى، كفاءة أعلى، وهدوءاً أكبر أثناء التشغيل.",
+          "en": "Yes. The washing machine uses a Direct Drive motor connected directly to the drum, which gives stronger performance, higher efficiency and quieter operation."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل حوض الغسالة مصنوع من الستيل بالكامل؟",
+          "en": "Is the drum fully stainless steel?"
+        },
+        "answer": {
+          "ar": "نعم، حوض الغسالة مصنوع من الستيل بالكامل لضمان أعلى متانة، مقاومة الصدأ، وحماية الملابس لفترات طويلة.",
+          "en": "Yes. The drum is fully stainless steel for maximum durability, rust resistance and long-term protection of your clothes."
+        }
+      },
+      {
+        "question": {
+          "ar": "هل توفر الشركة خدمة التركيب وهل يوجد كفالة؟",
+          "en": "Does the company provide installation, and is there a warranty?"
+        },
+        "answer": {
+          "ar": "نعم، توفر الشركة خدمة التركيب لضمان التشغيل السليم، ويوجد كفالة شاملة تغطي عيوب التصنيع، مع توفر جميع قطع التبديل الأصلية وضمان خدمات الصيانة على المدى الطويل.",
+          "en": "Yes. The company provides installation to ensure correct operation, and there is a comprehensive warranty covering manufacturing defects, with all original spare parts and long-term maintenance services available."
+        }
+      }
+    ],
+    "images": [
+      "data/source-products/images/laundry-machine/01.png",
+      "data/source-products/images/laundry-machine/02.jpg"
+    ],
+    "video": null,
+    "legacyPath": "/products/laundry-machine",
+    "reviewNotes": [
+      "Warranty \"كفالة شاملة\" has no duration; owner must set it."
+    ],
+    "translationStatus": "machine"
+  }
+]

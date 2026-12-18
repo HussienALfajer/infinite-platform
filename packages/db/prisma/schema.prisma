@@ -1,0 +1,538 @@
+// Storefront domains for Track A (docs/17-domain-model.md, docs/19-roadmap.md).
+// Conventions:
+//  - Translatable text is JSONB: { "ar": "...", "en": "..." } (Arabic required).
+//  - Money is Decimal (numeric), never Float.
+//  - Demo-only rows carry isDemo = true and are deleted before launch (stage 11).
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+  moduleFormat = "esm"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// ───────────────────────── Settings ─────────────────────────
+
+enum TextDirection {
+  rtl
+  ltr
+}
+
+enum DigitStyle {
+  latn
+  arab
+}
+
+model Language {
+  code            String        @id
+  name            String
+  direction       TextDirection
+  digitStyle      DigitStyle    @default(latn)
+  defaultCurrency String?
+  isDefault       Boolean       @default(false)
+  active          Boolean       @default(true)
+  sortOrder       Int           @default(0)
+}
+
+// ───────────────────────── Money ─────────────────────────
+
+enum RoundingMode {
+  nearest
+  up
+  down
+}
+
+enum SymbolPosition {
+  before
+  after
+}
+
+model Currency {
+  code              String         @id @db.Char(3)
+  name              Json
+  symbol            String
+  decimals          Int            @default(0)
+  roundingStep      Decimal        @db.Decimal(18, 4)
+  roundingMode      RoundingMode   @default(nearest)
+  symbolPosition    SymbolPosition
+  isBase            Boolean        @default(false)
+  active            Boolean        @default(true)
+  needsConfirmation Boolean        @default(false)
+  rates             ExchangeRate[]
+  prices            ProductPrice[]
+  updatedAt         DateTime       @updatedAt
+}
+
+model ExchangeRate {
+  id            String   @id @default(uuid(7)) @db.Uuid
+  currency      Currency @relation(fields: [currencyCode], references: [code])
+  currencyCode  String   @db.Char(3)
+  /// Units of this currency per one unit of the base currency.
+  rate          Decimal  @db.Decimal(20, 8)
+  effectiveFrom DateTime @default(now())
+  setBy         String?
+  createdAt     DateTime @default(now())
+
+  @@index([currencyCode, effectiveFrom(sort: Desc)])
+}
+
+// ───────────────────────── Catalog ─────────────────────────
+
+enum PriceMode {
+  visible
+  ask_price
+  starting_from
+  offer
+}
+
+enum Availability {
+  available
+  out_of_stock
+  coming_soon
+  discontinued
+}
+
+enum PublishState {
+  draft
+  published
+  archived
+}
+
+enum TranslationStatus {
+  source
+  machine
+  reviewed
+}
+
+model Category {
+  id        String     @id @default(uuid(7)) @db.Uuid
+  slug      String     @unique
+  parent    Category?  @relation("CategoryTree", fields: [parentId], references: [id])
+  parentId  String?    @db.Uuid
+  children  Category[] @relation("CategoryTree")
+  name      Json
+  /// Search synonyms (Arabic, colloquial and English).
+  synonyms  String[]   @default([])
+  icon      String?
+  image     String?
+  sortOrder Int        @default(0)
+  seo       Json?
+  products  Product[]
+  createdAt DateTime   @default(now())
+  updatedAt DateTime   @updatedAt
+}
+
+model Brand {
+  id       String    @id @default(uuid(7)) @db.Uuid
+  slug     String    @unique
+  name     String
+  products Product[]
+}
+
+model Product {
+  id                String            @id @default(uuid(7)) @db.Uuid
+  slug              String            @unique
+  sku               String            @unique
+  category          Category          @relation(fields: [categoryId], references: [id])
+  categoryId        String            @db.Uuid
+  brand             Brand?            @relation(fields: [brandId], references: [id])
+  brandId           String?           @db.Uuid
+  name              Json
+  description       Json
+  highlights        Json              @default("[]")
+  /// [{ key: {ar,en}, value: {ar,en} }]
+  specs             Json              @default("[]")
+  /// { inverterW?, batteryWh?, batteryVoltage?, panelW? } used by the solar engine and Infy.
+  energy            Json              @default("{}")
+  faq               Json              @default("[]")
+  priceMode         PriceMode         @default(visible)
+  availability      Availability      @default(available)
+  expectedDate      DateTime?
+  /// Price in the base currency.
+  basePrice         Decimal?          @db.Decimal(18, 4)
+  /// Old price shown struck through in offer mode.
+  compareAtPrice    Decimal?          @db.Decimal(18, 4)
+  /// Never exposed publicly.
+  internalPrice     Decimal?          @db.Decimal(18, 4)
+  offerStartsAt     DateTime?
+  offerEndsAt       DateTime?
+  warrantyMonths    Int?
+  warrantyTerms     Json?
+  installmentEligible Boolean         @default(false)
+  publishState      PublishState      @default(published)
+  translationStatus TranslationStatus @default(machine)
+  /// Open data issues waiting for the owner (docs/18 §5).
+  reviewNotes       String[]          @default([])
+  seo               Json?
+  isDemo            Boolean           @default(false)
+  prices            ProductPrice[]
+  media             ProductMedia[]
+  stock             Stock[]
+  leads             Lead[]
+  alerts            StockAlert[]
+  orderLines        OrderLine[]
+  cartItems         CartItem[]
+  createdAt         DateTime          @default(now())
+  updatedAt         DateTime          @updatedAt
+
+  @@index([categoryId, publishState])
+}
+
+enum PriceSource {
+  manual
+  auto
+}
+
+/// Explicit per-currency price. Without a row, the price is converted from basePrice.
+model ProductPrice {
+  id           String      @id @default(uuid(7)) @db.Uuid
+  product      Product     @relation(fields: [productId], references: [id], onDelete: Cascade)
+  productId    String      @db.Uuid
+  currency     Currency    @relation(fields: [currencyCode], references: [code])
+  currencyCode String      @db.Char(3)
+  priceList    String      @default("retail")
+  amount       Decimal     @db.Decimal(18, 4)
+  source       PriceSource @default(manual)
+
+  @@unique([productId, currencyCode, priceList])
+}
+
+enum MediaKind {
+  image
+  video
+  frames360
+  model3d
+  document
+}
+
+model ProductMedia {
+  id        String    @id @default(uuid(7)) @db.Uuid
+  product   Product   @relation(fields: [productId], references: [id], onDelete: Cascade)
+  productId String    @db.Uuid
+  kind      MediaKind
+  /// Object key in the media bucket.
+  key       String
+  alt       Json?
+  width     Int?
+  height    Int?
+  sortOrder Int       @default(0)
+  /// Content hash of the source file, used to make seeding idempotent.
+  checksum  String?
+
+  @@unique([productId, key])
+}
+
+// ───────────────────────── Locations ─────────────────────────
+
+model Governorate {
+  code         String   @id
+  name         Json
+  deliveryDays Int      @default(3)
+  /// Default peak sun hours for the solar engine (admin-managed).
+  peakSunHours Decimal  @db.Decimal(4, 2)
+  active       Boolean  @default(true)
+  branches     Branch[]
+  addresses    Address[]
+}
+
+model Branch {
+  id              String      @id @default(uuid(7)) @db.Uuid
+  code            String      @unique
+  name            Json
+  city            Json
+  address         Json
+  governorate     Governorate @relation(fields: [governorateCode], references: [code])
+  governorateCode String
+  phone           String?
+  lat             Decimal?    @db.Decimal(9, 6)
+  lng             Decimal?    @db.Decimal(9, 6)
+  stock           Stock[]
+}
+
+model Stock {
+  product   Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+  productId String  @db.Uuid
+  branch    Branch  @relation(fields: [branchId], references: [id], onDelete: Cascade)
+  branchId  String  @db.Uuid
+  quantity  Int     @default(0)
+
+  @@id([productId, branchId])
+}
+
+model ShippingCompany {
+  id     String  @id @default(uuid(7)) @db.Uuid
+  code   String  @unique
+  name   Json
+  active Boolean @default(true)
+}
+
+/// Old site URLs kept for SEO (301 redirects).
+model Redirect {
+  fromPath   String @id
+  toPath     String
+  statusCode Int    @default(301)
+}
+
+// ───────────────────────── Auth (Better Auth) ─────────────────────────
+
+model User {
+  id            String    @id
+  name          String
+  email         String    @unique
+  emailVerified Boolean   @default(false)
+  image         String?
+  phone         String?   @unique
+  locale        String    @default("ar")
+  currency      String?   @db.Char(3)
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+  sessions      Session[]
+  accounts      Account[]
+  customer      Customer?
+
+  @@map("user")
+}
+
+model Session {
+  id        String   @id
+  expiresAt DateTime
+  token     String   @unique
+  ipAddress String?
+  userAgent String?
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([userId])
+  @@map("session")
+}
+
+model Account {
+  id                    String    @id
+  accountId             String
+  providerId            String
+  userId                String
+  user                  User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  accessToken           String?
+  refreshToken          String?
+  idToken               String?
+  accessTokenExpiresAt  DateTime?
+  refreshTokenExpiresAt DateTime?
+  scope                 String?
+  password              String?
+  createdAt             DateTime  @default(now())
+  updatedAt             DateTime  @updatedAt
+
+  @@index([userId])
+  @@map("account")
+}
+
+model Verification {
+  id         String   @id
+  identifier String
+  value      String
+  expiresAt  DateTime
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  @@index([identifier])
+  @@map("verification")
+}
+
+// ───────────────────────── Customers ─────────────────────────
+
+model Customer {
+  id                String       @id @default(uuid(7)) @db.Uuid
+  user              User?        @relation(fields: [userId], references: [id])
+  userId            String?      @unique
+  name              String
+  /// WhatsApp number in E.164.
+  phone             String       @unique
+  email             String?
+  preferredLocale   String       @default("ar")
+  preferredCurrency String?      @db.Char(3)
+  whatsappOptIn     Boolean      @default(false)
+  whatsappOptOutAt  DateTime?
+  isDemo            Boolean      @default(false)
+  addresses         Address[]
+  orders            Order[]
+  leads             Lead[]
+  createdAt         DateTime     @default(now())
+}
+
+model Address {
+  id              String      @id @default(uuid(7)) @db.Uuid
+  customer        Customer    @relation(fields: [customerId], references: [id], onDelete: Cascade)
+  customerId      String      @db.Uuid
+  governorate     Governorate @relation(fields: [governorateCode], references: [code])
+  governorateCode String
+  area            String
+  details         String
+  lat             Decimal?    @db.Decimal(9, 6)
+  lng             Decimal?    @db.Decimal(9, 6)
+}
+
+// ───────────────────────── Cart & orders ─────────────────────────
+
+model Cart {
+  id           String     @id @default(uuid(7)) @db.Uuid
+  /// Anonymous cart token (cookie) or a customer's cart.
+  token        String     @unique
+  customerId   String?    @db.Uuid
+  currencyCode String     @db.Char(3)
+  items        CartItem[]
+  updatedAt    DateTime   @updatedAt
+}
+
+model CartItem {
+  id        String  @id @default(uuid(7)) @db.Uuid
+  cart      Cart    @relation(fields: [cartId], references: [id], onDelete: Cascade)
+  cartId    String  @db.Uuid
+  product   Product @relation(fields: [productId], references: [id])
+  productId String  @db.Uuid
+  quantity  Int
+
+  @@unique([cartId, productId])
+}
+
+enum OrderStatus {
+  new
+  awaiting_confirmation
+  contacting_customer
+  confirmed
+  preparing
+  shipped
+  ready_for_pickup
+  delivered
+  rejected
+  cancelled
+  return_requested
+  returned
+}
+
+enum PaymentStatus {
+  unpaid
+  collected
+  settled
+  awaiting_receipt
+  under_review
+  paid
+  rejected
+  amount_mismatch
+}
+
+enum PaymentMethod {
+  cash_on_delivery
+  sham_cash
+  installment
+}
+
+model Order {
+  id                 String        @id @default(uuid(7)) @db.Uuid
+  number             String        @unique
+  customer           Customer      @relation(fields: [customerId], references: [id])
+  customerId         String        @db.Uuid
+  currencyCode       String        @db.Char(3)
+  /// Rate of the order currency against the base currency at placement time.
+  rateSnapshot       Decimal       @db.Decimal(20, 8)
+  baseCurrency       String        @db.Char(3)
+  subtotal           Decimal       @db.Decimal(18, 4)
+  shippingFee        Decimal       @db.Decimal(18, 4) @default(0)
+  total              Decimal       @db.Decimal(18, 4)
+  totalBase          Decimal       @db.Decimal(18, 4)
+  status             OrderStatus   @default(new)
+  paymentStatus      PaymentStatus @default(unpaid)
+  paymentMethod      PaymentMethod
+  governorateCode    String
+  addressSnapshot    Json
+  installationWanted Boolean       @default(false)
+  customerNote       String?
+  internalNote       String?
+  isDemo             Boolean       @default(false)
+  lines              OrderLine[]
+  events             OrderEvent[]
+  createdAt          DateTime      @default(now())
+  updatedAt          DateTime      @updatedAt
+
+  @@index([status, createdAt])
+}
+
+model OrderLine {
+  id          String  @id @default(uuid(7)) @db.Uuid
+  order       Order   @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  orderId     String  @db.Uuid
+  product     Product @relation(fields: [productId], references: [id])
+  productId   String  @db.Uuid
+  sku         String
+  nameSnapshot Json
+  quantity    Int
+  unitPrice   Decimal @db.Decimal(18, 4)
+  unitPriceBase Decimal @db.Decimal(18, 4)
+  lineTotal   Decimal @db.Decimal(18, 4)
+}
+
+model OrderEvent {
+  id        String   @id @default(uuid(7)) @db.Uuid
+  order     Order    @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  orderId   String   @db.Uuid
+  type      String
+  /// web | whatsapp | admin | system
+  channel   String
+  actor     String?
+  payload   Json?
+  createdAt DateTime @default(now())
+
+  @@index([orderId, createdAt])
+}
+
+// ───────────────────────── Leads & alerts ─────────────────────────
+
+enum LeadStatus {
+  new
+  contacted
+  quoted
+  won
+  lost
+}
+
+model Lead {
+  id         String     @id @default(uuid(7)) @db.Uuid
+  /// ask_price | whatsapp_button | solar_calculator | infy | contact_form
+  source     String
+  product    Product?   @relation(fields: [productId], references: [id])
+  productId  String?    @db.Uuid
+  customer   Customer?  @relation(fields: [customerId], references: [id])
+  customerId String?    @db.Uuid
+  phone      String?
+  locale     String     @default("ar")
+  payload    Json?
+  status     LeadStatus @default(new)
+  isDemo     Boolean    @default(false)
+  createdAt  DateTime   @default(now())
+
+  @@index([status, createdAt])
+}
+
+enum AlertKind {
+  back_in_stock
+  price_drop
+}
+
+model StockAlert {
+  id         String    @id @default(uuid(7)) @db.Uuid
+  product    Product   @relation(fields: [productId], references: [id], onDelete: Cascade)
+  productId  String    @db.Uuid
+  kind       AlertKind
+  /// whatsapp | push | email
+  channel    String
+  contact    String
+  locale     String    @default("ar")
+  notifiedAt DateTime?
+  createdAt  DateTime  @default(now())
+
+  @@unique([productId, kind, channel, contact])
+}

@@ -1,0 +1,161 @@
+/*
+ * Design tokens, 1:1 with the Figma file "Infinite — Design System" (docs/22-design-system.md).
+ * Primitives are raw values; semantic tokens alias them per theme. Components use semantic tokens only.
+ * Usage in an app: @import "tailwindcss"; @import "@infinite/ui/tokens.css";
+ */
+
+/* Declare both schemes so browsers do not force-darken the site (docs/14 §3). */
+:root {
+  color-scheme: light dark;
+}
+:root[data-theme='light'] {
+  color-scheme: light;
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+}
+
+@theme {
+  /* ── Primitives ── */
+  --color-blue-50: #eef6fd;
+  --color-blue-100: #d4e9fd;
+  --color-blue-200: #a9d2f7;
+  --color-blue-300: #74b4ea;
+  --color-blue-400: #3d92d3;
+  --color-blue-500: #0e77b8;
+  --color-blue-600: #00639c; /* official brand blue */
+  --color-blue-700: #004f7f;
+  --color-blue-800: #003d63;
+  --color-blue-900: #002b47;
+  --color-blue-950: #001a2c;
+  --color-neutral-0: #ffffff;
+  --color-neutral-50: #f7f9fb;
+  --color-neutral-100: #eef2f6;
+  --color-neutral-200: #e1e7ee;
+  --color-neutral-300: #c9d2dc;
+  --color-neutral-400: #9aa7b5;
+  --color-neutral-500: #6b7889;
+  --color-neutral-600: #4e5a6a;
+  --color-neutral-700: #36414f;
+  --color-neutral-800: #222b36;
+  --color-neutral-900: #141b24;
+  --color-neutral-950: #0b1017;
+  --color-green-100: #dcf5e6;
+  --color-green-400: #34c77b;
+  --color-green-600: #138a4a;
+  --color-green-900: #0b3d23;
+  --color-amber-100: #fef3d7;
+  --color-amber-400: #f5b83d;
+  --color-amber-600: #a86a12;
+  --color-amber-900: #4a3209;
+  --color-red-100: #fde4e4;
+  --color-red-400: #f26b6b;
+  --color-red-600: #c92a2a;
+  --color-red-900: #5c1414;
+  --color-whatsapp-500: #25d366;
+  --color-whatsapp-700: #0f7a3f;
+  --color-cyan-200: #a8e3ff;
+  --color-cyan-400: #4cc2ff;
+
+  /* ── Semantic (light values; dark overrides below) ── */
+  --color-bg-page: var(--color-neutral-50);
+  --color-bg-surface: var(--color-neutral-0);
+  --color-bg-surface-raised: var(--color-neutral-0);
+  --color-bg-subtle: var(--color-neutral-100);
+  --color-bg-brand: var(--color-blue-600);
+  --color-bg-brand-hover: var(--color-blue-700);
+  --color-bg-brand-subtle: var(--color-blue-50);
+  --color-bg-brand-muted: var(--color-blue-100);
+  --color-bg-solar-subtle: var(--color-amber-100);
+  --color-bg-success-subtle: var(--color-green-100);
+  --color-bg-warning-subtle: var(--color-amber-100);
+  --color-bg-danger: var(--color-red-600);
+  --color-bg-danger-subtle: var(--color-red-100);
+  --color-bg-whatsapp: var(--color-whatsapp-700);
+  --color-bg-disabled: var(--color-neutral-200);
+  --color-bg-inverse: var(--color-neutral-900);
+  --color-text-primary: var(--color-neutral-900);
+  --color-text-secondary: var(--color-neutral-600);
+  --color-text-tertiary: var(--color-neutral-500);
+  --color-text-disabled: var(--color-neutral-400);
+  --color-text-brand: var(--color-blue-600);
+  --color-text-on-brand: var(--color-neutral-0);
+  --color-text-on-whatsapp: var(--color-neutral-0);
+  --color-text-inverse: var(--color-neutral-0);
+  --color-text-success: var(--color-green-600);
+  --color-text-warning: var(--color-amber-600);
+  --color-text-danger: var(--color-red-600);
+  --color-text-on-danger: var(--color-neutral-0);
+  --color-border-default: var(--color-neutral-200);
+  --color-border-strong: var(--color-neutral-300);
+  --color-border-brand: var(--color-blue-600);
+  --color-border-focus: var(--color-blue-500);
+  --color-border-danger: var(--color-red-600);
+  --color-icon-primary: var(--color-neutral-700);
+  --color-icon-secondary: var(--color-neutral-500);
+  --color-icon-brand: var(--color-blue-600);
+  --color-icon-solar: var(--color-amber-400);
+  --color-icon-on-brand: var(--color-neutral-0);
+  --color-infy-visor: var(--color-neutral-950);
+  --color-infy-eye: var(--color-cyan-400);
+  --color-infy-eye-glow: var(--color-cyan-200);
+  --color-infy-body: var(--color-neutral-0);
+  --color-infy-accent: var(--color-blue-500);
+
+  /* ── Dimensions ── */
+  --spacing: 4px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --radius-2xl: 28px;
+
+  /* ── Typography ── */
+  --font-heading: var(--font-alexandria), 'Alexandria', system-ui, sans-serif;
+  --font-sans: var(--font-readex), 'Readex Pro', system-ui, sans-serif;
+
+  /* ── Effects ── */
+  --shadow-card: 0 1px 2px rgb(10 23 41 / 0.06), 0 4px 12px -2px rgb(10 23 41 / 0.06);
+  --shadow-raised: 0 4px 8px -2px rgb(10 23 41 / 0.08), 0 12px 24px -6px rgb(10 23 41 / 0.1);
+  --shadow-overlay: 0 8px 16px -4px rgb(10 23 41 / 0.12), 0 24px 48px -12px rgb(10 23 41 / 0.16);
+}
+
+/* Dark theme: explicit choice, or "auto" following the system. */
+:root[data-theme='dark'] {
+  --color-bg-page: var(--color-neutral-950);
+  --color-bg-surface: var(--color-neutral-900);
+  --color-bg-surface-raised: var(--color-neutral-800);
+  --color-bg-subtle: var(--color-neutral-800);
+  --color-bg-brand: var(--color-blue-400);
+  --color-bg-brand-hover: var(--color-blue-300);
+  --color-bg-brand-subtle: var(--color-blue-950);
+  --color-bg-brand-muted: var(--color-blue-900);
+  --color-bg-solar-subtle: var(--color-amber-900);
+  --color-bg-success-subtle: var(--color-green-900);
+  --color-bg-warning-subtle: var(--color-amber-900);
+  --color-bg-danger: var(--color-red-400);
+  --color-bg-danger-subtle: var(--color-red-900);
+  --color-bg-disabled: var(--color-neutral-800);
+  --color-bg-inverse: var(--color-neutral-50);
+  --color-text-primary: var(--color-neutral-50);
+  --color-text-secondary: var(--color-neutral-400);
+  --color-text-disabled: var(--color-neutral-600);
+  --color-text-brand: var(--color-blue-300);
+  --color-text-on-brand: var(--color-neutral-950);
+  --color-text-inverse: var(--color-neutral-900);
+  --color-text-success: var(--color-green-400);
+  --color-text-warning: var(--color-amber-400);
+  --color-text-danger: var(--color-red-400);
+  --color-text-on-danger: var(--color-neutral-950);
+  --color-border-default: var(--color-neutral-700);
+  --color-border-strong: var(--color-neutral-600);
+  --color-border-brand: var(--color-blue-400);
+  --color-border-focus: var(--color-blue-300);
+  --color-border-danger: var(--color-red-400);
+  --color-icon-primary: var(--color-neutral-200);
+  --color-icon-secondary: var(--color-neutral-400);
+  --color-icon-brand: var(--color-blue-300);
+  --color-icon-on-brand: var(--color-neutral-950);
+  --color-infy-body: var(--color-neutral-100);
+  --color-infy-accent: var(--color-blue-400);
+}

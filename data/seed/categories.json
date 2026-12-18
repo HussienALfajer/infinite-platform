@@ -1,0 +1,136 @@
+[
+  {
+    "slug": "solar",
+    "parent": null,
+    "name": {
+      "ar": "طاقة شمسية",
+      "en": "Solar Energy"
+    },
+    "sortOrder": 1,
+    "synonyms": [
+      "طاقة",
+      "سولار",
+      "solar",
+      "منظومة"
+    ]
+  },
+  {
+    "slug": "inverters",
+    "parent": "solar",
+    "name": {
+      "ar": "انفرترات",
+      "en": "Inverters"
+    },
+    "sortOrder": 1,
+    "synonyms": [
+      "انفرتر",
+      "إنفرتر",
+      "عاكس",
+      "inverter"
+    ]
+  },
+  {
+    "slug": "batteries",
+    "parent": "solar",
+    "name": {
+      "ar": "بطاريات",
+      "en": "Batteries"
+    },
+    "sortOrder": 2,
+    "synonyms": [
+      "بطارية",
+      "ليثيوم",
+      "ليتيوم",
+      "بطاريه",
+      "battery",
+      "lithium"
+    ]
+  },
+  {
+    "slug": "panels",
+    "parent": "solar",
+    "name": {
+      "ar": "ألواح شمسية",
+      "en": "Solar Panels"
+    },
+    "sortOrder": 3,
+    "synonyms": [
+      "لوح",
+      "لوحة",
+      "الواح",
+      "ألواح",
+      "بانل",
+      "panel"
+    ]
+  },
+  {
+    "slug": "ac",
+    "parent": null,
+    "name": {
+      "ar": "مكيفات",
+      "en": "Air Conditioners"
+    },
+    "sortOrder": 2,
+    "synonyms": [
+      "مكيف",
+      "مكيّف",
+      "سبليت",
+      "تكييف",
+      "ac",
+      "air conditioner"
+    ]
+  },
+  {
+    "slug": "kitchen",
+    "parent": null,
+    "name": {
+      "ar": "أجهزة مطبخ",
+      "en": "Kitchen Appliances"
+    },
+    "sortOrder": 3,
+    "synonyms": [
+      "براد",
+      "ثلاجة",
+      "تلاجة",
+      "ليزرية",
+      "تحريضية",
+      "غاز كهربائي",
+      "fridge",
+      "induction",
+      "cooker"
+    ]
+  },
+  {
+    "slug": "heating",
+    "parent": null,
+    "name": {
+      "ar": "أجهزة تدفئة",
+      "en": "Heating"
+    },
+    "sortOrder": 4,
+    "synonyms": [
+      "صوبة",
+      "صوبيا",
+      "مدفأة",
+      "سخان",
+      "heater"
+    ]
+  },
+  {
+    "slug": "cleaning",
+    "parent": null,
+    "name": {
+      "ar": "أجهزة تنظيف",
+      "en": "Cleaning"
+    },
+    "sortOrder": 5,
+    "synonyms": [
+      "روبوت",
+      "مكنسة",
+      "غسالة",
+      "vacuum",
+      "robot",
+      "washing machine"
+    ]
+  }
+]

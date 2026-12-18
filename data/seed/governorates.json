@@ -1,0 +1,128 @@
+[
+  {
+    "code": "damascus",
+    "name": {
+      "ar": "دمشق",
+      "en": "Damascus"
+    },
+    "deliveryDays": 3,
+    "peakSunHours": 5
+  },
+  {
+    "code": "rif-dimashq",
+    "name": {
+      "ar": "ريف دمشق",
+      "en": "Rif Dimashq"
+    },
+    "deliveryDays": 3,
+    "peakSunHours": 5
+  },
+  {
+    "code": "aleppo",
+    "name": {
+      "ar": "حلب",
+      "en": "Aleppo"
+    },
+    "deliveryDays": 1,
+    "peakSunHours": 5
+  },
+  {
+    "code": "homs",
+    "name": {
+      "ar": "حمص",
+      "en": "Homs"
+    },
+    "deliveryDays": 3,
+    "peakSunHours": 5
+  },
+  {
+    "code": "hama",
+    "name": {
+      "ar": "حماة",
+      "en": "Hama"
+    },
+    "deliveryDays": 3,
+    "peakSunHours": 5
+  },
+  {
+    "code": "latakia",
+    "name": {
+      "ar": "اللاذقية",
+      "en": "Latakia"
+    },
+    "deliveryDays": 3,
+    "peakSunHours": 5
+  },
+  {
+    "code": "tartus",
+    "name": {
+      "ar": "طرطوس",
+      "en": "Tartus"
+    },
+    "deliveryDays": 3,
+    "peakSunHours": 5
+  },
+  {
+    "code": "idlib",
+    "name": {
+      "ar": "إدلب",
+      "en": "Idlib"
+    },
+    "deliveryDays": 3,
+    "peakSunHours": 5
+  },
+  {
+    "code": "raqqa",
+    "name": {
+      "ar": "الرقة",
+      "en": "Raqqa"
+    },
+    "deliveryDays": 3,
+    "peakSunHours": 5
+  },
+  {
+    "code": "deir-ez-zor",
+    "name": {
+      "ar": "دير الزور",
+      "en": "Deir ez-Zor"
+    },
+    "deliveryDays": 3,
+    "peakSunHours": 5
+  },
+  {
+    "code": "hasakah",
+    "name": {
+      "ar": "الحسكة",
+      "en": "Al-Hasakah"
+    },
+    "deliveryDays": 3,
+    "peakSunHours": 5
+  },
+  {
+    "code": "daraa",
+    "name": {
+      "ar": "درعا",
+      "en": "Daraa"
+    },
+    "deliveryDays": 3,
+    "peakSunHours": 5
+  },
+  {
+    "code": "as-suwayda",
+    "name": {
+      "ar": "السويداء",
+      "en": "As-Suwayda"
+    },
+    "deliveryDays": 3,
+    "peakSunHours": 5
+  },
+  {
+    "code": "quneitra",
+    "name": {
+      "ar": "القنيطرة",
+      "en": "Quneitra"
+    },
+    "deliveryDays": 3,
+    "peakSunHours": 5
+  }
+]

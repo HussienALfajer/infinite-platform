@@ -1,0 +1,27 @@
+{
+  "name": "infinite-platform",
+  "private": true,
+  "packageManager": "pnpm@12.4.1",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "infra:up": "docker compose -f docker-compose.dev.yml up -d",
+    "infra:down": "docker compose -f docker-compose.dev.yml down",
+    "seed:build": "pnpm --filter @infinite/db seed:build",
+    "db:migrate": "pnpm --filter @infinite/db migrate:dev",
+    "db:seed": "pnpm --filter @infinite/db seed"
+  },
+  "devDependencies": {
+    "prettier": "3.10.3",
+    "turbo": "2.11.17",
+    "typescript": "~6.0.3"
+  }
+}

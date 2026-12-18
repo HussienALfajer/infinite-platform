@@ -2,7 +2,9 @@
 
 This repository will hold the website, online store and admin panel for **Infinite / Infinite Power (انفنيت / انفنيت بور)**, a Syrian trading company that imports and supplies electrical home appliances and solar-energy equipment under its own brand and warranty.
 
-**Current phase: specification, technology stack and build order approved; next step is Stage 0 (foundation).**
+**Current phase: Stage 0 (foundation) in progress.** Done: design system v0.1 in Figma, monorepo, shared packages, database schema, seeds, web and API skeletons, CI. Remaining: see [docs/19-roadmap.md §5](docs/19-roadmap.md#5-stage-0-progress).
+
+Local development: see "Development" in [README.md](README.md).
 
 Build order (see [docs/19-roadmap.md](docs/19-roadmap.md)): **Track A, the demo storefront for the company (stages 0–6)**, then, after the company approves, **Track B: admin, WhatsApp operations, real Infy, launch (stages 7–11)**. In Track A, data comes from idempotent seed scripts (`data/seed/`), Infy is simulated with a mock provider, and the demo site is `noindex`. In every stage: Figma design → API contract → backend → frontend → verify → commit and push.
 

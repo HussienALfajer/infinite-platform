@@ -1,0 +1,5 @@
+{
+  "extends": "@infinite/config/tsconfig.nest.json",
+  "compilerOptions": { "types": ["node"], "rootDir": "${configDir}/src" },
+  "include": ["src"]
+}

@@ -63,3 +63,20 @@ Approved by the owner on 2026-12-18 (decisions D-31 to D-35 in [02](02-confirmed
 Stage 0 designs the **design system** in Figma first (color tokens sampled from the logo, Arabic and Latin typography, core components, light and dark variables, Infy mascot states), and its variables map 1:1 to the code tokens in `packages/ui`.
 
 Backend work that does not depend on screens (schema for well-specified domains, seeds, infrastructure) may run in parallel with design.
+
+## 5. Stage 0 progress
+
+| Item | Status |
+|---|---|
+| Design system in Figma (tokens, Light/Dark, typography, core components, Infy faces) | Done, v0.1 awaiting owner review ([22](22-design-system.md)) |
+| Monorepo (pnpm + Turborepo), shared TypeScript config | Done |
+| `packages/pricing`, `solar`, `i18n`, `validation`, `ui` (tokens) | Done, with unit tests |
+| Database schema for storefront domains + auth tables, first migrations | Done (`packages/db`) |
+| Seed JSON (32 products, EN translations marked `machine`, data fixes) + idempotent seed scripts + media upload | Done; open data issues in [20 Q-23](20-open-questions.md) |
+| Storefront skeleton: `/ar` and `/en`, RTL/LTR, light/dark/auto, brand-color protection, `noindex`, demo banner, 301 from `/products/<id>` | Done (`apps/web`) |
+| API skeleton: health, catalog (hidden prices never exposed), Swagger, rate limiting, Better Auth base | Done (`apps/api`) |
+| CI (format, migrate, seed, typecheck, test, build) | Done (`.github/workflows/ci.yml`) |
+| ESLint configuration | Pending |
+| Media pipeline in the worker (image variants, background cleanup) | Pending (moved into Stage 1, where product pages first need it) |
+| Contabo VPS with Coolify, demo subdomain, deploys | Pending: needs the server and the domain ([20 Q-20](20-open-questions.md)) |
+| Object storage decision after MinIO's end of life | Pending owner decision ([20 Q-21](20-open-questions.md)) |

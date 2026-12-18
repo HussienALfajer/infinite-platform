@@ -1,0 +1,34 @@
+[
+  {
+    "code": "aleppo-aziziyah",
+    "name": {
+      "ar": "فرع العزيزية",
+      "en": "Al-Aziziyah Branch"
+    },
+    "city": {
+      "ar": "حلب",
+      "en": "Aleppo"
+    },
+    "governorate": "aleppo",
+    "address": {
+      "ar": "شارع سينما أوغاريت، مقابل مدرسة المحبة",
+      "en": "Ugarit Cinema Street, opposite Al-Mahabba School"
+    }
+  },
+  {
+    "code": "damascus-qusour",
+    "name": {
+      "ar": "فرع القصور",
+      "en": "Al-Qusour Branch"
+    },
+    "city": {
+      "ar": "دمشق",
+      "en": "Damascus"
+    },
+    "governorate": "damascus",
+    "address": {
+      "ar": "القصور، شارع الكندي",
+      "en": "Al-Qusour, Al-Kindi Street"
+    }
+  }
+]

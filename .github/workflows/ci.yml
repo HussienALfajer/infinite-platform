@@ -1,0 +1,50 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: pgvector/pgvector:pg17
+        env:
+          POSTGRES_USER: infinite
+          POSTGRES_PASSWORD: infinite
+          POSTGRES_DB: infinite
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U infinite" --health-interval 5s --health-retries 10
+    env:
+      DATABASE_URL: postgresql://infinite:infinite@localhost:5432/infinite
+      BETTER_AUTH_SECRET: ci-only-secret-not-used-in-production
+      NEXT_PUBLIC_NOINDEX: 'true'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm format:check
+      - name: Migrate and seed (database only)
+        run: |
+          pnpm --filter @infinite/validation build
+          pnpm --filter @infinite/db generate
+          pnpm --filter @infinite/db migrate:deploy
+          pnpm --filter @infinite/db seed --no-media
+      - name: Seed files are up to date
+        run: pnpm seed:build && git diff --exit-code data/seed
+      - run: pnpm typecheck
+      - run: pnpm test
+      - run: pnpm build

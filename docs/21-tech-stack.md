@@ -208,4 +208,22 @@ docs/                   Specification
 
 ## 17. Versions
 
-Use the latest stable version of every dependency at project setup and record the exact versions in the lockfile. Known at the time of writing: Next.js 16.x (active LTS), React 19.x, Baileys 7.0.x, DeepSeek V4 models. Never use beta or RC packages in production code paths without the owner's approval.
+Use the latest stable version of every dependency at project setup and record the exact versions in the lockfile.
+
+Versions pinned at setup (2026-12-18):
+
+| Package | Version | Note |
+|---|---|---|
+| Node.js / pnpm | 24 / 12.4 | |
+| TypeScript | 6.0.x | 7.x (native compiler) is out, but typescript-eslint and the NestJS CLI still require `< 6.1`; move to 7 when the ecosystem supports it |
+| Next.js / React | 16.5 / 19.3 | |
+| next-intl / next-themes | 4.17 / 0.4 | |
+| Tailwind CSS | 4.3 | |
+| NestJS | 12.7 | |
+| Prisma | 7.10 | `prisma` 8 is tagged `latest` on npm but is still a release candidate, so 7.10 (stable) is used, with the `@prisma/adapter-pg` driver adapter |
+| Zod | 4.6 | |
+| Better Auth | 1.7 | |
+| Vitest | 5.1 | |
+| Turborepo | 2.11 | |
+
+MinIO: see [20 Q-21](20-open-questions.md). Local development uses the community `pgsty/minio` image until the owner decides. Known at the time of writing: Next.js 16.x (active LTS), React 19.x, Baileys 7.0.x, DeepSeek V4 models. Never use beta or RC packages in production code paths without the owner's approval.

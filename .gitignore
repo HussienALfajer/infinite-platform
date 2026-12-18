@@ -20,3 +20,12 @@ build/
 .next/
 coverage/
 *.log
+
+# Turborepo
+.turbo/
+
+# Prisma generated client
+packages/db/src/generated/
+
+# Next.js generated
+next-env.d.ts

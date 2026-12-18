@@ -2,7 +2,35 @@
 
 Website, online store, admin panel and the **Infy (إنفي)** AI assistant for **Infinite / Infinite Power (انفنيت)**, a Syrian company that supplies electrical home appliances and solar-energy equipment under its own brand and warranty.
 
-**Status:** the specification and technology stack are approved, and the next step is project setup.
+**Status:** Stage 0 (foundation) in progress. See [docs/19-roadmap.md](docs/19-roadmap.md#5-stage-0-progress).
+
+## Development
+
+Requirements: Node.js 24, pnpm 12, Docker.
+
+```bash
+cp .env.example .env
+pnpm install
+pnpm infra:up        # PostgreSQL + pgvector, Redis, Meilisearch, S3 storage (docker-compose.dev.yml)
+pnpm db:migrate      # apply Prisma migrations
+pnpm db:seed         # load data/seed/*.json and upload product media (idempotent)
+pnpm --filter @infinite/api build && pnpm --filter @infinite/api start   # API on :4000, docs at /docs
+pnpm --filter @infinite/web dev                                          # storefront on :3000 (/ar, /en)
+```
+
+Other commands: `pnpm test`, `pnpm typecheck`, `pnpm build`, `pnpm format`, and `pnpm seed:build` (regenerates `data/seed/` from `data/source-products/` plus `data/seed/i18n/en.json`).
+
+| Path | Contents |
+|---|---|
+| `apps/web` | Next.js 16 storefront (next-intl, next-themes, Tailwind v4) |
+| `apps/api` | NestJS API: health, catalog, Better Auth at `/api/auth`, Swagger at `/docs` |
+| `packages/db` | Prisma schema and migrations, seed builder and seed loader |
+| `packages/pricing` | Exact decimal money math and price resolution |
+| `packages/solar` | Deterministic solar sizing engine |
+| `packages/i18n` | Locales, messages (AR/EN), direction and digit helpers |
+| `packages/validation` | Shared Zod schemas |
+| `packages/ui` | Design tokens from Figma (`tokens.css`) |
+| `packages/config` | Shared TypeScript configs |
 
 - Specification: [docs/](docs/README.md)
 - Owner decisions: [docs/02-confirmed-decisions.md](docs/02-confirmed-decisions.md)
