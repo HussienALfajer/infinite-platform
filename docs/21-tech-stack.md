@@ -227,4 +227,4 @@ Versions pinned at setup (2026-12-18):
 | Vitest | 5.1 | |
 | Turborepo | 2.11 | |
 
-Object storage: SeaweedFS `chrislusf/seaweedfs:4.57` (D-36). Known at the time of writing: Next.js 16.x (active LTS), React 19.x, Baileys 7.0.x, DeepSeek V4 models. Never use beta or RC packages in production code paths without the owner's approval.
+Object storage: SeaweedFS `chrislusf/seaweedfs:4.58` (D-36). Known at the time of writing: Next.js 16.x (active LTS), React 19.x, Baileys 7.0.x, DeepSeek V4 models. Never use beta or RC packages in production code paths without the owner's approval.

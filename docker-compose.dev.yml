@@ -27,7 +27,7 @@ services:
     # SeaweedFS (Apache-2.0) as the S3-compatible object store (D-36). Same image in production.
     # Dev credentials and the anonymous read grant for the public "media" bucket live in
     # infra/seaweedfs/s3.dev.json.
-    image: chrislusf/seaweedfs:4.57
+    image: chrislusf/seaweedfs:4.58
     command: server -dir=/data -s3 -s3.port=9000 -s3.config=/etc/seaweedfs/s3.json -master.volumeSizeLimitMB=1024
     ports: ['9000:9000']
     volumes:
