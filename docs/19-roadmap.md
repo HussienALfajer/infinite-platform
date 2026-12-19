@@ -68,7 +68,7 @@ Backend work that does not depend on screens (schema for well-specified domains,
 
 | Item | Status |
 |---|---|
-| Design system in Figma (tokens, Light/Dark, typography, core components, Infy faces) | Done, v0.1 awaiting owner review ([22](22-design-system.md)) |
+| Design system in Figma (tokens, Light/Dark, typography, core components, Infy) | v0.4 with Solar icons, the full button system, four product card components, brand-navy dark theme and synchronized UI tokens ([22](22-design-system.md)) |
 | Monorepo (pnpm + Turborepo), shared TypeScript config | Done |
 | `packages/pricing`, `solar`, `i18n`, `validation`, `ui` (tokens) | Done, with unit tests |
 | Database schema for storefront domains + auth tables, first migrations | Done (`packages/db`) |

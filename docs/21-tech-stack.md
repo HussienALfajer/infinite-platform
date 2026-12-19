@@ -68,6 +68,7 @@ docs/                   Specification
 - App Router, React Server Components, SSR/ISR with on-demand revalidation when a product, price or exchange rate changes.
 - **Tailwind CSS v4** with logical properties (`ms-`, `pe-`, …) for RTL and LTR.
 - **shadcn/ui** for components (D-25). **AI Elements** (Vercel, built on shadcn/ui) for Infy's chat UI.
+- **Icons: Solar** (480 Design, CC BY 4.0; D-39). The SVGs are copied into `packages/ui` at build time (for example from the `@iconify-json/solar` data package) and rendered as inline React components that use `currentColor`, so no icon is fetched from a CDN at runtime. Attribution to 480 Design appears on the About page. Adding the build-time package is part of Stage 1.
 - **Motion** for transitions and the Infy mascot animation (D-26, §8).
 - **next-intl**: locale-prefixed routes (`/ar`, `/en`, more later), messages in `packages/i18n`.
 - **next-themes** plus the `color-scheme` declaration for light, dark and auto, with no flash of the wrong theme and protection against forced dark ([14](14-i18n-and-theming.md)).
